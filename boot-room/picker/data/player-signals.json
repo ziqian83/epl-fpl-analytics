@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T11:54:44.526Z",
+  "generated_at": "2026-11-29T12:03:55.232Z",
   "source": "https://fantasy.premierleague.com/api/element-summary/{element_id}/",
   "window": "last 6 gameweeks; consistency uses 60+ minute matches",
   "players": {
@@ -70,7 +70,7 @@
     },
     "75115": {
       "consistency": 0,
-      "xgi": 0.51,
+      "xgi": 0.99,
       "starts": 1
     },
     "76357": {
@@ -139,9 +139,9 @@
       "starts": 2
     },
     "95658": {
-      "consistency": 0.25,
-      "xgi": 0.09,
-      "starts": 4
+      "consistency": 0.2,
+      "xgi": 0.5599999999999999,
+      "starts": 5
     },
     "97032": {
       "consistency": 0.8,
@@ -190,7 +190,7 @@
     },
     "106760": {
       "consistency": 0,
-      "xgi": 0,
+      "xgi": 0.01,
       "starts": 0
     },
     "106921": {
@@ -211,7 +211,7 @@
     "108813": {
       "consistency": 0,
       "xgi": 0.01,
-      "starts": 5
+      "starts": 6
     },
     "109646": {
       "consistency": 0,
@@ -265,7 +265,7 @@
     },
     "119090": {
       "consistency": 0.3333333333333333,
-      "xgi": 0.8500000000000001,
+      "xgi": 0.8900000000000001,
       "starts": 3
     },
     "119471": {
@@ -289,9 +289,9 @@
       "starts": 4
     },
     "122806": {
-      "consistency": 0.6666666666666666,
-      "xgi": 2.36,
-      "starts": 3
+      "consistency": 0.5,
+      "xgi": 2.81,
+      "starts": 4
     },
     "128295": {
       "consistency": 0,
@@ -309,9 +309,9 @@
       "starts": 0
     },
     "141746": {
-      "consistency": 0.25,
-      "xgi": 2.64,
-      "starts": 4
+      "consistency": 0.4,
+      "xgi": 3.0900000000000003,
+      "starts": 5
     },
     "146426": {
       "consistency": 0.6,
@@ -350,7 +350,7 @@
     },
     "153682": {
       "consistency": 0,
-      "xgi": 0.52,
+      "xgi": 0.64,
       "starts": 2
     },
     "154043": {
@@ -414,9 +414,9 @@
       "starts": 4
     },
     "166989": {
-      "consistency": 1,
-      "xgi": 0.8400000000000001,
-      "starts": 3
+      "consistency": 0.75,
+      "xgi": 0.9500000000000001,
+      "starts": 4
     },
     "167074": {
       "consistency": 1,
@@ -435,7 +435,7 @@
     },
     "168144": {
       "consistency": 0,
-      "xgi": 0.16000000000000003,
+      "xgi": 0.33000000000000007,
       "starts": 3
     },
     "168636": {
@@ -504,14 +504,14 @@
       "starts": 0
     },
     "173774": {
-      "consistency": 0.5,
-      "xgi": 0.63,
-      "starts": 4
+      "consistency": 0.6,
+      "xgi": 0.73,
+      "starts": 5
     },
     "173878": {
       "consistency": 0,
-      "xgi": 0.25,
-      "starts": 4
+      "xgi": 0.26,
+      "starts": 5
     },
     "173879": {
       "consistency": 0,
@@ -520,7 +520,7 @@
     },
     "174594": {
       "consistency": 0,
-      "xgi": 0.51,
+      "xgi": 0.6,
       "starts": 1
     },
     "174874": {
@@ -544,9 +544,9 @@
       "starts": 1
     },
     "177815": {
-      "consistency": 0.4,
-      "xgi": 2.9799999999999995,
-      "starts": 5
+      "consistency": 0.5,
+      "xgi": 3.7799999999999994,
+      "starts": 6
     },
     "178301": {
       "consistency": 0,
@@ -554,9 +554,9 @@
       "starts": 0
     },
     "180135": {
-      "consistency": 0,
-      "xgi": 0.86,
-      "starts": 2
+      "consistency": 0.3333333333333333,
+      "xgi": 1.6600000000000001,
+      "starts": 3
     },
     "180736": {
       "consistency": 0,
@@ -599,14 +599,14 @@
       "starts": 1
     },
     "184667": {
-      "consistency": 0.25,
-      "xgi": 0.01,
-      "starts": 4
+      "consistency": 0.2,
+      "xgi": 0.05,
+      "starts": 5
     },
     "191866": {
-      "consistency": 0.4,
-      "xgi": 0.35000000000000003,
-      "starts": 5
+      "consistency": 0.5,
+      "xgi": 1.01,
+      "starts": 6
     },
     "193278": {
       "consistency": 0.4,
@@ -630,8 +630,8 @@
     },
     "196100": {
       "consistency": 0,
-      "xgi": 0.24,
-      "starts": 0
+      "xgi": 0.48,
+      "starts": 1
     },
     "198869": {
       "consistency": 1,
@@ -639,13 +639,13 @@
       "starts": 2
     },
     "199598": {
-      "consistency": 0.2,
-      "xgi": 0.49,
-      "starts": 5
+      "consistency": 0.3333333333333333,
+      "xgi": 0.94,
+      "starts": 6
     },
     "199796": {
       "consistency": 0.3333333333333333,
-      "xgi": 0.23,
+      "xgi": 0.29000000000000004,
       "starts": 3
     },
     "199798": {
@@ -669,9 +669,9 @@
       "starts": 0
     },
     "200720": {
-      "consistency": 0.4,
+      "consistency": 0.5,
       "xgi": 0.03,
-      "starts": 5
+      "starts": 6
     },
     "200785": {
       "consistency": 0.4,
@@ -724,9 +724,9 @@
       "starts": 4
     },
     "204580": {
-      "consistency": 0.5,
-      "xgi": 0.33,
-      "starts": 4
+      "consistency": 0.4,
+      "xgi": 0.36,
+      "starts": 5
     },
     "204813": {
       "consistency": 0,
@@ -770,7 +770,7 @@
     },
     "207283": {
       "consistency": 0,
-      "xgi": 0.42000000000000004,
+      "xgi": 0.6100000000000001,
       "starts": 2
     },
     "208481": {
@@ -824,9 +824,9 @@
       "starts": 0
     },
     "212314": {
-      "consistency": 1,
-      "xgi": 0.01,
-      "starts": 1
+      "consistency": 0.5,
+      "xgi": 0.02,
+      "starts": 2
     },
     "212319": {
       "consistency": 0,
@@ -884,13 +884,13 @@
       "starts": 0
     },
     "216051": {
-      "consistency": 0.2,
-      "xgi": 0.13999999999999999,
-      "starts": 5
+      "consistency": 0.16666666666666666,
+      "xgi": 0.5499999999999999,
+      "starts": 6
     },
     "216055": {
       "consistency": 0.5,
-      "xgi": 0.32,
+      "xgi": 0.35,
       "starts": 4
     },
     "216094": {
@@ -901,7 +901,7 @@
     "216616": {
       "consistency": 0,
       "xgi": 0.07,
-      "starts": 5
+      "starts": 6
     },
     "216646": {
       "consistency": 0,
@@ -914,9 +914,9 @@
       "starts": 0
     },
     "218543": {
-      "consistency": 0.75,
-      "xgi": 0.26999999999999996,
-      "starts": 4
+      "consistency": 0.6,
+      "xgi": 0.27999999999999997,
+      "starts": 5
     },
     "218997": {
       "consistency": 0,
@@ -940,8 +940,8 @@
     },
     "219924": {
       "consistency": 0,
-      "xgi": 0.01,
-      "starts": 5
+      "xgi": 0.03,
+      "starts": 6
     },
     "220237": {
       "consistency": 0,
@@ -964,9 +964,9 @@
       "starts": 0
     },
     "220627": {
-      "consistency": 0.6,
-      "xgi": 0.9199999999999999,
-      "starts": 5
+      "consistency": 0.6666666666666666,
+      "xgi": 1.24,
+      "starts": 6
     },
     "221389": {
       "consistency": 0,
@@ -990,7 +990,7 @@
     },
     "221820": {
       "consistency": 0,
-      "xgi": 0.7000000000000001,
+      "xgi": 0.76,
       "starts": 2
     },
     "222018": {
@@ -1064,9 +1064,9 @@
       "starts": 0
     },
     "226182": {
-      "consistency": 0.6,
-      "xgi": 1.2,
-      "starts": 5
+      "consistency": 0.6666666666666666,
+      "xgi": 1.83,
+      "starts": 6
     },
     "226597": {
       "consistency": 0.8,
@@ -1074,9 +1074,9 @@
       "starts": 5
     },
     "226944": {
-      "consistency": 0.6,
-      "xgi": 0.2,
-      "starts": 5
+      "consistency": 0.5,
+      "xgi": 0.47000000000000003,
+      "starts": 6
     },
     "226965": {
       "consistency": 0.6666666666666666,
@@ -1110,13 +1110,13 @@
     },
     "230730": {
       "consistency": 0.5,
-      "xgi": 0.98,
+      "xgi": 1.04,
       "starts": 2
     },
     "231065": {
-      "consistency": 0.4,
+      "consistency": 0.3333333333333333,
       "xgi": 0.29000000000000004,
-      "starts": 5
+      "starts": 6
     },
     "231416": {
       "consistency": 1,
@@ -1235,7 +1235,7 @@
     },
     "242893": {
       "consistency": 0.3333333333333333,
-      "xgi": 0.45,
+      "xgi": 0.5700000000000001,
       "starts": 3
     },
     "242898": {
@@ -1259,9 +1259,9 @@
       "starts": 5
     },
     "243526": {
-      "consistency": 0.25,
-      "xgi": 0.15000000000000002,
-      "starts": 4
+      "consistency": 0.4,
+      "xgi": 0.48000000000000004,
+      "starts": 5
     },
     "243571": {
       "consistency": 0,
@@ -1304,14 +1304,14 @@
       "starts": 0
     },
     "244954": {
-      "consistency": 0.25,
-      "xgi": 0.45,
-      "starts": 4
+      "consistency": 0.4,
+      "xgi": 1.3,
+      "starts": 5
     },
     "245719": {
-      "consistency": 0.5,
-      "xgi": 0.15,
-      "starts": 2
+      "consistency": 0.3333333333333333,
+      "xgi": 0.26,
+      "starts": 3
     },
     "246301": {
       "consistency": 0,
@@ -1334,9 +1334,9 @@
       "starts": 5
     },
     "248056": {
-      "consistency": 0.2,
-      "xgi": 1.06,
-      "starts": 5
+      "consistency": 0.16666666666666666,
+      "xgi": 1.1300000000000001,
+      "starts": 6
     },
     "248857": {
       "consistency": 0.5,
@@ -1349,9 +1349,9 @@
       "starts": 5
     },
     "249231": {
-      "consistency": 0.5,
-      "xgi": 1.2,
-      "starts": 4
+      "consistency": 0.4,
+      "xgi": 1.3699999999999999,
+      "starts": 5
     },
     "250199": {
       "consistency": 0,
@@ -1370,13 +1370,13 @@
     },
     "427637": {
       "consistency": 0,
-      "xgi": 0.15,
+      "xgi": 0.18,
       "starts": 1
     },
     "428580": {
       "consistency": 0,
-      "xgi": 0.29000000000000004,
-      "starts": 0
+      "xgi": 0.30000000000000004,
+      "starts": 1
     },
     "428971": {
       "consistency": 0,
@@ -1385,12 +1385,12 @@
     },
     "430871": {
       "consistency": 0.5,
-      "xgi": 1.04,
+      "xgi": 1.42,
       "starts": 2
     },
     "431639": {
       "consistency": 0,
-      "xgi": 1.2100000000000002,
+      "xgi": 1.2900000000000003,
       "starts": 1
     },
     "432422": {
@@ -1404,9 +1404,9 @@
       "starts": 6
     },
     "432720": {
-      "consistency": 0.4,
+      "consistency": 0.5,
       "xgi": 0.01,
-      "starts": 5
+      "starts": 6
     },
     "432830": {
       "consistency": 0,
@@ -1434,9 +1434,9 @@
       "starts": 0
     },
     "433969": {
-      "consistency": 0.6,
+      "consistency": 0.5,
       "xgi": 0,
-      "starts": 5
+      "starts": 6
     },
     "434399": {
       "consistency": 0.6,
@@ -1449,9 +1449,9 @@
       "starts": 1
     },
     "435997": {
-      "consistency": 0.5,
-      "xgi": 1.11,
-      "starts": 2
+      "consistency": 0.3333333333333333,
+      "xgi": 1.54,
+      "starts": 3
     },
     "436761": {
       "consistency": 0,
@@ -1520,8 +1520,8 @@
     },
     "440089": {
       "consistency": 0,
-      "xgi": 1.14,
-      "starts": 1
+      "xgi": 1.3199999999999998,
+      "starts": 2
     },
     "440993": {
       "consistency": 0.4,
@@ -1549,9 +1549,9 @@
       "starts": 1
     },
     "441302": {
-      "consistency": 0.25,
-      "xgi": 0.29000000000000004,
-      "starts": 4
+      "consistency": 0.2,
+      "xgi": 0.5,
+      "starts": 5
     },
     "442299": {
       "consistency": 0.6,
@@ -1565,8 +1565,8 @@
     },
     "443261": {
       "consistency": 0,
-      "xgi": 1.01,
-      "starts": 0
+      "xgi": 1.08,
+      "starts": 1
     },
     "444102": {
       "consistency": 1,
@@ -1584,9 +1584,9 @@
       "starts": 0
     },
     "444180": {
-      "consistency": 0.5,
-      "xgi": 0.8999999999999999,
-      "starts": 2
+      "consistency": 0.3333333333333333,
+      "xgi": 1.25,
+      "starts": 3
     },
     "444307": {
       "consistency": 0,
@@ -1599,9 +1599,9 @@
       "starts": 3
     },
     "444765": {
-      "consistency": 0.4,
+      "consistency": 0.5,
       "xgi": 0.38,
-      "starts": 5
+      "starts": 6
     },
     "444884": {
       "consistency": 0,
@@ -1630,7 +1630,7 @@
     },
     "446008": {
       "consistency": 0.25,
-      "xgi": 1.7099999999999997,
+      "xgi": 2.3899999999999997,
       "starts": 4
     },
     "448047": {
@@ -1639,9 +1639,9 @@
       "starts": 3
     },
     "448089": {
-      "consistency": 0.5,
-      "xgi": 0.25,
-      "starts": 2
+      "consistency": 0.6666666666666666,
+      "xgi": 0.63,
+      "starts": 3
     },
     "448104": {
       "consistency": 0,
@@ -1689,9 +1689,9 @@
       "starts": 0
     },
     "451284": {
-      "consistency": 0.2,
-      "xgi": 0.29000000000000004,
-      "starts": 5
+      "consistency": 0.16666666666666666,
+      "xgi": 0.30000000000000004,
+      "starts": 6
     },
     "451302": {
       "consistency": 0,
@@ -1714,9 +1714,9 @@
       "starts": 0
     },
     "455084": {
-      "consistency": 0,
-      "xgi": 0.25,
-      "starts": 5
+      "consistency": 0.16666666666666666,
+      "xgi": 0.44,
+      "starts": 6
     },
     "456512": {
       "consistency": 0,
@@ -1730,8 +1730,8 @@
     },
     "458249": {
       "consistency": 0,
-      "xgi": 0.53,
-      "starts": 0
+      "xgi": 0.79,
+      "starts": 1
     },
     "460028": {
       "consistency": 0.5,
@@ -1745,8 +1745,8 @@
     },
     "461102": {
       "consistency": 0,
-      "xgi": 0.59,
-      "starts": 2
+      "xgi": 0.6,
+      "starts": 3
     },
     "461199": {
       "consistency": 0,
@@ -1811,7 +1811,7 @@
     "465247": {
       "consistency": 0,
       "xgi": 0.04,
-      "starts": 5
+      "starts": 6
     },
     "465351": {
       "consistency": 0,
@@ -1865,7 +1865,7 @@
     },
     "466525": {
       "consistency": 0,
-      "xgi": 0.66,
+      "xgi": 0.75,
       "starts": 1
     },
     "467779": {
@@ -1926,7 +1926,7 @@
     "472739": {
       "consistency": 0,
       "xgi": 0,
-      "starts": 5
+      "starts": 6
     },
     "472769": {
       "consistency": 0,
@@ -1939,9 +1939,9 @@
       "starts": 5
     },
     "474120": {
-      "consistency": 0.4,
-      "xgi": 1.57,
-      "starts": 5
+      "consistency": 0.5,
+      "xgi": 1.86,
+      "starts": 6
     },
     "475168": {
       "consistency": 0,
@@ -1979,9 +1979,9 @@
       "starts": 4
     },
     "480457": {
-      "consistency": 0.6,
-      "xgi": 1.4599999999999997,
-      "starts": 5
+      "consistency": 0.5,
+      "xgi": 1.4799999999999998,
+      "starts": 6
     },
     "481283": {
       "consistency": 0,
@@ -1990,7 +1990,7 @@
     },
     "481624": {
       "consistency": 0,
-      "xgi": 0.16999999999999998,
+      "xgi": 0.18,
       "starts": 2
     },
     "481655": {
@@ -2180,7 +2180,7 @@
     },
     "493250": {
       "consistency": 0,
-      "xgi": 1.23,
+      "xgi": 1.8399999999999999,
       "starts": 4
     },
     "493362": {
@@ -2319,9 +2319,9 @@
       "starts": 0
     },
     "501459": {
-      "consistency": 0.4,
+      "consistency": 0.3333333333333333,
       "xgi": 0.77,
-      "starts": 5
+      "starts": 6
     },
     "501902": {
       "consistency": 0,
@@ -2410,7 +2410,7 @@
     },
     "513418": {
       "consistency": 0,
-      "xgi": 0.63,
+      "xgi": 1.48,
       "starts": 3
     },
     "513466": {
@@ -2419,9 +2419,9 @@
       "starts": 5
     },
     "513545": {
-      "consistency": 0.5,
-      "xgi": 0.19999999999999998,
-      "starts": 2
+      "consistency": 0.3333333333333333,
+      "xgi": 0.26,
+      "starts": 3
     },
     "514254": {
       "consistency": 0.4,
@@ -2454,14 +2454,14 @@
       "starts": 0
     },
     "516895": {
-      "consistency": 1,
-      "xgi": 0.31000000000000005,
-      "starts": 2
+      "consistency": 0.6666666666666666,
+      "xgi": 0.4600000000000001,
+      "starts": 3
     },
     "517052": {
-      "consistency": 0.6,
-      "xgi": 2.8600000000000003,
-      "starts": 5
+      "consistency": 0.5,
+      "xgi": 3.1900000000000004,
+      "starts": 6
     },
     "519324": {
       "consistency": 0,
@@ -2484,9 +2484,9 @@
       "starts": 0
     },
     "522047": {
-      "consistency": 0.6,
-      "xgi": 0.36000000000000004,
-      "starts": 5
+      "consistency": 0.6666666666666666,
+      "xgi": 0.44000000000000006,
+      "starts": 6
     },
     "523700": {
       "consistency": 0,
@@ -2500,8 +2500,8 @@
     },
     "531442": {
       "consistency": 0,
-      "xgi": 0.5700000000000001,
-      "starts": 2
+      "xgi": 0.68,
+      "starts": 3
     },
     "532529": {
       "consistency": 0,
@@ -2514,9 +2514,9 @@
       "starts": 3
     },
     "533463": {
-      "consistency": 0.6666666666666666,
-      "xgi": 1.47,
-      "starts": 3
+      "consistency": 0.75,
+      "xgi": 2.05,
+      "starts": 4
     },
     "533646": {
       "consistency": 0,
@@ -2599,9 +2599,9 @@
       "starts": 0
     },
     "543968": {
-      "consistency": 0,
-      "xgi": 0.72,
-      "starts": 2
+      "consistency": 0.3333333333333333,
+      "xgi": 0.99,
+      "starts": 3
     },
     "544877": {
       "consistency": 0.4,
@@ -2699,9 +2699,9 @@
       "starts": 0
     },
     "550864": {
-      "consistency": 0.25,
-      "xgi": 0.43000000000000005,
-      "starts": 4
+      "consistency": 0.2,
+      "xgi": 0.45000000000000007,
+      "starts": 5
     },
     "551050": {
       "consistency": 0,
@@ -2799,9 +2799,9 @@
       "starts": 0
     },
     "566213": {
-      "consistency": 0.3333333333333333,
-      "xgi": 0.2,
-      "starts": 3
+      "consistency": 0.25,
+      "xgi": 0.41000000000000003,
+      "starts": 4
     },
     "567119": {
       "consistency": 0,
@@ -2844,9 +2844,9 @@
       "starts": 0
     },
     "572584": {
-      "consistency": 0.5,
-      "xgi": 0.67,
-      "starts": 4
+      "consistency": 0.4,
+      "xgi": 0.68,
+      "starts": 5
     },
     "574458": {
       "consistency": 0,
@@ -2880,7 +2880,7 @@
     },
     "576628": {
       "consistency": 0,
-      "xgi": 0.15,
+      "xgi": 0.27,
       "starts": 0
     },
     "577016": {
@@ -2995,8 +2995,8 @@
     },
     "596777": {
       "consistency": 0,
-      "xgi": 0.53,
-      "starts": 1
+      "xgi": 1.21,
+      "starts": 2
     },
     "597320": {
       "consistency": 0,
@@ -3059,9 +3059,9 @@
       "starts": 3
     },
     "607464": {
-      "consistency": 0.6,
-      "xgi": 0.72,
-      "starts": 5
+      "consistency": 0.6666666666666666,
+      "xgi": 0.95,
+      "starts": 6
     },
     "608181": {
       "consistency": 0,
@@ -3124,9 +3124,9 @@
       "starts": 0
     },
     "614071": {
-      "consistency": 0.5,
-      "xgi": 1.3299999999999998,
-      "starts": 4
+      "consistency": 0.6,
+      "xgi": 1.9099999999999997,
+      "starts": 5
     },
     "614574": {
       "consistency": 0,
@@ -3200,8 +3200,8 @@
     },
     "627221": {
       "consistency": 0,
-      "xgi": 0.08,
-      "starts": 1
+      "xgi": 0.26,
+      "starts": 2
     },
     "629068": {
       "consistency": 0,
@@ -3250,7 +3250,7 @@
     },
     "638987": {
       "consistency": 0,
-      "xgi": 0.5499999999999999,
+      "xgi": 0.57,
       "starts": 0
     },
     "640419": {
@@ -3294,9 +3294,9 @@
       "starts": 3
     },
     "653481": {
-      "consistency": 0.3333333333333333,
-      "xgi": 0.5900000000000001,
-      "starts": 3
+      "consistency": 0.5,
+      "xgi": 1.07,
+      "starts": 4
     },
     "655585": {
       "consistency": 0,
