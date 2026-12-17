@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T09:44:59.079Z",
+  "generated_at": "2026-12-17T02:09:56.561Z",
   "model": "docs/09_12thman_model.md v1 - OLS on trailing 4GW + 2GW form, minutes share, home share and role-split opponent terms; validated rolling holdouts; ranking tool, not point-precise. xpgw holds trailing features constant across the horizon (form decay unmodeled); doubles count as two matches; blanks are 0.",
   "model_version": "v1",
   "horizon_gws": [
@@ -217,7 +217,7 @@
       "cost": 5.6,
       "status": "a",
       "news": "",
-      "selected_pct": 40.4,
+      "selected_pct": 40.3,
       "v1gw": 55,
       "rated": false,
       "reason": "cold start: under 180 recent minutes",
@@ -395,10 +395,10 @@
       "name": "Ødegaard",
       "team": "ARS",
       "pos": 3,
-      "cost": 6.6,
+      "cost": 6.7,
       "status": "a",
       "news": "",
-      "selected_pct": 16.3,
+      "selected_pct": 16.6,
       "v1gw": 65,
       "rated": true,
       "f": {
@@ -433,7 +433,7 @@
       "cost": 6.2,
       "status": "a",
       "news": "",
-      "selected_pct": 0.9,
+      "selected_pct": 0.8,
       "v1gw": 65,
       "rated": true,
       "f": {
@@ -639,7 +639,7 @@
       "cost": 7.4,
       "status": "a",
       "news": "",
-      "selected_pct": 5.9,
+      "selected_pct": 6,
       "v1gw": 75,
       "rated": true,
       "f": {
@@ -766,7 +766,7 @@
       "cost": 4.6,
       "status": "a",
       "news": "",
-      "selected_pct": 18.7,
+      "selected_pct": 18.5,
       "v1gw": 45,
       "rated": true,
       "f": {
@@ -1144,7 +1144,7 @@
       "cost": 5.4,
       "status": "a",
       "news": "",
-      "selected_pct": 3.8,
+      "selected_pct": 3.7,
       "v1gw": 55,
       "rated": true,
       "f": {
@@ -1328,7 +1328,7 @@
       "cost": 6.3,
       "status": "a",
       "news": "",
-      "selected_pct": 8.7,
+      "selected_pct": 8.6,
       "v1gw": 60,
       "rated": true,
       "f": {
@@ -1436,7 +1436,7 @@
       "cost": 4.5,
       "status": "a",
       "news": "",
-      "selected_pct": 3.7,
+      "selected_pct": 3.8,
       "v1gw": 45,
       "rated": true,
       "f": {
@@ -1509,7 +1509,7 @@
       "cost": 5.9,
       "status": "a",
       "news": "",
-      "selected_pct": 11.1,
+      "selected_pct": 11.4,
       "v1gw": 55,
       "rated": true,
       "f": {
@@ -1725,7 +1725,7 @@
       "cost": 6.9,
       "status": "a",
       "news": "",
-      "selected_pct": 36.9,
+      "selected_pct": 37,
       "v1gw": 60,
       "rated": true,
       "f": {
@@ -1795,7 +1795,7 @@
       "cost": 5.9,
       "status": "a",
       "news": "",
-      "selected_pct": 1.2,
+      "selected_pct": 1.3,
       "v1gw": 60,
       "rated": true,
       "f": {
@@ -1998,7 +1998,7 @@
       "cost": 6.7,
       "status": "a",
       "news": "",
-      "selected_pct": 31.3,
+      "selected_pct": 31.5,
       "v1gw": 60,
       "rated": true,
       "f": {
@@ -2144,7 +2144,7 @@
       "cost": 4.9,
       "status": "a",
       "news": "",
-      "selected_pct": 0.3,
+      "selected_pct": 0.4,
       "v1gw": 50,
       "rated": true,
       "f": {
@@ -2179,7 +2179,7 @@
       "cost": 5.6,
       "status": "a",
       "news": "",
-      "selected_pct": 3.3,
+      "selected_pct": 3.4,
       "v1gw": 55,
       "rated": true,
       "f": {
@@ -2214,7 +2214,7 @@
       "cost": 4.7,
       "status": "d",
       "news": "Illness - 75% chance of playing",
-      "selected_pct": 6,
+      "selected_pct": 5.9,
       "v1gw": 45,
       "rated": true,
       "f": {
@@ -2249,7 +2249,7 @@
       "cost": 4.5,
       "status": "a",
       "news": "",
-      "selected_pct": 6.7,
+      "selected_pct": 6.8,
       "v1gw": 45,
       "rated": true,
       "f": {
@@ -2414,7 +2414,7 @@
       "cost": 6.3,
       "status": "a",
       "news": "",
-      "selected_pct": 2.4,
+      "selected_pct": 2.5,
       "v1gw": 65,
       "rated": true,
       "f": {
@@ -2595,7 +2595,7 @@
       "cost": 4.6,
       "status": "d",
       "news": "Concussion - 75% chance of playing",
-      "selected_pct": 0.4,
+      "selected_pct": 0.3,
       "v1gw": 50,
       "rated": false,
       "reason": "cold start: under 180 recent minutes",
@@ -2652,7 +2652,7 @@
       "cost": 5.9,
       "status": "a",
       "news": "",
-      "selected_pct": 0.3,
+      "selected_pct": 0.4,
       "v1gw": 60,
       "rated": true,
       "f": {
@@ -2849,7 +2849,7 @@
       "cost": 5.3,
       "status": "d",
       "news": "Illness - 75% chance of playing",
-      "selected_pct": 23.2,
+      "selected_pct": 22.8,
       "v1gw": 50,
       "rated": true,
       "f": {
@@ -2938,7 +2938,7 @@
       "cost": 5.7,
       "status": "a",
       "news": "",
-      "selected_pct": 53.4,
+      "selected_pct": 53.5,
       "v1gw": 45,
       "rated": true,
       "f": {
@@ -3141,7 +3141,7 @@
       "cost": 6.3,
       "status": "a",
       "news": "",
-      "selected_pct": 48.6,
+      "selected_pct": 48.7,
       "v1gw": 55,
       "rated": true,
       "f": {
@@ -3230,7 +3230,7 @@
       "cost": 5,
       "status": "a",
       "news": "",
-      "selected_pct": 4.3,
+      "selected_pct": 4.4,
       "v1gw": 50,
       "rated": true,
       "f": {
@@ -3893,7 +3893,7 @@
       "cost": 6.5,
       "status": "a",
       "news": "",
-      "selected_pct": 4.5,
+      "selected_pct": 4.6,
       "v1gw": 65,
       "rated": true,
       "f": {
@@ -4312,7 +4312,7 @@
       "cost": 3.9,
       "status": "a",
       "news": "",
-      "selected_pct": 6.3,
+      "selected_pct": 6.2,
       "v1gw": 40,
       "rated": true,
       "f": {
@@ -5132,8 +5132,8 @@
       "team": "CRY",
       "pos": 2,
       "cost": 4.2,
-      "status": "d",
-      "news": "Unspecified injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "selected_pct": 0,
       "v1gw": 45,
       "rated": true,
@@ -5502,7 +5502,7 @@
       "cost": 6.4,
       "status": "a",
       "news": "",
-      "selected_pct": 3.1,
+      "selected_pct": 3.2,
       "v1gw": 65,
       "rated": true,
       "f": {
@@ -5829,7 +5829,7 @@
       "cost": 6.7,
       "status": "a",
       "news": "",
-      "selected_pct": 7.1,
+      "selected_pct": 7,
       "v1gw": 65,
       "rated": true,
       "f": {
@@ -7131,7 +7131,7 @@
       "cost": 5.1,
       "status": "a",
       "news": "",
-      "selected_pct": 7.5,
+      "selected_pct": 7.4,
       "v1gw": 50,
       "rated": true,
       "f": {
@@ -7807,7 +7807,7 @@
       "name": "Fatawu",
       "team": "IPS",
       "pos": 3,
-      "cost": 5.4,
+      "cost": 5.3,
       "status": "a",
       "news": "",
       "selected_pct": 0.1,
@@ -7896,7 +7896,7 @@
       "name": "Philogene",
       "team": "IPS",
       "pos": 3,
-      "cost": 5.4,
+      "cost": 5.3,
       "status": "a",
       "news": "",
       "selected_pct": 0.1,
@@ -8143,7 +8143,7 @@
       "cost": 4.9,
       "status": "a",
       "news": "",
-      "selected_pct": 11.8,
+      "selected_pct": 11.9,
       "v1gw": 45,
       "rated": true,
       "f": {
@@ -8267,7 +8267,7 @@
       "cost": 5.4,
       "status": "a",
       "news": "",
-      "selected_pct": 13.2,
+      "selected_pct": 13.3,
       "v1gw": 50,
       "rated": true,
       "f": {
@@ -8321,7 +8321,7 @@
       "cost": 5.7,
       "status": "i",
       "news": "Thigh injury - Expected back 1 Jan",
-      "selected_pct": 1.2,
+      "selected_pct": 1.1,
       "v1gw": 60,
       "rated": true,
       "f": {
@@ -8575,7 +8575,7 @@
       "cost": 6.4,
       "status": "a",
       "news": "",
-      "selected_pct": 26.9,
+      "selected_pct": 27,
       "v1gw": 60,
       "rated": true,
       "f": {
@@ -8797,7 +8797,7 @@
       "cost": 6.5,
       "status": "d",
       "news": "Knee injury - 50% chance of playing",
-      "selected_pct": 13.8,
+      "selected_pct": 13.7,
       "v1gw": 65,
       "rated": true,
       "f": {
@@ -8886,7 +8886,7 @@
       "cost": 4.9,
       "status": "a",
       "news": "",
-      "selected_pct": 0,
+      "selected_pct": 0.1,
       "v1gw": 50,
       "rated": false,
       "reason": "cold start: under 180 recent minutes",
@@ -9089,7 +9089,7 @@
       "cost": 6.9,
       "status": "a",
       "news": "",
-      "selected_pct": 17.6,
+      "selected_pct": 17.5,
       "v1gw": 70,
       "rated": true,
       "f": {
@@ -9362,7 +9362,7 @@
       "cost": 9.3,
       "status": "a",
       "news": "",
-      "selected_pct": 26.6,
+      "selected_pct": 26.4,
       "v1gw": 90,
       "rated": true,
       "f": {
@@ -9870,7 +9870,7 @@
       "cost": 7.5,
       "status": "a",
       "news": "",
-      "selected_pct": 19.2,
+      "selected_pct": 19.1,
       "v1gw": 75,
       "rated": false,
       "reason": "cold start: under 180 recent minutes",
@@ -10114,7 +10114,7 @@
       "cost": 15.8,
       "status": "a",
       "news": "",
-      "selected_pct": 78,
+      "selected_pct": 78.1,
       "v1gw": 155,
       "rated": true,
       "f": {
@@ -10495,7 +10495,7 @@
       "cost": 11.7,
       "status": "a",
       "news": "",
-      "selected_pct": 20.8,
+      "selected_pct": 20.7,
       "v1gw": 120,
       "rated": true,
       "f": {
@@ -10530,7 +10530,7 @@
       "cost": 7.6,
       "status": "a",
       "news": "",
-      "selected_pct": 12.3,
+      "selected_pct": 12.2,
       "v1gw": 80,
       "rated": true,
       "f": {
@@ -10565,7 +10565,7 @@
       "cost": 7.8,
       "status": "d",
       "news": "Unspecified injury - 75% chance of playing",
-      "selected_pct": 6.2,
+      "selected_pct": 6.1,
       "v1gw": 80,
       "rated": false,
       "reason": "cold start: under 180 recent minutes",
@@ -11152,7 +11152,7 @@
       "cost": 6.5,
       "status": "a",
       "news": "",
-      "selected_pct": 24.2,
+      "selected_pct": 24.1,
       "v1gw": 60,
       "rated": true,
       "f": {
@@ -11457,7 +11457,7 @@
       "cost": 5.7,
       "status": "a",
       "news": "",
-      "selected_pct": 6.1,
+      "selected_pct": 6,
       "v1gw": 60,
       "rated": false,
       "reason": "cold start: under 180 recent minutes",
@@ -12209,7 +12209,7 @@
       "cost": 4.5,
       "status": "a",
       "news": "",
-      "selected_pct": 17.2,
+      "selected_pct": 17.1,
       "v1gw": 45,
       "rated": true,
       "f": {
@@ -12441,7 +12441,7 @@
       "cost": 5.5,
       "status": "a",
       "news": "",
-      "selected_pct": 13.7,
+      "selected_pct": 13.8,
       "v1gw": 50,
       "rated": true,
       "f": {
@@ -14796,7 +14796,7 @@
       "cost": 4.4,
       "status": "a",
       "news": "",
-      "selected_pct": 0.7,
+      "selected_pct": 0.6,
       "v1gw": 45,
       "rated": true,
       "f": {
@@ -15833,7 +15833,7 @@
       "name": "Maitland-Niles",
       "team": "EVE",
       "pos": 2,
-      "cost": 4.4,
+      "cost": 4.3,
       "status": "a",
       "news": "",
       "selected_pct": 0.9,
