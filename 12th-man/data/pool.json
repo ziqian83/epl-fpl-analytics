@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T00:40:35.271Z",
+  "generated_at": "2026-12-21T01:03:29.327Z",
   "model": "docs/09_12thman_model.md v1 - OLS on trailing 4GW + 2GW form, minutes share, home share and role-split opponent terms; validated rolling holdouts; ranking tool, not point-precise. xpgw holds trailing features constant across the horizon (form decay unmodeled); doubles count as two matches; blanks are 0.",
   "model_version": "v1",
   "horizon_gws": [
@@ -24,21 +24,21 @@
       "v1gw": 60,
       "rated": true,
       "f": {
-        "pts4": 1.75,
+        "pts4": 2.25,
         "xgi4": 0,
-        "minshare4": 0.75,
+        "minshare4": 1,
         "oppstr": 2.25
       },
       "fixtures": [
         "CRY (A)"
       ],
-      "xp": 2.07,
+      "xp": 2.6,
       "xpgw": {
-        "17": 2.07,
-        "18": 2.33,
-        "19": 2.91,
-        "20": 2.34,
-        "21": 1.92
+        "17": 2.6,
+        "18": 2.85,
+        "19": 3.43,
+        "20": 2.87,
+        "21": 2.44
       },
       "fixgw": {
         "17": "CRY (A)",
@@ -93,25 +93,25 @@
       "cost": 8.3,
       "status": "a",
       "news": "",
-      "selected_pct": 30.2,
+      "selected_pct": 30.4,
       "v1gw": 80,
       "rated": true,
       "f": {
-        "pts4": 3.5,
+        "pts4": 4.25,
         "xgi4": 0.17,
-        "minshare4": 0.75,
+        "minshare4": 1,
         "oppstr": 2.25
       },
       "fixtures": [
         "CRY (A)"
       ],
-      "xp": 1.91,
+      "xp": 2.51,
       "xpgw": {
-        "17": 1.91,
-        "18": 2.16,
-        "19": 2.74,
-        "20": 2.17,
-        "21": 1.75
+        "17": 2.51,
+        "18": 2.76,
+        "19": 3.34,
+        "20": 2.77,
+        "21": 2.35
       },
       "fixgw": {
         "17": "CRY (A)",
@@ -201,7 +201,7 @@
       "cost": 5.6,
       "status": "a",
       "news": "",
-      "selected_pct": 40.2,
+      "selected_pct": 39.6,
       "v1gw": 55,
       "rated": false,
       "reason": "cold start: under 180 recent minutes",
@@ -222,8 +222,24 @@
       "news": "",
       "selected_pct": 0.7,
       "v1gw": 55,
-      "rated": false,
-      "reason": "cold start: under 180 recent minutes",
+      "rated": true,
+      "f": {
+        "pts4": 2.75,
+        "xgi4": 0.07,
+        "minshare4": 0.63,
+        "oppstr": 2.25
+      },
+      "fixtures": [
+        "CRY (A)"
+      ],
+      "xp": 1.82,
+      "xpgw": {
+        "17": 1.82,
+        "18": 2.07,
+        "19": 2.65,
+        "20": 2.09,
+        "21": 1.66
+      },
       "fixgw": {
         "17": "CRY (A)",
         "18": "FUL (A)",
@@ -239,10 +255,26 @@
       "cost": 5.2,
       "status": "a",
       "news": "",
-      "selected_pct": 3.2,
+      "selected_pct": 3.3,
       "v1gw": 55,
-      "rated": false,
-      "reason": "cold start: under 180 recent minutes",
+      "rated": true,
+      "f": {
+        "pts4": 4.5,
+        "xgi4": 0.28,
+        "minshare4": 0.62,
+        "oppstr": 2.25
+      },
+      "fixtures": [
+        "CRY (A)"
+      ],
+      "xp": 2.47,
+      "xpgw": {
+        "17": 2.47,
+        "18": 2.72,
+        "19": 3.3,
+        "20": 2.73,
+        "21": 2.31
+      },
       "fixgw": {
         "17": "CRY (A)",
         "18": "FUL (A)",
@@ -296,25 +328,25 @@
       "cost": 7.4,
       "status": "a",
       "news": "",
-      "selected_pct": 11.7,
+      "selected_pct": 11.6,
       "v1gw": 75,
       "rated": true,
       "f": {
-        "pts4": 2.5,
-        "xgi4": 0.19,
-        "minshare4": 0.58,
+        "pts4": 3.5,
+        "xgi4": 0.2,
+        "minshare4": 0.83,
         "oppstr": 2.25
       },
       "fixtures": [
         "CRY (A)"
       ],
-      "xp": 2.2,
+      "xp": 2.88,
       "xpgw": {
-        "17": 2.2,
-        "18": 2.23,
-        "19": 2.8,
-        "20": 2.33,
-        "21": 1.93
+        "17": 2.88,
+        "18": 2.91,
+        "19": 3.48,
+        "20": 3.01,
+        "21": 2.61
       },
       "fixgw": {
         "17": "CRY (A)",
@@ -335,21 +367,21 @@
       "v1gw": 65,
       "rated": true,
       "f": {
-        "pts4": 2.75,
+        "pts4": 3,
         "xgi4": 0.31,
-        "minshare4": 0.52,
+        "minshare4": 0.56,
         "oppstr": 2.25
       },
       "fixtures": [
         "CRY (A)"
       ],
-      "xp": 2.08,
+      "xp": 2.22,
       "xpgw": {
-        "17": 2.08,
-        "18": 2.11,
-        "19": 2.68,
-        "20": 2.21,
-        "21": 1.81
+        "17": 2.22,
+        "18": 2.24,
+        "19": 2.81,
+        "20": 2.35,
+        "21": 1.94
       },
       "fixgw": {
         "17": "CRY (A)",
@@ -363,28 +395,28 @@
       "name": "Ødegaard",
       "team": "ARS",
       "pos": 3,
-      "cost": 6.7,
+      "cost": 6.8,
       "status": "a",
       "news": "",
-      "selected_pct": 19.5,
+      "selected_pct": 19.7,
       "v1gw": 65,
       "rated": true,
       "f": {
-        "pts4": 4.75,
-        "xgi4": 0.5,
-        "minshare4": 0.67,
+        "pts4": 5.25,
+        "xgi4": 0.52,
+        "minshare4": 0.9,
         "oppstr": 2.25
       },
       "fixtures": [
         "CRY (A)"
       ],
-      "xp": 3.7,
+      "xp": 4.23,
       "xpgw": {
-        "17": 3.7,
-        "18": 3.73,
-        "19": 4.3,
-        "20": 3.83,
-        "21": 3.43
+        "17": 4.23,
+        "18": 4.26,
+        "19": 4.83,
+        "20": 4.36,
+        "21": 3.96
       },
       "fixgw": {
         "17": "CRY (A)",
@@ -405,21 +437,21 @@
       "v1gw": 65,
       "rated": true,
       "f": {
-        "pts4": 1.75,
-        "xgi4": 0.14,
-        "minshare4": 0.61,
+        "pts4": 2.25,
+        "xgi4": 0.2,
+        "minshare4": 0.81,
         "oppstr": 2.25
       },
       "fixtures": [
         "CRY (A)"
       ],
-      "xp": 2,
+      "xp": 2.59,
       "xpgw": {
-        "17": 2,
-        "18": 2.03,
-        "19": 2.6,
-        "20": 2.13,
-        "21": 1.73
+        "17": 2.59,
+        "18": 2.62,
+        "19": 3.19,
+        "20": 2.72,
+        "21": 2.32
       },
       "fixgw": {
         "17": "CRY (A)",
@@ -472,8 +504,8 @@
       "team": "ARS",
       "pos": 3,
       "cost": 5.2,
-      "status": "d",
-      "news": "Hamstring injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "selected_pct": 0.4,
       "v1gw": 55,
       "rated": false,
@@ -607,10 +639,26 @@
       "cost": 7.4,
       "status": "a",
       "news": "",
-      "selected_pct": 6.3,
+      "selected_pct": 6.5,
       "v1gw": 75,
-      "rated": false,
-      "reason": "cold start: under 180 recent minutes",
+      "rated": true,
+      "f": {
+        "pts4": 4.25,
+        "xgi4": 0.4,
+        "minshare4": 0.66,
+        "oppstr": 2.25
+      },
+      "fixtures": [
+        "CRY (A)"
+      ],
+      "xp": 3.69,
+      "xpgw": {
+        "17": 3.69,
+        "18": 3.72,
+        "19": 4.29,
+        "20": 3.82,
+        "21": 3.42
+      },
       "fixgw": {
         "17": "CRY (A)",
         "18": "FUL (A)",
@@ -718,10 +766,26 @@
       "cost": 4.6,
       "status": "a",
       "news": "",
-      "selected_pct": 17,
+      "selected_pct": 16.9,
       "v1gw": 45,
-      "rated": false,
-      "reason": "cold start: under 180 recent minutes",
+      "rated": true,
+      "f": {
+        "pts4": 1,
+        "xgi4": 0.01,
+        "minshare4": 0.5,
+        "oppstr": 2.25
+      },
+      "fixtures": [
+        "CRY (A)"
+      ],
+      "xp": 1,
+      "xpgw": {
+        "17": 1,
+        "18": 1.25,
+        "19": 1.83,
+        "20": 1.27,
+        "21": 0.85
+      },
       "fixgw": {
         "17": "CRY (A)",
         "18": "FUL (A)",
@@ -937,7 +1001,7 @@
       "cost": 8,
       "status": "a",
       "news": "",
-      "selected_pct": 42,
+      "selected_pct": 42.2,
       "v1gw": 75,
       "rated": true,
       "f": {
@@ -1014,21 +1078,21 @@
       "v1gw": 60,
       "rated": true,
       "f": {
-        "pts4": 2.25,
+        "pts4": 2.5,
         "xgi4": 0.06,
-        "minshare4": 0.63,
+        "minshare4": 0.69,
         "oppstr": 1.25
       },
       "fixtures": [
         "NFO (H)"
       ],
-      "xp": 2.31,
+      "xp": 2.49,
       "xpgw": {
-        "17": 2.31,
-        "18": 2.41,
-        "19": 1.84,
-        "20": 2.17,
-        "21": 1.7
+        "17": 2.49,
+        "18": 2.59,
+        "19": 2.02,
+        "20": 2.35,
+        "21": 1.88
       },
       "fixgw": {
         "17": "NFO (H)",
@@ -1064,7 +1128,7 @@
       "cost": 5.3,
       "status": "a",
       "news": "",
-      "selected_pct": 3.5,
+      "selected_pct": 3.4,
       "v1gw": 55,
       "rated": true,
       "f": {
@@ -1232,7 +1296,7 @@
       "cost": 6.2,
       "status": "a",
       "news": "",
-      "selected_pct": 8.2,
+      "selected_pct": 8.1,
       "v1gw": 60,
       "rated": true,
       "f": {
@@ -1375,7 +1439,7 @@
       "cost": 3.9,
       "status": "a",
       "news": "",
-      "selected_pct": 2.9,
+      "selected_pct": 2.8,
       "v1gw": 40,
       "rated": false,
       "reason": "cold start: under 180 recent minutes",
@@ -1413,7 +1477,7 @@
       "cost": 5.9,
       "status": "a",
       "news": "",
-      "selected_pct": 13.1,
+      "selected_pct": 13.2,
       "v1gw": 55,
       "rated": true,
       "f": {
@@ -1448,7 +1512,7 @@
       "cost": 5.4,
       "status": "a",
       "news": "",
-      "selected_pct": 3.5,
+      "selected_pct": 3.4,
       "v1gw": 55,
       "rated": true,
       "f": {
@@ -1594,7 +1658,7 @@
       "cost": 6.3,
       "status": "a",
       "news": "",
-      "selected_pct": 2,
+      "selected_pct": 1.9,
       "v1gw": 65,
       "rated": true,
       "f": {
@@ -1629,7 +1693,7 @@
       "cost": 6.9,
       "status": "a",
       "news": "",
-      "selected_pct": 37.5,
+      "selected_pct": 36.8,
       "v1gw": 60,
       "rated": true,
       "f": {
@@ -1883,7 +1947,7 @@
       "cost": 7.3,
       "status": "a",
       "news": "",
-      "selected_pct": 0.8,
+      "selected_pct": 0.7,
       "v1gw": 75,
       "rated": false,
       "reason": "cold start: under 180 recent minutes",
@@ -1902,7 +1966,7 @@
       "cost": 6.8,
       "status": "a",
       "news": "",
-      "selected_pct": 32.8,
+      "selected_pct": 32,
       "v1gw": 60,
       "rated": true,
       "f": {
@@ -1975,7 +2039,7 @@
       "cost": 5,
       "status": "s",
       "news": "Suspended until 30 Dec",
-      "selected_pct": 6.5,
+      "selected_pct": 6.3,
       "v1gw": 50,
       "rated": true,
       "f": {
@@ -2048,7 +2112,7 @@
       "cost": 4.9,
       "status": "a",
       "news": "",
-      "selected_pct": 0.4,
+      "selected_pct": 0.5,
       "v1gw": 50,
       "rated": true,
       "f": {
@@ -2083,7 +2147,7 @@
       "cost": 5.7,
       "status": "a",
       "news": "",
-      "selected_pct": 4,
+      "selected_pct": 4.2,
       "v1gw": 55,
       "rated": true,
       "f": {
@@ -2118,7 +2182,7 @@
       "cost": 4.7,
       "status": "a",
       "news": "",
-      "selected_pct": 6,
+      "selected_pct": 6.2,
       "v1gw": 45,
       "rated": true,
       "f": {
@@ -2153,7 +2217,7 @@
       "cost": 4.5,
       "status": "a",
       "news": "",
-      "selected_pct": 7.1,
+      "selected_pct": 7.2,
       "v1gw": 45,
       "rated": true,
       "f": {
@@ -2299,7 +2363,7 @@
       "cost": 5.8,
       "status": "a",
       "news": "",
-      "selected_pct": 6.8,
+      "selected_pct": 6.7,
       "v1gw": 60,
       "rated": false,
       "reason": "cold start: under 180 recent minutes",
@@ -2318,7 +2382,7 @@
       "cost": 6.3,
       "status": "a",
       "news": "",
-      "selected_pct": 3.1,
+      "selected_pct": 3.4,
       "v1gw": 65,
       "rated": true,
       "f": {
@@ -2591,7 +2655,7 @@
       "cost": 7.8,
       "status": "a",
       "news": "",
-      "selected_pct": 8.1,
+      "selected_pct": 8.4,
       "v1gw": 80,
       "rated": true,
       "f": {
@@ -2664,25 +2728,25 @@
       "cost": 4.9,
       "status": "a",
       "news": "",
-      "selected_pct": 28.1,
+      "selected_pct": 28.3,
       "v1gw": 45,
       "rated": true,
       "f": {
-        "pts4": 5.25,
+        "pts4": 7.25,
         "xgi4": 0,
-        "minshare4": 0.75,
+        "minshare4": 1,
         "oppstr": 1.75
       },
       "fixtures": [
         "FUL (A)"
       ],
-      "xp": 2.76,
+      "xp": 3.7,
       "xpgw": {
-        "17": 2.76,
-        "18": 2.68,
-        "19": 3.19,
-        "20": 3.29,
-        "21": 2.33
+        "17": 3.7,
+        "18": 3.62,
+        "19": 4.13,
+        "20": 4.23,
+        "21": 3.27
       },
       "fixgw": {
         "17": "FUL (A)",
@@ -2753,7 +2817,7 @@
       "cost": 5.2,
       "status": "a",
       "news": "",
-      "selected_pct": 20.6,
+      "selected_pct": 20.4,
       "v1gw": 50,
       "rated": true,
       "f": {
@@ -2792,21 +2856,21 @@
       "v1gw": 45,
       "rated": true,
       "f": {
-        "pts4": 4.5,
-        "xgi4": 0.1,
-        "minshare4": 0.66,
+        "pts4": 6,
+        "xgi4": 0.2,
+        "minshare4": 0.89,
         "oppstr": 1.75
       },
       "fixtures": [
         "FUL (A)"
       ],
-      "xp": 2.1,
+      "xp": 3.11,
       "xpgw": {
-        "17": 2.1,
-        "18": 2.03,
-        "19": 2.53,
-        "20": 2.63,
-        "21": 1.67
+        "17": 3.11,
+        "18": 3.03,
+        "19": 3.53,
+        "20": 3.63,
+        "21": 2.67
       },
       "fixgw": {
         "17": "FUL (A)",
@@ -2842,25 +2906,25 @@
       "cost": 5.8,
       "status": "a",
       "news": "",
-      "selected_pct": 54.2,
+      "selected_pct": 54.5,
       "v1gw": 45,
       "rated": true,
       "f": {
-        "pts4": 3.25,
-        "xgi4": 0.41,
-        "minshare4": 0.63,
+        "pts4": 6.75,
+        "xgi4": 0.62,
+        "minshare4": 0.87,
         "oppstr": 1.75
       },
       "fixtures": [
         "FUL (A)"
       ],
-      "xp": 2.32,
+      "xp": 4.13,
       "xpgw": {
-        "17": 2.32,
-        "18": 2.24,
-        "19": 2.74,
-        "20": 2.84,
-        "21": 1.88
+        "17": 4.13,
+        "18": 4.06,
+        "19": 4.56,
+        "20": 4.66,
+        "21": 3.7
       },
       "fixgw": {
         "17": "FUL (A)",
@@ -2938,21 +3002,21 @@
       "v1gw": 45,
       "rated": true,
       "f": {
-        "pts4": 3.25,
+        "pts4": 3.5,
         "xgi4": 0.01,
-        "minshare4": 0.53,
+        "minshare4": 0.54,
         "oppstr": 1.75
       },
       "fixtures": [
         "FUL (A)"
       ],
-      "xp": 1.58,
+      "xp": 1.66,
       "xpgw": {
-        "17": 1.58,
-        "18": 1.5,
-        "19": 2.01,
-        "20": 2.11,
-        "21": 1.15
+        "17": 1.66,
+        "18": 1.59,
+        "19": 2.09,
+        "20": 2.19,
+        "21": 1.23
       },
       "fixgw": {
         "17": "FUL (A)",
@@ -3028,8 +3092,24 @@
       "news": "",
       "selected_pct": 0.6,
       "v1gw": 60,
-      "rated": false,
-      "reason": "cold start: under 180 recent minutes",
+      "rated": true,
+      "f": {
+        "pts4": 2,
+        "xgi4": 0.43,
+        "minshare4": 0.65,
+        "oppstr": 1.75
+      },
+      "fixtures": [
+        "FUL (A)"
+      ],
+      "xp": 2.93,
+      "xpgw": {
+        "17": 2.93,
+        "18": 2.8,
+        "19": 3.44,
+        "20": 3.41,
+        "21": 2.59
+      },
       "fixgw": {
         "17": "FUL (A)",
         "18": "TOT (A)",
@@ -3045,25 +3125,25 @@
       "cost": 6.4,
       "status": "a",
       "news": "",
-      "selected_pct": 49.6,
+      "selected_pct": 49.7,
       "v1gw": 55,
       "rated": true,
       "f": {
-        "pts4": 4,
-        "xgi4": 0.45,
-        "minshare4": 0.75,
+        "pts4": 6,
+        "xgi4": 0.63,
+        "minshare4": 1,
         "oppstr": 1.75
       },
       "fixtures": [
         "FUL (A)"
       ],
-      "xp": 3.37,
+      "xp": 4.72,
       "xpgw": {
-        "17": 3.37,
-        "18": 3.24,
-        "19": 3.88,
-        "20": 3.85,
-        "21": 3.03
+        "17": 4.72,
+        "18": 4.59,
+        "19": 5.23,
+        "20": 5.2,
+        "21": 4.38
       },
       "fixgw": {
         "17": "FUL (A)",
@@ -3118,25 +3198,25 @@
       "cost": 5,
       "status": "a",
       "news": "",
-      "selected_pct": 4.7,
+      "selected_pct": 5.1,
       "v1gw": 50,
       "rated": true,
       "f": {
-        "pts4": 4.25,
-        "xgi4": 0.27,
-        "minshare4": 0.69,
+        "pts4": 8.25,
+        "xgi4": 0.47,
+        "minshare4": 0.91,
         "oppstr": 1.75
       },
       "fixtures": [
         "FUL (A)"
       ],
-      "xp": 3.05,
+      "xp": 4.97,
       "xpgw": {
-        "17": 3.05,
-        "18": 2.92,
-        "19": 3.56,
-        "20": 3.53,
-        "21": 2.71
+        "17": 4.97,
+        "18": 4.84,
+        "19": 5.48,
+        "20": 5.45,
+        "21": 4.63
       },
       "fixgw": {
         "17": "FUL (A)",
@@ -3343,10 +3423,26 @@
       "cost": 5.4,
       "status": "a",
       "news": "",
-      "selected_pct": 5.5,
+      "selected_pct": 5.4,
       "v1gw": 55,
-      "rated": false,
-      "reason": "cold start: under 180 recent minutes",
+      "rated": true,
+      "f": {
+        "pts4": 3.25,
+        "xgi4": 0.27,
+        "minshare4": 0.62,
+        "oppstr": 1.75
+      },
+      "fixtures": [
+        "FUL (A)"
+      ],
+      "xp": 2.96,
+      "xpgw": {
+        "17": 2.96,
+        "18": 2.82,
+        "19": 3.47,
+        "20": 3.44,
+        "21": 2.61
+      },
       "fixgw": {
         "17": "FUL (A)",
         "18": "TOT (A)",
@@ -3552,7 +3648,7 @@
       "cost": 4.8,
       "status": "a",
       "news": "",
-      "selected_pct": 0.9,
+      "selected_pct": 1,
       "v1gw": 50,
       "rated": true,
       "f": {
@@ -3664,21 +3760,21 @@
       "v1gw": 45,
       "rated": true,
       "f": {
-        "pts4": 2.5,
-        "xgi4": 0,
-        "minshare4": 0.5,
+        "pts4": 3.25,
+        "xgi4": 0.04,
+        "minshare4": 0.75,
         "oppstr": 1.25
       },
       "fixtures": [
         "ARS (H)"
       ],
-      "xp": 1.64,
+      "xp": 2.32,
       "xpgw": {
-        "17": 1.64,
-        "18": 2.07,
-        "19": 1.11,
-        "20": 1.54,
-        "21": 1.57
+        "17": 2.32,
+        "18": 2.75,
+        "19": 1.79,
+        "20": 2.22,
+        "21": 2.25
       },
       "fixgw": {
         "17": "ARS (H)",
@@ -3762,10 +3858,10 @@
       "name": "Neto",
       "team": "CHE",
       "pos": 3,
-      "cost": 6.5,
+      "cost": 6.6,
       "status": "a",
       "news": "",
-      "selected_pct": 5.1,
+      "selected_pct": 5.3,
       "v1gw": 65,
       "rated": true,
       "f": {
@@ -3929,8 +4025,24 @@
       "news": "",
       "selected_pct": 0.4,
       "v1gw": 50,
-      "rated": false,
-      "reason": "cold start: under 180 recent minutes",
+      "rated": true,
+      "f": {
+        "pts4": 1.75,
+        "xgi4": 0.03,
+        "minshare4": 0.67,
+        "oppstr": 1.25
+      },
+      "fixtures": [
+        "NFO (H)"
+      ],
+      "xp": 2.29,
+      "xpgw": {
+        "17": 2.29,
+        "18": 2.39,
+        "19": 1.82,
+        "20": 2.15,
+        "21": 1.68
+      },
       "fixgw": {
         "17": "NFO (H)",
         "18": "SUN (H)",
@@ -3984,7 +4096,7 @@
       "cost": 7.5,
       "status": "d",
       "news": "Thigh injury - 75% chance of playing",
-      "selected_pct": 22.6,
+      "selected_pct": 22.7,
       "v1gw": 75,
       "rated": false,
       "reason": "cold start: under 180 recent minutes",
@@ -4003,7 +4115,7 @@
       "cost": 7.1,
       "status": "a",
       "news": "",
-      "selected_pct": 31.2,
+      "selected_pct": 31.3,
       "v1gw": 65,
       "rated": true,
       "f": {
@@ -4038,10 +4150,26 @@
       "cost": 5.3,
       "status": "a",
       "news": "",
-      "selected_pct": 1.6,
+      "selected_pct": 1.7,
       "v1gw": 55,
-      "rated": false,
-      "reason": "cold start: under 180 recent minutes",
+      "rated": true,
+      "f": {
+        "pts4": 5,
+        "xgi4": 0.48,
+        "minshare4": 0.58,
+        "oppstr": 2.25
+      },
+      "fixtures": [
+        "MUN (A)"
+      ],
+      "xp": 4.14,
+      "xpgw": {
+        "17": 4.14,
+        "18": 3.79,
+        "19": 4.53,
+        "20": 4.23,
+        "21": 3.92
+      },
       "fixgw": {
         "17": "MUN (A)",
         "18": "NEW (A)",
@@ -4374,7 +4502,7 @@
       "cost": 5.1,
       "status": "a",
       "news": "",
-      "selected_pct": 4.4,
+      "selected_pct": 4.3,
       "v1gw": 50,
       "rated": true,
       "f": {
@@ -4593,7 +4721,7 @@
       "cost": 4.5,
       "status": "u",
       "news": "Has joined Oxford United on loan for the rest of the season",
-      "selected_pct": 0.2,
+      "selected_pct": 0.1,
       "v1gw": 45,
       "rated": false,
       "reason": "cold start: under 180 recent minutes",
@@ -4727,21 +4855,21 @@
       "v1gw": 50,
       "rated": true,
       "f": {
-        "pts4": 2.25,
+        "pts4": 2.75,
         "xgi4": 0,
-        "minshare4": 0.75,
+        "minshare4": 1,
         "oppstr": 1.25
       },
       "fixtures": [
         "ARS (H)"
       ],
-      "xp": 2.56,
+      "xp": 3.08,
       "xpgw": {
-        "17": 2.56,
-        "18": 2.99,
-        "19": 2.03,
-        "20": 2.46,
-        "21": 2.49
+        "17": 3.08,
+        "18": 3.52,
+        "19": 2.56,
+        "20": 2.98,
+        "21": 3.01
       },
       "fixgw": {
         "17": "ARS (H)",
@@ -4800,21 +4928,21 @@
       "v1gw": 55,
       "rated": true,
       "f": {
-        "pts4": 2.75,
-        "xgi4": 0.06,
-        "minshare4": 0.75,
+        "pts4": 3.75,
+        "xgi4": 0.09,
+        "minshare4": 1,
         "oppstr": 2.25
       },
       "fixtures": [
         "MUN (A)"
       ],
-      "xp": 1.89,
+      "xp": 2.61,
       "xpgw": {
-        "17": 1.89,
-        "18": 1.63,
-        "19": 2.37,
-        "20": 1.96,
-        "21": 1.58
+        "17": 2.61,
+        "18": 2.35,
+        "19": 3.09,
+        "20": 2.68,
+        "21": 2.3
       },
       "fixgw": {
         "17": "MUN (A)",
@@ -4835,21 +4963,21 @@
       "v1gw": 50,
       "rated": true,
       "f": {
-        "pts4": 1.25,
+        "pts4": 2,
         "xgi4": 0,
-        "minshare4": 0.75,
+        "minshare4": 1,
         "oppstr": 1.25
       },
       "fixtures": [
         "ARS (H)"
       ],
-      "xp": 1.79,
+      "xp": 2.39,
       "xpgw": {
-        "17": 1.79,
-        "18": 2.23,
-        "19": 1.27,
-        "20": 1.69,
-        "21": 1.73
+        "17": 2.39,
+        "18": 2.83,
+        "19": 1.87,
+        "20": 2.29,
+        "21": 2.32
       },
       "fixgw": {
         "17": "ARS (H)",
@@ -4864,8 +4992,8 @@
       "team": "CRY",
       "pos": 2,
       "cost": 4.7,
-      "status": "a",
-      "news": "",
+      "status": "d",
+      "news": "Illness - 75% chance of playing",
       "selected_pct": 0.1,
       "v1gw": 50,
       "rated": true,
@@ -4901,7 +5029,7 @@
       "cost": 4.2,
       "status": "d",
       "news": "Knee injury - 25% chance of playing",
-      "selected_pct": 2.8,
+      "selected_pct": 2.7,
       "v1gw": 45,
       "rated": false,
       "reason": "cold start: under 180 recent minutes",
@@ -4960,8 +5088,24 @@
       "news": "",
       "selected_pct": 0,
       "v1gw": 45,
-      "rated": false,
-      "reason": "cold start: under 180 recent minutes",
+      "rated": true,
+      "f": {
+        "pts4": 2.5,
+        "xgi4": 0.02,
+        "minshare4": 0.7,
+        "oppstr": 1.25
+      },
+      "fixtures": [
+        "ARS (H)"
+      ],
+      "xp": 2.19,
+      "xpgw": {
+        "17": 2.19,
+        "18": 2.62,
+        "19": 1.66,
+        "20": 2.09,
+        "21": 2.12
+      },
       "fixgw": {
         "17": "ARS (H)",
         "18": "BOU (H)",
@@ -5019,21 +5163,21 @@
       "v1gw": 55,
       "rated": true,
       "f": {
-        "pts4": 1.25,
-        "xgi4": 0.03,
-        "minshare4": 0.74,
+        "pts4": 2.25,
+        "xgi4": 0.06,
+        "minshare4": 0.99,
         "oppstr": 1.25
       },
       "fixtures": [
         "ARS (H)"
       ],
-      "xp": 2.23,
+      "xp": 2.96,
       "xpgw": {
-        "17": 2.23,
-        "18": 2.47,
-        "19": 1.65,
-        "20": 2.27,
-        "21": 1.93
+        "17": 2.96,
+        "18": 3.2,
+        "19": 2.38,
+        "20": 3,
+        "21": 2.66
       },
       "fixgw": {
         "17": "ARS (H)",
@@ -5054,21 +5198,21 @@
       "v1gw": 55,
       "rated": true,
       "f": {
-        "pts4": 4.5,
-        "xgi4": 0.17,
-        "minshare4": 0.64,
+        "pts4": 5.75,
+        "xgi4": 0.33,
+        "minshare4": 0.86,
         "oppstr": 1.25
       },
       "fixtures": [
         "ARS (H)"
       ],
-      "xp": 2.7,
+      "xp": 3.75,
       "xpgw": {
-        "17": 2.7,
-        "18": 2.94,
-        "19": 2.11,
-        "20": 2.73,
-        "21": 2.4
+        "17": 3.75,
+        "18": 3.98,
+        "19": 3.16,
+        "20": 3.78,
+        "21": 3.44
       },
       "fixgw": {
         "17": "ARS (H)",
@@ -5106,8 +5250,24 @@
       "news": "",
       "selected_pct": 0.1,
       "v1gw": 50,
-      "rated": false,
-      "reason": "cold start: under 180 recent minutes",
+      "rated": true,
+      "f": {
+        "pts4": 3.75,
+        "xgi4": 0.03,
+        "minshare4": 0.54,
+        "oppstr": 1.25
+      },
+      "fixtures": [
+        "ARS (H)"
+      ],
+      "xp": 2.58,
+      "xpgw": {
+        "17": 2.58,
+        "18": 2.82,
+        "19": 1.99,
+        "20": 2.61,
+        "21": 2.27
+      },
       "fixgw": {
         "17": "ARS (H)",
         "18": "BOU (H)",
@@ -5127,21 +5287,21 @@
       "v1gw": 50,
       "rated": true,
       "f": {
-        "pts4": 2.25,
-        "xgi4": 0.01,
-        "minshare4": 0.75,
+        "pts4": 3,
+        "xgi4": 0.04,
+        "minshare4": 1,
         "oppstr": 1.25
       },
       "fixtures": [
         "ARS (H)"
       ],
-      "xp": 2.38,
+      "xp": 3.06,
       "xpgw": {
-        "17": 2.38,
-        "18": 2.62,
-        "19": 1.79,
-        "20": 2.41,
-        "21": 2.08
+        "17": 3.06,
+        "18": 3.3,
+        "19": 2.47,
+        "20": 3.09,
+        "21": 2.76
       },
       "fixgw": {
         "17": "ARS (H)",
@@ -5308,27 +5468,27 @@
       "team": "CRY",
       "pos": 4,
       "cost": 6.4,
-      "status": "a",
-      "news": "",
-      "selected_pct": 3.7,
+      "status": "d",
+      "news": "Thigh injury - 75% chance of playing",
+      "selected_pct": 3.6,
       "v1gw": 65,
       "rated": true,
       "f": {
-        "pts4": 8.25,
+        "pts4": 8.75,
         "xgi4": 0.74,
-        "minshare4": 0.65,
+        "minshare4": 0.9,
         "oppstr": 1.25
       },
       "fixtures": [
         "ARS (H)"
       ],
-      "xp": 4.83,
+      "xp": 5.36,
       "xpgw": {
-        "17": 4.83,
-        "18": 5.06,
-        "19": 4.24,
-        "20": 4.86,
-        "21": 4.52
+        "17": 5.36,
+        "18": 5.59,
+        "19": 4.77,
+        "20": 5.39,
+        "21": 5.05
       },
       "fixgw": {
         "17": "ARS (H)",
@@ -5387,21 +5547,21 @@
       "v1gw": 55,
       "rated": true,
       "f": {
-        "pts4": 1.25,
-        "xgi4": 0.01,
-        "minshare4": 0.75,
+        "pts4": 1.5,
+        "xgi4": 0.02,
+        "minshare4": 1,
         "oppstr": 1.5
       },
       "fixtures": [
         "SUN (H)"
       ],
-      "xp": 2.72,
+      "xp": 3.2,
       "xpgw": {
-        "17": 2.72,
-        "18": 2.41,
-        "19": 2.11,
-        "20": 2.03,
-        "21": 2.5
+        "17": 3.2,
+        "18": 2.89,
+        "19": 2.59,
+        "20": 2.51,
+        "21": 2.98
       },
       "fixgw": {
         "17": "SUN (H)",
@@ -5458,8 +5618,24 @@
       "news": "",
       "selected_pct": 11,
       "v1gw": 60,
-      "rated": false,
-      "reason": "cold start: under 180 recent minutes",
+      "rated": true,
+      "f": {
+        "pts4": 1.5,
+        "xgi4": 0.03,
+        "minshare4": 0.5,
+        "oppstr": 1.5
+      },
+      "fixtures": [
+        "SUN (H)"
+      ],
+      "xp": 1.98,
+      "xpgw": {
+        "17": 1.98,
+        "18": 1.68,
+        "19": 1.38,
+        "20": 1.3,
+        "21": 1.76
+      },
       "fixgw": {
         "17": "SUN (H)",
         "18": "MCI (H)",
@@ -5479,21 +5655,21 @@
       "v1gw": 55,
       "rated": true,
       "f": {
-        "pts4": 3,
-        "xgi4": 0.2,
-        "minshare4": 0.75,
+        "pts4": 3.75,
+        "xgi4": 0.21,
+        "minshare4": 1,
         "oppstr": 1.5
       },
       "fixtures": [
         "SUN (H)"
       ],
-      "xp": 2.6,
+      "xp": 3.2,
       "xpgw": {
-        "17": 2.6,
-        "18": 2.3,
-        "19": 2,
-        "20": 1.92,
-        "21": 2.39
+        "17": 3.2,
+        "18": 2.9,
+        "19": 2.6,
+        "20": 2.52,
+        "21": 2.99
       },
       "fixgw": {
         "17": "SUN (H)",
@@ -5548,25 +5724,25 @@
       "cost": 4.5,
       "status": "a",
       "news": "",
-      "selected_pct": 2.2,
+      "selected_pct": 2.1,
       "v1gw": 45,
       "rated": true,
       "f": {
-        "pts4": 0.75,
-        "xgi4": 0.05,
-        "minshare4": 0.75,
+        "pts4": 1,
+        "xgi4": 0.07,
+        "minshare4": 0.98,
         "oppstr": 1.5
       },
       "fixtures": [
         "SUN (H)"
       ],
-      "xp": 2.09,
+      "xp": 2.54,
       "xpgw": {
-        "17": 2.09,
-        "18": 1.78,
-        "19": 1.48,
-        "20": 1.4,
-        "21": 1.87
+        "17": 2.54,
+        "18": 2.24,
+        "19": 1.94,
+        "20": 1.86,
+        "21": 2.33
       },
       "fixgw": {
         "17": "SUN (H)",
@@ -5621,25 +5797,25 @@
       "cost": 6.7,
       "status": "a",
       "news": "",
-      "selected_pct": 6.9,
+      "selected_pct": 6.8,
       "v1gw": 65,
       "rated": true,
       "f": {
-        "pts4": 3.25,
-        "xgi4": 0.36,
-        "minshare4": 0.75,
+        "pts4": 3.75,
+        "xgi4": 0.39,
+        "minshare4": 1,
         "oppstr": 1.5
       },
       "fixtures": [
         "SUN (H)"
       ],
-      "xp": 3.03,
+      "xp": 3.62,
       "xpgw": {
-        "17": 3.03,
-        "18": 2.92,
-        "19": 2.42,
-        "20": 2.77,
-        "21": 2.89
+        "17": 3.62,
+        "18": 3.5,
+        "19": 3.01,
+        "20": 3.36,
+        "21": 3.47
       },
       "fixgw": {
         "17": "SUN (H)",
@@ -5695,21 +5871,21 @@
       "v1gw": 65,
       "rated": true,
       "f": {
-        "pts4": 1.75,
-        "xgi4": 0.21,
-        "minshare4": 0.67,
+        "pts4": 2,
+        "xgi4": 0.22,
+        "minshare4": 0.8,
         "oppstr": 1.5
       },
       "fixtures": [
         "SUN (H)"
       ],
-      "xp": 2.5,
+      "xp": 2.79,
       "xpgw": {
-        "17": 2.5,
-        "18": 2.38,
-        "19": 1.89,
-        "20": 2.24,
-        "21": 2.35
+        "17": 2.79,
+        "18": 2.68,
+        "19": 2.18,
+        "20": 2.53,
+        "21": 2.65
       },
       "fixgw": {
         "17": "SUN (H)",
@@ -5724,27 +5900,27 @@
       "team": "EVE",
       "pos": 3,
       "cost": 6,
-      "status": "a",
-      "news": "",
+      "status": "s",
+      "news": "Suspended until 29 Dec",
       "selected_pct": 0.2,
       "v1gw": 60,
       "rated": true,
       "f": {
-        "pts4": 2.75,
-        "xgi4": 0.24,
-        "minshare4": 0.75,
+        "pts4": 4.5,
+        "xgi4": 0.33,
+        "minshare4": 1,
         "oppstr": 1.5
       },
       "fixtures": [
         "SUN (H)"
       ],
-      "xp": 2.93,
+      "xp": 4,
       "xpgw": {
-        "17": 2.93,
-        "18": 2.81,
-        "19": 2.31,
-        "20": 2.66,
-        "21": 2.78
+        "17": 4,
+        "18": 3.89,
+        "19": 3.39,
+        "20": 3.74,
+        "21": 3.86
       },
       "fixgw": {
         "17": "SUN (H)",
@@ -5858,8 +6034,24 @@
       "news": "",
       "selected_pct": 0,
       "v1gw": 55,
-      "rated": false,
-      "reason": "cold start: under 180 recent minutes",
+      "rated": true,
+      "f": {
+        "pts4": 3,
+        "xgi4": 0.15,
+        "minshare4": 0.61,
+        "oppstr": 1.5
+      },
+      "fixtures": [
+        "SUN (H)"
+      ],
+      "xp": 2.9,
+      "xpgw": {
+        "17": 2.9,
+        "18": 2.79,
+        "19": 2.29,
+        "20": 2.64,
+        "21": 2.76
+      },
       "fixgw": {
         "17": "SUN (H)",
         "18": "MCI (H)",
@@ -5879,21 +6071,21 @@
       "v1gw": 50,
       "rated": true,
       "f": {
-        "pts4": 2.25,
+        "pts4": 2.5,
         "xgi4": 0.04,
-        "minshare4": 0.73,
+        "minshare4": 0.86,
         "oppstr": 1.5
       },
       "fixtures": [
         "SUN (H)"
       ],
-      "xp": 2.64,
+      "xp": 2.9,
       "xpgw": {
-        "17": 2.64,
-        "18": 2.52,
-        "19": 2.02,
-        "20": 2.37,
-        "21": 2.49
+        "17": 2.9,
+        "18": 2.78,
+        "19": 2.28,
+        "20": 2.63,
+        "21": 2.75
       },
       "fixgw": {
         "17": "SUN (H)",
@@ -5908,27 +6100,27 @@
       "team": "EVE",
       "pos": 3,
       "cost": 5.2,
-      "status": "d",
-      "news": "Knock - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "selected_pct": 0.1,
       "v1gw": 55,
       "rated": true,
       "f": {
-        "pts4": 1.5,
-        "xgi4": 0.07,
-        "minshare4": 0.59,
+        "pts4": 1.75,
+        "xgi4": 0.09,
+        "minshare4": 0.72,
         "oppstr": 1.5
       },
       "fixtures": [
         "SUN (H)"
       ],
-      "xp": 2.24,
+      "xp": 2.53,
       "xpgw": {
-        "17": 2.24,
-        "18": 2.12,
-        "19": 1.62,
-        "20": 1.97,
-        "21": 2.09
+        "17": 2.53,
+        "18": 2.42,
+        "19": 1.92,
+        "20": 2.27,
+        "21": 2.39
       },
       "fixgw": {
         "17": "SUN (H)",
@@ -5964,25 +6156,25 @@
       "cost": 5.7,
       "status": "a",
       "news": "",
-      "selected_pct": 11.4,
+      "selected_pct": 11.3,
       "v1gw": 55,
       "rated": true,
       "f": {
-        "pts4": 3.75,
-        "xgi4": 0.42,
-        "minshare4": 0.65,
+        "pts4": 4.25,
+        "xgi4": 0.45,
+        "minshare4": 0.9,
         "oppstr": 1.5
       },
       "fixtures": [
         "SUN (H)"
       ],
-      "xp": 3.12,
+      "xp": 3.71,
       "xpgw": {
-        "17": 3.12,
-        "18": 3.01,
-        "19": 2.51,
-        "20": 2.86,
-        "21": 2.98
+        "17": 3.71,
+        "18": 3.59,
+        "19": 3.1,
+        "20": 3.45,
+        "21": 3.56
       },
       "fixgw": {
         "17": "SUN (H)",
@@ -6091,7 +6283,7 @@
       "cost": 4.3,
       "status": "s",
       "news": "Suspended until 30 Dec",
-      "selected_pct": 1.1,
+      "selected_pct": 1,
       "v1gw": 45,
       "rated": true,
       "f": {
@@ -6234,25 +6426,25 @@
       "cost": 3.8,
       "status": "a",
       "news": "",
-      "selected_pct": 8.3,
+      "selected_pct": 8.2,
       "v1gw": 40,
       "rated": true,
       "f": {
-        "pts4": 0.75,
-        "xgi4": 0,
-        "minshare4": 0.63,
+        "pts4": 1.25,
+        "xgi4": 0.12,
+        "minshare4": 0.88,
         "oppstr": 0.5
       },
       "fixtures": [
         "BRE (H)"
       ],
-      "xp": 1.35,
+      "xp": 2.14,
       "xpgw": {
-        "17": 1.35,
-        "18": 1.32,
-        "19": 0.97,
-        "20": 1.99,
-        "21": 1.41
+        "17": 2.14,
+        "18": 2.11,
+        "19": 1.76,
+        "20": 2.78,
+        "21": 2.2
       },
       "fixgw": {
         "17": "BRE (H)",
@@ -6726,7 +6918,7 @@
       "cost": 4.2,
       "status": "a",
       "news": "",
-      "selected_pct": 12.2,
+      "selected_pct": 12.1,
       "v1gw": 40,
       "rated": true,
       "f": {
@@ -6815,7 +7007,7 @@
       "cost": 4,
       "status": "i",
       "news": "Calf injury - Expected back 26 Dec",
-      "selected_pct": 1.8,
+      "selected_pct": 1.7,
       "v1gw": 40,
       "rated": true,
       "f": {
@@ -6907,7 +7099,7 @@
       "cost": 5,
       "status": "a",
       "news": "",
-      "selected_pct": 7,
+      "selected_pct": 6.8,
       "v1gw": 50,
       "rated": true,
       "f": {
@@ -7015,7 +7207,7 @@
       "cost": 4.5,
       "status": "a",
       "news": "",
-      "selected_pct": 3.7,
+      "selected_pct": 3.6,
       "v1gw": 45,
       "rated": true,
       "f": {
@@ -7123,10 +7315,10 @@
       "name": "McBurnie",
       "team": "HUL",
       "pos": 4,
-      "cost": 5.6,
+      "cost": 5.5,
       "status": "i",
       "news": "Thigh injury - Unknown return date",
-      "selected_pct": 2.7,
+      "selected_pct": 2.6,
       "v1gw": 55,
       "rated": false,
       "reason": "cold start: under 180 recent minutes",
@@ -7227,19 +7419,19 @@
       "f": {
         "pts4": 1,
         "xgi4": 0,
-        "minshare4": 0.75,
+        "minshare4": 1,
         "oppstr": 0.5
       },
       "fixtures": [
         "BRE (H)"
       ],
-      "xp": 2.18,
+      "xp": 2.56,
       "xpgw": {
-        "17": 2.18,
-        "18": 2.15,
-        "19": 1.8,
-        "20": 2.82,
-        "21": 2.24
+        "17": 2.56,
+        "18": 2.54,
+        "19": 2.19,
+        "20": 3.2,
+        "21": 2.62
       },
       "fixgw": {
         "17": "BRE (H)",
@@ -7317,21 +7509,21 @@
       "v1gw": 40,
       "rated": true,
       "f": {
-        "pts4": 1.25,
+        "pts4": 1.75,
         "xgi4": 0.08,
-        "minshare4": 0.75,
+        "minshare4": 1,
         "oppstr": 0.5
       },
       "fixtures": [
         "BRE (H)"
       ],
-      "xp": 1.7,
+      "xp": 2.23,
       "xpgw": {
-        "17": 1.7,
-        "18": 1.68,
-        "19": 1.33,
-        "20": 2.34,
-        "21": 1.76
+        "17": 2.23,
+        "18": 2.2,
+        "19": 1.85,
+        "20": 2.87,
+        "21": 2.29
       },
       "fixgw": {
         "17": "BRE (H)",
@@ -7346,27 +7538,27 @@
       "team": "IPS",
       "pos": 2,
       "cost": 3.9,
-      "status": "a",
-      "news": "",
-      "selected_pct": 5.2,
+      "status": "d",
+      "news": "Unspecified injury - 75% chance of playing",
+      "selected_pct": 5.1,
       "v1gw": 40,
       "rated": true,
       "f": {
-        "pts4": 0.75,
+        "pts4": 1,
         "xgi4": 0.07,
-        "minshare4": 0.75,
+        "minshare4": 0.8,
         "oppstr": 0.5
       },
       "fixtures": [
         "BRE (H)"
       ],
-      "xp": 1.73,
+      "xp": 1.89,
       "xpgw": {
-        "17": 1.73,
-        "18": 1.71,
-        "19": 1.36,
-        "20": 2.38,
-        "21": 1.8
+        "17": 1.89,
+        "18": 1.86,
+        "19": 1.51,
+        "20": 2.53,
+        "21": 1.95
       },
       "fixgw": {
         "17": "BRE (H)",
@@ -7387,21 +7579,21 @@
       "v1gw": 40,
       "rated": true,
       "f": {
-        "pts4": 0.5,
-        "xgi4": 0.02,
-        "minshare4": 0.5,
+        "pts4": 0.75,
+        "xgi4": 0.03,
+        "minshare4": 0.75,
         "oppstr": 0.5
       },
       "fixtures": [
         "BRE (H)"
       ],
-      "xp": 1.25,
+      "xp": 1.72,
       "xpgw": {
-        "17": 1.25,
-        "18": 1.23,
-        "19": 0.88,
-        "20": 1.9,
-        "21": 1.32
+        "17": 1.72,
+        "18": 1.69,
+        "19": 1.34,
+        "20": 2.36,
+        "21": 1.78
       },
       "fixgw": {
         "17": "BRE (H)",
@@ -7574,21 +7766,21 @@
       "v1gw": 55,
       "rated": true,
       "f": {
-        "pts4": 1.25,
-        "xgi4": 0.26,
-        "minshare4": 0.68,
+        "pts4": 1.75,
+        "xgi4": 0.29,
+        "minshare4": 0.87,
         "oppstr": 0.5
       },
       "fixtures": [
         "BRE (H)"
       ],
-      "xp": 2.43,
+      "xp": 2.95,
       "xpgw": {
-        "17": 2.43,
-        "18": 2.6,
-        "19": 2.12,
-        "20": 3.04,
-        "21": 2.36
+        "17": 2.95,
+        "18": 3.12,
+        "19": 2.63,
+        "20": 3.55,
+        "21": 2.87
       },
       "fixgw": {
         "17": "BRE (H)",
@@ -7847,27 +8039,27 @@
       "team": "BHA",
       "pos": 2,
       "cost": 4.9,
-      "status": "d",
-      "news": "Unspecified injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "selected_pct": 0.1,
       "v1gw": 50,
       "rated": true,
       "f": {
-        "pts4": 3.75,
-        "xgi4": 0.09,
-        "minshare4": 0.75,
+        "pts4": 5.25,
+        "xgi4": 0.18,
+        "minshare4": 1,
         "oppstr": 1.75
       },
       "fixtures": [
         "FUL (A)"
       ],
-      "xp": 2.15,
+      "xp": 3.16,
       "xpgw": {
-        "17": 2.15,
-        "18": 2.07,
-        "19": 2.58,
-        "20": 2.68,
-        "21": 1.72
+        "17": 3.16,
+        "18": 3.08,
+        "19": 3.59,
+        "20": 3.69,
+        "21": 2.72
       },
       "fixgw": {
         "17": "FUL (A)",
@@ -7903,7 +8095,7 @@
       "cost": 4.9,
       "status": "a",
       "news": "",
-      "selected_pct": 12.2,
+      "selected_pct": 12.3,
       "v1gw": 45,
       "rated": true,
       "f": {
@@ -8027,7 +8219,7 @@
       "cost": 5.4,
       "status": "a",
       "news": "",
-      "selected_pct": 14.6,
+      "selected_pct": 14.9,
       "v1gw": 50,
       "rated": true,
       "f": {
@@ -8316,10 +8508,10 @@
       "name": "Calvert-Lewin",
       "team": "LEE",
       "pos": 4,
-      "cost": 6.4,
+      "cost": 6.5,
       "status": "a",
       "news": "",
-      "selected_pct": 26.8,
+      "selected_pct": 27.8,
       "v1gw": 60,
       "rated": true,
       "f": {
@@ -8541,7 +8733,7 @@
       "cost": 6.4,
       "status": "d",
       "news": "Knee injury - 25% chance of playing",
-      "selected_pct": 12.6,
+      "selected_pct": 12.3,
       "v1gw": 65,
       "rated": true,
       "f": {
@@ -8687,7 +8879,7 @@
       "cost": 5.3,
       "status": "a",
       "news": "",
-      "selected_pct": 8.3,
+      "selected_pct": 8.4,
       "v1gw": 50,
       "rated": true,
       "f": {
@@ -8779,7 +8971,7 @@
       "cost": 8.1,
       "status": "a",
       "news": "",
-      "selected_pct": 37,
+      "selected_pct": 37.2,
       "v1gw": 75,
       "rated": true,
       "f": {
@@ -8814,7 +9006,7 @@
       "cost": 7,
       "status": "a",
       "news": "",
-      "selected_pct": 4.8,
+      "selected_pct": 5.1,
       "v1gw": 70,
       "rated": false,
       "reason": "cold start: under 180 recent minutes",
@@ -8833,7 +9025,7 @@
       "cost": 6.9,
       "status": "a",
       "news": "",
-      "selected_pct": 17.1,
+      "selected_pct": 16.9,
       "v1gw": 70,
       "rated": true,
       "f": {
@@ -9106,25 +9298,25 @@
       "cost": 9.2,
       "status": "a",
       "news": "",
-      "selected_pct": 24.4,
+      "selected_pct": 23.9,
       "v1gw": 90,
       "rated": true,
       "f": {
         "pts4": 2,
-        "xgi4": 0.36,
+        "xgi4": 0.35,
         "minshare4": 0.86,
         "oppstr": 0.75
       },
       "fixtures": [
         "HUL (A)"
       ],
-      "xp": 2.76,
+      "xp": 2.73,
       "xpgw": {
-        "17": 2.76,
-        "18": 2.75,
-        "19": 3.76,
-        "20": 3.01,
-        "21": 3.48
+        "17": 2.73,
+        "18": 2.72,
+        "19": 3.74,
+        "20": 2.98,
+        "21": 3.45
       },
       "fixgw": {
         "17": "HUL (A)",
@@ -9217,7 +9409,7 @@
       "cost": 5.4,
       "status": "a",
       "news": "",
-      "selected_pct": 6.4,
+      "selected_pct": 6.3,
       "v1gw": 55,
       "rated": true,
       "f": {
@@ -9252,7 +9444,7 @@
       "cost": 5.2,
       "status": "a",
       "news": "",
-      "selected_pct": 11,
+      "selected_pct": 11.1,
       "v1gw": 50,
       "rated": true,
       "f": {
@@ -9392,7 +9584,7 @@
       "name": "Rúben",
       "team": "MCI",
       "pos": 2,
-      "cost": 5.5,
+      "cost": 5.4,
       "status": "a",
       "news": "",
       "selected_pct": 1.7,
@@ -9592,7 +9784,7 @@
       "name": "Foden",
       "team": "MCI",
       "pos": 3,
-      "cost": 6.8,
+      "cost": 6.7,
       "status": "a",
       "news": "",
       "selected_pct": 1.5,
@@ -9611,10 +9803,10 @@
       "name": "Cherki",
       "team": "MCI",
       "pos": 3,
-      "cost": 7.5,
+      "cost": 7.4,
       "status": "a",
       "news": "",
-      "selected_pct": 18.6,
+      "selected_pct": 18.4,
       "v1gw": 75,
       "rated": false,
       "reason": "cold start: under 180 recent minutes",
@@ -9874,7 +10066,7 @@
       "cost": 15.9,
       "status": "a",
       "news": "",
-      "selected_pct": 78.6,
+      "selected_pct": 78.7,
       "v1gw": 155,
       "rated": true,
       "f": {
@@ -9909,25 +10101,25 @@
       "cost": 4.7,
       "status": "a",
       "news": "",
-      "selected_pct": 6,
+      "selected_pct": 5.9,
       "v1gw": 50,
       "rated": true,
       "f": {
-        "pts4": 1.5,
+        "pts4": 2,
         "xgi4": 0,
-        "minshare4": 0.75,
+        "minshare4": 1,
         "oppstr": 1.25
       },
       "fixtures": [
         "NFO (H)"
       ],
-      "xp": 2.5,
+      "xp": 3.03,
       "xpgw": {
-        "17": 2.5,
-        "18": 2.68,
-        "19": 2.28,
-        "20": 2.43,
-        "21": 1.55
+        "17": 3.03,
+        "18": 3.21,
+        "19": 2.8,
+        "20": 2.95,
+        "21": 2.07
       },
       "fixgw": {
         "17": "NFO (H)",
@@ -10024,21 +10216,21 @@
       "v1gw": 50,
       "rated": true,
       "f": {
-        "pts4": 1.75,
-        "xgi4": 0.11,
-        "minshare4": 0.53,
+        "pts4": 2.5,
+        "xgi4": 0.2,
+        "minshare4": 0.78,
         "oppstr": 1.25
       },
       "fixtures": [
         "NFO (H)"
       ],
-      "xp": 1.76,
+      "xp": 2.56,
       "xpgw": {
-        "17": 1.76,
-        "18": 1.94,
-        "19": 1.54,
-        "20": 1.69,
-        "21": 0.81
+        "17": 2.56,
+        "18": 2.74,
+        "19": 2.34,
+        "20": 2.48,
+        "21": 1.6
       },
       "fixgw": {
         "17": "NFO (H)",
@@ -10057,8 +10249,24 @@
       "news": "",
       "selected_pct": 3.8,
       "v1gw": 50,
-      "rated": false,
-      "reason": "cold start: under 180 recent minutes",
+      "rated": true,
+      "f": {
+        "pts4": 1.75,
+        "xgi4": 0.18,
+        "minshare4": 0.71,
+        "oppstr": 1.25
+      },
+      "fixtures": [
+        "NFO (H)"
+      ],
+      "xp": 2.43,
+      "xpgw": {
+        "17": 2.43,
+        "18": 2.61,
+        "19": 2.21,
+        "20": 2.35,
+        "21": 1.47
+      },
       "fixgw": {
         "17": "NFO (H)",
         "18": "SUN (H)",
@@ -10150,25 +10358,25 @@
       "cost": 4.2,
       "status": "a",
       "news": "",
-      "selected_pct": 2.8,
+      "selected_pct": 2.7,
       "v1gw": 45,
       "rated": true,
       "f": {
-        "pts4": 2.25,
+        "pts4": 2.5,
         "xgi4": 0.2,
-        "minshare4": 0.63,
+        "minshare4": 0.88,
         "oppstr": 1.25
       },
       "fixtures": [
         "NFO (H)"
       ],
-      "xp": 2.06,
+      "xp": 2.52,
       "xpgw": {
-        "17": 2.06,
-        "18": 2.24,
-        "19": 1.84,
-        "20": 1.98,
-        "21": 1.1
+        "17": 2.52,
+        "18": 2.7,
+        "19": 2.3,
+        "20": 2.44,
+        "21": 1.56
       },
       "fixgw": {
         "17": "NFO (H)",
@@ -10223,25 +10431,25 @@
       "cost": 11.7,
       "status": "a",
       "news": "",
-      "selected_pct": 19.7,
+      "selected_pct": 19.8,
       "v1gw": 120,
       "rated": true,
       "f": {
-        "pts4": 5,
-        "xgi4": 0.46,
-        "minshare4": 0.75,
+        "pts4": 8.75,
+        "xgi4": 0.85,
+        "minshare4": 1,
         "oppstr": 1.25
       },
       "fixtures": [
         "NFO (H)"
       ],
-      "xp": 3.46,
+      "xp": 5.79,
       "xpgw": {
-        "17": 3.46,
-        "18": 3.56,
-        "19": 2.99,
-        "20": 3.32,
-        "21": 2.84
+        "17": 5.79,
+        "18": 5.89,
+        "19": 5.32,
+        "20": 5.65,
+        "21": 5.18
       },
       "fixgw": {
         "17": "NFO (H)",
@@ -10255,28 +10463,28 @@
       "name": "Mbeumo",
       "team": "MUN",
       "pos": 3,
-      "cost": 7.6,
+      "cost": 7.5,
       "status": "a",
       "news": "",
-      "selected_pct": 11.6,
+      "selected_pct": 11.5,
       "v1gw": 80,
       "rated": true,
       "f": {
-        "pts4": 3,
-        "xgi4": 0.57,
-        "minshare4": 0.58,
+        "pts4": 3.5,
+        "xgi4": 0.67,
+        "minshare4": 0.8,
         "oppstr": 1.25
       },
       "fixtures": [
         "NFO (H)"
       ],
-      "xp": 3.37,
+      "xp": 4.06,
       "xpgw": {
-        "17": 3.37,
-        "18": 3.47,
-        "19": 2.9,
-        "20": 3.23,
-        "21": 2.76
+        "17": 4.06,
+        "18": 4.17,
+        "19": 3.6,
+        "20": 3.93,
+        "21": 3.45
       },
       "fixgw": {
         "17": "NFO (H)",
@@ -10291,9 +10499,9 @@
       "team": "MUN",
       "pos": 3,
       "cost": 7.7,
-      "status": "d",
-      "news": "Unspecified injury - 75% chance of playing",
-      "selected_pct": 5.5,
+      "status": "a",
+      "news": "",
+      "selected_pct": 5.4,
       "v1gw": 80,
       "rated": false,
       "reason": "cold start: under 180 recent minutes",
@@ -10336,20 +10544,20 @@
       "rated": true,
       "f": {
         "pts4": 1.5,
-        "xgi4": 0.18,
-        "minshare4": 0.5,
+        "xgi4": 0.25,
+        "minshare4": 0.63,
         "oppstr": 1.25
       },
       "fixtures": [
         "NFO (H)"
       ],
-      "xp": 2.2,
+      "xp": 2.56,
       "xpgw": {
-        "17": 2.2,
-        "18": 2.3,
-        "19": 1.73,
-        "20": 2.06,
-        "21": 1.59
+        "17": 2.56,
+        "18": 2.66,
+        "19": 2.09,
+        "20": 2.42,
+        "21": 1.95
       },
       "fixgw": {
         "17": "NFO (H)",
@@ -10387,8 +10595,24 @@
       "news": "",
       "selected_pct": 1,
       "v1gw": 55,
-      "rated": false,
-      "reason": "cold start: under 180 recent minutes",
+      "rated": true,
+      "f": {
+        "pts4": 2,
+        "xgi4": 0.1,
+        "minshare4": 0.54,
+        "oppstr": 1.25
+      },
+      "fixtures": [
+        "NFO (H)"
+      ],
+      "xp": 2.28,
+      "xpgw": {
+        "17": 2.28,
+        "18": 2.39,
+        "19": 1.81,
+        "20": 2.15,
+        "21": 1.67
+      },
       "fixgw": {
         "17": "NFO (H)",
         "18": "SUN (H)",
@@ -10705,7 +10929,7 @@
       "cost": 4.8,
       "status": "d",
       "news": "Ankle injury - 75% chance of playing",
-      "selected_pct": 0.9,
+      "selected_pct": 0.8,
       "v1gw": 50,
       "rated": true,
       "f": {
@@ -10817,21 +11041,21 @@
       "v1gw": 70,
       "rated": true,
       "f": {
-        "pts4": 3.25,
-        "xgi4": 0.23,
-        "minshare4": 0.64,
+        "pts4": 3.75,
+        "xgi4": 0.27,
+        "minshare4": 0.86,
         "oppstr": 2.25
       },
       "fixtures": [
         "CRY (A)"
       ],
-      "xp": 2.65,
+      "xp": 3.25,
       "xpgw": {
-        "17": 2.65,
-        "18": 2.68,
-        "19": 3.25,
-        "20": 2.79,
-        "21": 2.38
+        "17": 3.25,
+        "18": 3.28,
+        "19": 3.85,
+        "20": 3.38,
+        "21": 2.98
       },
       "fixgw": {
         "17": "CRY (A)",
@@ -10848,7 +11072,7 @@
       "cost": 6.5,
       "status": "a",
       "news": "",
-      "selected_pct": 23.5,
+      "selected_pct": 24,
       "v1gw": 60,
       "rated": true,
       "f": {
@@ -10906,7 +11130,7 @@
       "v1gw": 55,
       "rated": true,
       "f": {
-        "pts4": 2,
+        "pts4": 1.75,
         "xgi4": 0.23,
         "minshare4": 0.75,
         "oppstr": 1.75
@@ -10914,13 +11138,13 @@
       "fixtures": [
         "BOU (H)"
       ],
-      "xp": 2.97,
+      "xp": 2.9,
       "xpgw": {
-        "17": 2.97,
-        "18": 2.78,
-        "19": 2.33,
-        "20": 2.49,
-        "21": 2.73
+        "17": 2.9,
+        "18": 2.71,
+        "19": 2.26,
+        "20": 2.43,
+        "21": 2.66
       },
       "fixgw": {
         "17": "BOU (H)",
@@ -11137,7 +11361,7 @@
       "cost": 5.7,
       "status": "s",
       "news": "Suspended until 30 Dec",
-      "selected_pct": 5.9,
+      "selected_pct": 5.8,
       "v1gw": 60,
       "rated": false,
       "reason": "cold start: under 180 recent minutes",
@@ -11198,21 +11422,21 @@
       "v1gw": 50,
       "rated": true,
       "f": {
-        "pts4": 2.5,
+        "pts4": 3,
         "xgi4": 0,
-        "minshare4": 0.75,
+        "minshare4": 1,
         "oppstr": 2.25
       },
       "fixtures": [
         "MUN (A)"
       ],
-      "xp": 2.36,
+      "xp": 2.88,
       "xpgw": {
-        "17": 2.36,
-        "18": 2.1,
-        "19": 2.83,
-        "20": 2.42,
-        "21": 2.05
+        "17": 2.88,
+        "18": 2.62,
+        "19": 3.36,
+        "20": 2.95,
+        "21": 2.57
       },
       "fixgw": {
         "17": "MUN (A)",
@@ -11252,21 +11476,21 @@
       "v1gw": 50,
       "rated": true,
       "f": {
-        "pts4": 2.25,
+        "pts4": 2.5,
         "xgi4": 0.07,
-        "minshare4": 0.69,
+        "minshare4": 0.71,
         "oppstr": 2.25
       },
       "fixtures": [
         "MUN (A)"
       ],
-      "xp": 1.75,
+      "xp": 1.85,
       "xpgw": {
-        "17": 1.75,
-        "18": 1.49,
-        "19": 2.23,
-        "20": 1.82,
-        "21": 1.45
+        "17": 1.85,
+        "18": 1.6,
+        "19": 2.33,
+        "20": 1.92,
+        "21": 1.55
       },
       "fixgw": {
         "17": "MUN (A)",
@@ -11319,9 +11543,9 @@
       "team": "NFO",
       "pos": 2,
       "cost": 5.5,
-      "status": "s",
-      "news": "Suspended until 27 Dec",
-      "selected_pct": 1.8,
+      "status": "a",
+      "news": "",
+      "selected_pct": 1.7,
       "v1gw": 55,
       "rated": true,
       "f": {
@@ -11379,21 +11603,21 @@
       "v1gw": 45,
       "rated": true,
       "f": {
-        "pts4": 2.75,
-        "xgi4": 0.02,
-        "minshare4": 0.75,
+        "pts4": 3.25,
+        "xgi4": 0.05,
+        "minshare4": 1,
         "oppstr": 2.25
       },
       "fixtures": [
         "MUN (A)"
       ],
-      "xp": 1.86,
+      "xp": 2.45,
       "xpgw": {
-        "17": 1.86,
-        "18": 1.6,
-        "19": 2.33,
-        "20": 1.92,
-        "21": 1.55
+        "17": 2.45,
+        "18": 2.19,
+        "19": 2.92,
+        "20": 2.52,
+        "21": 2.14
       },
       "fixgw": {
         "17": "MUN (A)",
@@ -11505,25 +11729,25 @@
       "cost": 8,
       "status": "a",
       "news": "",
-      "selected_pct": 15.8,
+      "selected_pct": 15.5,
       "v1gw": 80,
       "rated": true,
       "f": {
-        "pts4": 3.25,
-        "xgi4": 0.49,
-        "minshare4": 0.75,
+        "pts4": 3.75,
+        "xgi4": 0.58,
+        "minshare4": 1,
         "oppstr": 2.25
       },
       "fixtures": [
         "MUN (A)"
       ],
-      "xp": 2.93,
+      "xp": 3.68,
       "xpgw": {
-        "17": 2.93,
-        "18": 2.58,
-        "19": 3.32,
-        "20": 3.02,
-        "21": 2.71
+        "17": 3.68,
+        "18": 3.33,
+        "19": 4.07,
+        "20": 3.77,
+        "21": 3.46
       },
       "fixgw": {
         "17": "MUN (A)",
@@ -11596,8 +11820,24 @@
       "news": "",
       "selected_pct": 0.4,
       "v1gw": 55,
-      "rated": false,
-      "reason": "cold start: under 180 recent minutes",
+      "rated": true,
+      "f": {
+        "pts4": 5.25,
+        "xgi4": 0.48,
+        "minshare4": 0.56,
+        "oppstr": 2.25
+      },
+      "fixtures": [
+        "MUN (A)"
+      ],
+      "xp": 3.92,
+      "xpgw": {
+        "17": 3.92,
+        "18": 3.57,
+        "19": 4.31,
+        "20": 4.01,
+        "21": 3.7
+      },
       "fixgw": {
         "17": "MUN (A)",
         "18": "NEW (A)",
@@ -11712,21 +11952,21 @@
       "v1gw": 45,
       "rated": true,
       "f": {
-        "pts4": 3.25,
+        "pts4": 3.5,
         "xgi4": 0.1,
-        "minshare4": 0.55,
+        "minshare4": 0.58,
         "oppstr": 2.25
       },
       "fixtures": [
         "MUN (A)"
       ],
-      "xp": 2.07,
+      "xp": 2.19,
       "xpgw": {
-        "17": 2.07,
-        "18": 1.72,
-        "19": 2.46,
-        "20": 2.16,
-        "21": 1.85
+        "17": 2.19,
+        "18": 1.84,
+        "19": 2.58,
+        "20": 2.28,
+        "21": 1.97
       },
       "fixgw": {
         "17": "MUN (A)",
@@ -11857,7 +12097,7 @@
       "cost": 4.5,
       "status": "a",
       "news": "",
-      "selected_pct": 16.7,
+      "selected_pct": 16.6,
       "v1gw": 45,
       "rated": true,
       "f": {
@@ -11988,21 +12228,21 @@
       "v1gw": 50,
       "rated": true,
       "f": {
-        "pts4": 2.75,
-        "xgi4": 0.01,
-        "minshare4": 0.75,
+        "pts4": 5,
+        "xgi4": 0.08,
+        "minshare4": 1,
         "oppstr": 1.75
       },
       "fixtures": [
         "EVE (A)"
       ],
-      "xp": 1.79,
+      "xp": 2.96,
       "xpgw": {
-        "17": 1.79,
-        "18": 1.84,
-        "19": 1.91,
-        "20": 2.34,
-        "21": 1.41
+        "17": 2.96,
+        "18": 3.01,
+        "19": 3.08,
+        "20": 3.51,
+        "21": 2.58
       },
       "fixgw": {
         "17": "EVE (A)",
@@ -12089,25 +12329,25 @@
       "cost": 5.6,
       "status": "a",
       "news": "",
-      "selected_pct": 14.5,
+      "selected_pct": 14.6,
       "v1gw": 50,
       "rated": true,
       "f": {
-        "pts4": 4.5,
-        "xgi4": 0.11,
-        "minshare4": 0.75,
+        "pts4": 6,
+        "xgi4": 0.12,
+        "minshare4": 1,
         "oppstr": 1.75
       },
       "fixtures": [
         "FUL (A)"
       ],
-      "xp": 2.3,
+      "xp": 3.12,
       "xpgw": {
-        "17": 2.3,
-        "18": 2.23,
-        "19": 2.73,
-        "20": 2.83,
-        "21": 1.87
+        "17": 3.12,
+        "18": 3.04,
+        "19": 3.54,
+        "20": 3.64,
+        "21": 2.68
       },
       "fixgw": {
         "17": "FUL (A)",
@@ -12330,25 +12570,25 @@
       "cost": 6.2,
       "status": "a",
       "news": "",
-      "selected_pct": 1.3,
+      "selected_pct": 1.4,
       "v1gw": 65,
       "rated": true,
       "f": {
         "pts4": 3.25,
-        "xgi4": 0.49,
+        "xgi4": 0.46,
         "minshare4": 0.66,
         "oppstr": 1.75
       },
       "fixtures": [
         "BOU (H)"
       ],
-      "xp": 3.86,
+      "xp": 3.79,
       "xpgw": {
-        "17": 3.86,
-        "18": 3.66,
-        "19": 3.22,
-        "20": 3.38,
-        "21": 3.62
+        "17": 3.79,
+        "18": 3.59,
+        "19": 3.14,
+        "20": 3.31,
+        "21": 3.54
       },
       "fixgw": {
         "17": "BOU (H)",
@@ -12492,7 +12732,7 @@
       "name": "Gray",
       "team": "TOT",
       "pos": 3,
-      "cost": 4.9,
+      "cost": 4.8,
       "status": "a",
       "news": "",
       "selected_pct": 0.2,
@@ -12603,9 +12843,9 @@
       "xpgw": {
         "17": 3.43,
         "18": 3.23,
-        "19": 2.79,
+        "19": 2.78,
         "20": 2.95,
-        "21": 3.19
+        "21": 3.18
       },
       "fixgw": {
         "17": "BOU (H)",
@@ -12664,21 +12904,21 @@
       "v1gw": 50,
       "rated": true,
       "f": {
-        "pts4": 3,
+        "pts4": 3.25,
         "xgi4": 0,
-        "minshare4": 0.75,
+        "minshare4": 1,
         "oppstr": 1.75
       },
       "fixtures": [
         "EVE (A)"
       ],
-      "xp": 2.37,
+      "xp": 2.83,
       "xpgw": {
-        "17": 2.37,
-        "18": 2.42,
-        "19": 2.49,
-        "20": 2.92,
-        "21": 1.99
+        "17": 2.83,
+        "18": 2.88,
+        "19": 2.94,
+        "20": 3.38,
+        "21": 2.45
       },
       "fixgw": {
         "17": "EVE (A)",
@@ -12756,21 +12996,21 @@
       "v1gw": 55,
       "rated": true,
       "f": {
-        "pts4": 3.75,
-        "xgi4": 0.17,
-        "minshare4": 0.75,
+        "pts4": 5.5,
+        "xgi4": 0.24,
+        "minshare4": 1,
         "oppstr": 1.75
       },
       "fixtures": [
         "EVE (A)"
       ],
-      "xp": 2.28,
+      "xp": 3.32,
       "xpgw": {
-        "17": 2.28,
-        "18": 2.33,
-        "19": 2.39,
-        "20": 2.83,
-        "21": 1.9
+        "17": 3.32,
+        "18": 3.37,
+        "19": 3.44,
+        "20": 3.87,
+        "21": 2.94
       },
       "fixgw": {
         "17": "EVE (A)",
@@ -12787,25 +13027,25 @@
       "cost": 4.1,
       "status": "a",
       "news": "",
-      "selected_pct": 2.2,
+      "selected_pct": 2.3,
       "v1gw": 45,
       "rated": true,
       "f": {
-        "pts4": 5.5,
-        "xgi4": 0.41,
-        "minshare4": 0.75,
+        "pts4": 7.5,
+        "xgi4": 0.66,
+        "minshare4": 1,
         "oppstr": 1.75
       },
       "fixtures": [
         "EVE (A)"
       ],
-      "xp": 2.89,
+      "xp": 4.41,
       "xpgw": {
-        "17": 2.89,
-        "18": 2.94,
-        "19": 3.01,
-        "20": 3.44,
-        "21": 2.51
+        "17": 4.41,
+        "18": 4.46,
+        "19": 4.53,
+        "20": 4.96,
+        "21": 4.03
       },
       "fixgw": {
         "17": "EVE (A)",
@@ -12845,21 +13085,21 @@
       "v1gw": 45,
       "rated": true,
       "f": {
-        "pts4": 3,
-        "xgi4": 0,
-        "minshare4": 0.75,
+        "pts4": 3.25,
+        "xgi4": 0.07,
+        "minshare4": 1,
         "oppstr": 1.75
       },
       "fixtures": [
         "EVE (A)"
       ],
-      "xp": 1.81,
+      "xp": 2.41,
       "xpgw": {
-        "17": 1.81,
-        "18": 1.86,
-        "19": 1.92,
-        "20": 2.36,
-        "21": 1.43
+        "17": 2.41,
+        "18": 2.46,
+        "19": 2.52,
+        "20": 2.96,
+        "21": 2.03
       },
       "fixgw": {
         "17": "EVE (A)",
@@ -12918,21 +13158,21 @@
       "v1gw": 40,
       "rated": true,
       "f": {
-        "pts4": 4.75,
-        "xgi4": 0.25,
-        "minshare4": 0.75,
+        "pts4": 5,
+        "xgi4": 0.26,
+        "minshare4": 1,
         "oppstr": 1.75
       },
       "fixtures": [
         "EVE (A)"
       ],
-      "xp": 2.87,
+      "xp": 3.34,
       "xpgw": {
-        "17": 2.87,
-        "18": 2.92,
-        "19": 2.99,
-        "20": 3.42,
-        "21": 2.49
+        "17": 3.34,
+        "18": 3.39,
+        "19": 3.45,
+        "20": 3.89,
+        "21": 2.95
       },
       "fixgw": {
         "17": "EVE (A)",
@@ -13042,27 +13282,27 @@
       "team": "SUN",
       "pos": 3,
       "cost": 4.7,
-      "status": "d",
-      "news": "Calf injury - 75% chance of playing",
+      "status": "a",
+      "news": "",
       "selected_pct": 0.2,
       "v1gw": 50,
       "rated": true,
       "f": {
-        "pts4": 2,
-        "xgi4": 0.04,
-        "minshare4": 0.5,
+        "pts4": 2.25,
+        "xgi4": 0.06,
+        "minshare4": 0.57,
         "oppstr": 1.75
       },
       "fixtures": [
         "EVE (A)"
       ],
-      "xp": 1.61,
+      "xp": 1.84,
       "xpgw": {
-        "17": 1.61,
-        "18": 1.7,
-        "19": 1.79,
-        "20": 2.03,
-        "21": 1.47
+        "17": 1.84,
+        "18": 1.93,
+        "19": 2.02,
+        "20": 2.26,
+        "21": 1.69
       },
       "fixgw": {
         "17": "EVE (A)",
@@ -13192,8 +13432,24 @@
       "news": "",
       "selected_pct": 0.1,
       "v1gw": 50,
-      "rated": false,
-      "reason": "cold start: under 180 recent minutes",
+      "rated": true,
+      "f": {
+        "pts4": 1.25,
+        "xgi4": 0.02,
+        "minshare4": 0.58,
+        "oppstr": 1.75
+      },
+      "fixtures": [
+        "EVE (A)"
+      ],
+      "xp": 1.75,
+      "xpgw": {
+        "17": 1.75,
+        "18": 1.85,
+        "19": 1.93,
+        "20": 2.17,
+        "21": 1.61
+      },
       "fixgw": {
         "17": "EVE (A)",
         "18": "MUN (A)",
@@ -13207,8 +13463,8 @@
       "team": "SUN",
       "pos": 4,
       "cost": 5.6,
-      "status": "a",
-      "news": "",
+      "status": "d",
+      "news": "Hamstring injury - 75% chance of playing",
       "selected_pct": 3.3,
       "v1gw": 60,
       "rated": false,
@@ -13322,8 +13578,24 @@
       "news": "",
       "selected_pct": 3.5,
       "v1gw": 65,
-      "rated": false,
-      "reason": "cold start: under 180 recent minutes",
+      "rated": true,
+      "f": {
+        "pts4": 4,
+        "xgi4": 0.32,
+        "minshare4": 0.51,
+        "oppstr": 2.25
+      },
+      "fixtures": [
+        "CRY (A)"
+      ],
+      "xp": 3.14,
+      "xpgw": {
+        "17": 3.14,
+        "18": 3.17,
+        "19": 3.74,
+        "20": 3.27,
+        "21": 2.87
+      },
       "fixgw": {
         "17": "CRY (A)",
         "18": "FUL (A)",
@@ -13343,21 +13615,21 @@
       "v1gw": 50,
       "rated": true,
       "f": {
-        "pts4": 2.75,
-        "xgi4": 0.02,
-        "minshare4": 0.75,
+        "pts4": 3.75,
+        "xgi4": 0.06,
+        "minshare4": 0.96,
         "oppstr": 2.25
       },
       "fixtures": [
         "MUN (A)"
       ],
-      "xp": 2.24,
+      "xp": 2.93,
       "xpgw": {
-        "17": 2.24,
-        "18": 1.89,
-        "19": 2.63,
-        "20": 2.33,
-        "21": 2.02
+        "17": 2.93,
+        "18": 2.58,
+        "19": 3.32,
+        "20": 3.02,
+        "21": 2.7
       },
       "fixgw": {
         "17": "MUN (A)",
@@ -13523,7 +13795,7 @@
       "cost": 5.3,
       "status": "a",
       "news": "",
-      "selected_pct": 7.4,
+      "selected_pct": 7.5,
       "v1gw": 50,
       "rated": true,
       "f": {
@@ -13654,21 +13926,21 @@
       "v1gw": 50,
       "rated": true,
       "f": {
-        "pts4": 3,
-        "xgi4": 0.06,
-        "minshare4": 0.51,
+        "pts4": 4,
+        "xgi4": 0.07,
+        "minshare4": 0.72,
         "oppstr": 0.5
       },
       "fixtures": [
         "BRE (H)"
       ],
-      "xp": 1.98,
+      "xp": 2.61,
       "xpgw": {
-        "17": 1.98,
-        "18": 2.15,
-        "19": 1.67,
-        "20": 2.58,
-        "21": 1.91
+        "17": 2.61,
+        "18": 2.78,
+        "19": 2.29,
+        "20": 3.21,
+        "21": 2.53
       },
       "fixgw": {
         "17": "BRE (H)",
@@ -13685,7 +13957,7 @@
       "cost": 4.7,
       "status": "a",
       "news": "",
-      "selected_pct": 14.6,
+      "selected_pct": 14.7,
       "v1gw": 45,
       "rated": true,
       "f": {
@@ -13774,7 +14046,7 @@
       "name": "Stroud",
       "team": "HUL",
       "pos": 3,
-      "cost": 4.9,
+      "cost": 4.8,
       "status": "i",
       "news": "Calf injury - Unknown return date",
       "selected_pct": 0.1,
@@ -13834,7 +14106,7 @@
       "cost": 5.5,
       "status": "s",
       "news": "Suspended until 30 Dec",
-      "selected_pct": 5.5,
+      "selected_pct": 5.2,
       "v1gw": 55,
       "rated": true,
       "f": {
@@ -13908,21 +14180,21 @@
       "v1gw": 55,
       "rated": true,
       "f": {
-        "pts4": 2.75,
-        "xgi4": 0.06,
-        "minshare4": 0.75,
+        "pts4": 3.5,
+        "xgi4": 0.17,
+        "minshare4": 1,
         "oppstr": 2.25
       },
       "fixtures": [
         "MUN (A)"
       ],
-      "xp": 1.91,
+      "xp": 2.75,
       "xpgw": {
-        "17": 1.91,
-        "18": 1.65,
-        "19": 2.38,
-        "20": 1.97,
-        "21": 1.6
+        "17": 2.75,
+        "18": 2.49,
+        "19": 3.22,
+        "20": 2.81,
+        "21": 2.44
       },
       "fixgw": {
         "17": "MUN (A)",
@@ -14178,21 +14450,21 @@
       "v1gw": 55,
       "rated": true,
       "f": {
-        "pts4": 1.25,
-        "xgi4": 0.19,
-        "minshare4": 0.63,
+        "pts4": 1.75,
+        "xgi4": 0.29,
+        "minshare4": 0.84,
         "oppstr": 0.5
       },
       "fixtures": [
         "BRE (H)"
       ],
-      "xp": 2.15,
+      "xp": 2.85,
       "xpgw": {
-        "17": 2.15,
-        "18": 2.32,
-        "19": 1.84,
-        "20": 2.76,
-        "21": 2.08
+        "17": 2.85,
+        "18": 3.01,
+        "19": 2.53,
+        "20": 3.45,
+        "21": 2.77
       },
       "fixgw": {
         "17": "BRE (H)",
@@ -14214,20 +14486,20 @@
       "rated": true,
       "f": {
         "pts4": 1.25,
-        "xgi4": 0.01,
-        "minshare4": 0.72,
+        "xgi4": 0.02,
+        "minshare4": 0.97,
         "oppstr": 0.5
       },
       "fixtures": [
         "BRE (H)"
       ],
-      "xp": 1.61,
+      "xp": 2.03,
       "xpgw": {
-        "17": 1.61,
-        "18": 1.59,
-        "19": 1.24,
-        "20": 2.25,
-        "21": 1.67
+        "17": 2.03,
+        "18": 2,
+        "19": 1.65,
+        "20": 2.67,
+        "21": 2.09
       },
       "fixgw": {
         "17": "BRE (H)",
@@ -14355,7 +14627,7 @@
       "cost": 4.5,
       "status": "a",
       "news": "",
-      "selected_pct": 0.6,
+      "selected_pct": 0.7,
       "v1gw": 45,
       "rated": true,
       "f": {
@@ -14520,7 +14792,7 @@
       "cost": 4.3,
       "status": "i",
       "news": "Knee injury - Unknown return date",
-      "selected_pct": 1.4,
+      "selected_pct": 1.3,
       "v1gw": 45,
       "rated": false,
       "reason": "cold start: under 180 recent minutes",
@@ -14615,7 +14887,7 @@
       "cost": 4,
       "status": "u",
       "news": "has joined  Real Salt Lake on loan for the rest of the seaon.",
-      "selected_pct": 0.1,
+      "selected_pct": 0,
       "v1gw": 40,
       "rated": false,
       "reason": "cold start: under 180 recent minutes",
@@ -14676,21 +14948,21 @@
       "v1gw": null,
       "rated": true,
       "f": {
-        "pts4": 3.25,
-        "xgi4": 0.11,
-        "minshare4": 0.75,
+        "pts4": 4,
+        "xgi4": 0.14,
+        "minshare4": 1,
         "oppstr": 1.75
       },
       "fixtures": [
         "EVE (A)"
       ],
-      "xp": 2.44,
+      "xp": 3.11,
       "xpgw": {
-        "17": 2.44,
-        "18": 2.53,
-        "19": 2.62,
-        "20": 2.86,
-        "21": 2.29
+        "17": 3.11,
+        "18": 3.2,
+        "19": 3.29,
+        "20": 3.53,
+        "21": 2.96
       },
       "fixgw": {
         "17": "EVE (A)",
@@ -14815,7 +15087,7 @@
       "name": "Palacios",
       "team": "IPS",
       "pos": 3,
-      "cost": 5,
+      "cost": 4.9,
       "status": "i",
       "news": "Hamstring injury - Unknown return date",
       "selected_pct": 0,
@@ -15234,21 +15506,21 @@
       "v1gw": null,
       "rated": true,
       "f": {
-        "pts4": 1.75,
-        "xgi4": 0.05,
-        "minshare4": 0.5,
+        "pts4": 3.25,
+        "xgi4": 0.06,
+        "minshare4": 0.75,
         "oppstr": 1.75
       },
       "fixtures": [
         "FUL (A)"
       ],
-      "xp": 1.62,
+      "xp": 2.45,
       "xpgw": {
-        "17": 1.62,
-        "18": 1.48,
-        "19": 2.13,
-        "20": 2.1,
-        "21": 1.27
+        "17": 2.45,
+        "18": 2.31,
+        "19": 2.96,
+        "20": 2.93,
+        "21": 2.1
       },
       "fixgw": {
         "17": "FUL (A)",
@@ -15336,27 +15608,27 @@
       "team": "CRY",
       "pos": 2,
       "cost": 4.3,
-      "status": "a",
-      "news": "",
+      "status": "d",
+      "news": "Leg injury - 75% chance of playing",
       "selected_pct": 0.2,
       "v1gw": null,
       "rated": true,
       "f": {
-        "pts4": 1.5,
+        "pts4": 2,
         "xgi4": 0.03,
-        "minshare4": 0.57,
+        "minshare4": 0.79,
         "oppstr": 1.25
       },
       "fixtures": [
         "ARS (H)"
       ],
-      "xp": 1.6,
+      "xp": 2.08,
       "xpgw": {
-        "17": 1.6,
-        "18": 2.03,
-        "19": 1.07,
-        "20": 1.5,
-        "21": 1.53
+        "17": 2.08,
+        "18": 2.51,
+        "19": 1.55,
+        "20": 1.98,
+        "21": 2.01
       },
       "fixgw": {
         "17": "ARS (H)",
@@ -15430,10 +15702,26 @@
       "cost": 5.4,
       "status": "a",
       "news": "",
-      "selected_pct": 0,
+      "selected_pct": 0.1,
       "v1gw": null,
-      "rated": false,
-      "reason": "cold start: under 180 recent minutes",
+      "rated": true,
+      "f": {
+        "pts4": 7.25,
+        "xgi4": 0.35,
+        "minshare4": 0.53,
+        "oppstr": 1.25
+      },
+      "fixtures": [
+        "ARS (H)"
+      ],
+      "xp": 4.23,
+      "xpgw": {
+        "17": 4.23,
+        "18": 4.47,
+        "19": 3.65,
+        "20": 4.26,
+        "21": 3.93
+      },
       "fixgw": {
         "17": "ARS (H)",
         "18": "BOU (H)",
@@ -15576,7 +15864,7 @@
       "name": "Graham",
       "team": "EVE",
       "pos": 3,
-      "cost": 4.4,
+      "cost": 4.3,
       "status": "a",
       "news": "",
       "selected_pct": 0.1,
@@ -16156,6 +16444,63 @@
         "19": "BHA (A)",
         "20": "NEW (H)",
         "21": "AVL (A)"
+      }
+    },
+    "684": {
+      "name": "Munro",
+      "team": "MUN",
+      "pos": 2,
+      "cost": 4,
+      "status": "a",
+      "news": "",
+      "selected_pct": 0,
+      "v1gw": null,
+      "rated": false,
+      "reason": "cold start: fewer than 4 recent gameweeks",
+      "fixgw": {
+        "17": "NFO (H)",
+        "18": "SUN (H)",
+        "19": "BHA (A)",
+        "20": "NEW (H)",
+        "21": "AVL (A)"
+      }
+    },
+    "685": {
+      "name": "Whittaker",
+      "team": "SUN",
+      "pos": 3,
+      "cost": 4.5,
+      "status": "a",
+      "news": "",
+      "selected_pct": 0,
+      "v1gw": null,
+      "rated": false,
+      "reason": "cold start: fewer than 4 recent gameweeks",
+      "fixgw": {
+        "17": "EVE (A)",
+        "18": "MUN (A)",
+        "19": "HUL (H)",
+        "20": "LIV (H)",
+        "21": "CHE (A)"
+      }
+    },
+    "686": {
+      "name": "Benetton",
+      "team": "CRY",
+      "pos": 1,
+      "cost": 4,
+      "status": "a",
+      "news": "",
+      "selected_pct": 0,
+      "v1gw": null,
+      "rated": false,
+      "reason": "cold start: fewer than 4 recent gameweeks",
+      "fixgw": {
+        "17": "ARS (H)",
+        "18": "BOU (H)",
+        "19": "BRE (A)",
+        "20": "CHE (H)",
+        "21": "LIV (A)"
       }
     }
   }
