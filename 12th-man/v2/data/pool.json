@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T01:18:23.222Z",
+  "generated_at": "2026-12-22T03:21:48.429Z",
   "model": "docs/09 v1 coefficients (unchanged). xpgw holds trailing features constant across the horizon; doubles count as two matches; blanks are 0. Evidence fields (recent, form, consistency inputs) are raw official data, not projections.",
   "model_version": "v1",
   "gameweek": 17,
@@ -236,7 +236,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 42.7,
-      "ep_next": 2,
+      "ep_next": 2.2,
       "chance_next": 100,
       "v1gw": 60,
       "recent": [
@@ -323,7 +323,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.1,
-      "ep_next": 0.2,
+      "ep_next": 0,
       "chance_next": null,
       "v1gw": 50,
       "recent": [
@@ -466,8 +466,8 @@
       "cost": 8.3,
       "status": "a",
       "news": "",
-      "selected_pct": 30.4,
-      "ep_next": 3.2,
+      "selected_pct": 30.6,
+      "ep_next": 3.6,
       "chance_next": null,
       "v1gw": 80,
       "recent": [
@@ -554,7 +554,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 1.6,
-      "ep_next": 1.8,
+      "ep_next": 2,
       "chance_next": 100,
       "v1gw": 65,
       "recent": [
@@ -626,7 +626,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 1.4,
-      "ep_next": 0.8,
+      "ep_next": 1,
       "chance_next": 100,
       "v1gw": 60,
       "recent": [
@@ -781,11 +781,11 @@
       "name": "Calafiori",
       "team": "ARS",
       "pos": 2,
-      "cost": 5.6,
+      "cost": 5.5,
       "status": "a",
       "news": "",
-      "selected_pct": 39.6,
-      "ep_next": 1.3,
+      "selected_pct": 39,
+      "ep_next": 1.4,
       "chance_next": 100,
       "v1gw": 55,
       "recent": [
@@ -857,7 +857,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.7,
-      "ep_next": 2,
+      "ep_next": 2.4,
       "chance_next": 100,
       "v1gw": 55,
       "recent": [
@@ -907,7 +907,7 @@
           "gw": 16,
           "pts": 7,
           "mins": 90,
-          "xgi": 0.19
+          "xgi": 0.29
         }
       ],
       "fixgw": {
@@ -922,18 +922,18 @@
       "f": {
         "pts4": 2.75,
         "pts2": 4,
-        "xgi4": 0.07,
-        "xgi2": 0.1,
+        "xgi4": 0.1,
+        "xgi2": 0.14,
         "minshare4": 0.63
       },
-      "xp": 1.82,
+      "xp": 1.88,
       "xpgw": {
-        "17": 1.82,
-        "18": 2.07,
-        "19": 2.65,
-        "20": 2.09,
-        "21": 1.66,
-        "22": 2.24
+        "17": 1.88,
+        "18": 2.13,
+        "19": 2.71,
+        "20": 2.14,
+        "21": 1.72,
+        "22": 2.3
       }
     },
     "10": {
@@ -943,8 +943,8 @@
       "cost": 5.2,
       "status": "a",
       "news": "",
-      "selected_pct": 3.3,
-      "ep_next": 3,
+      "selected_pct": 3.4,
+      "ep_next": 3.6,
       "chance_next": 100,
       "v1gw": 55,
       "recent": [
@@ -994,7 +994,7 @@
           "gw": 16,
           "pts": 8,
           "mins": 74,
-          "xgi": 0.59
+          "xgi": 0.55
         }
       ],
       "fixgw": {
@@ -1009,18 +1009,18 @@
       "f": {
         "pts4": 4.5,
         "pts2": 5,
-        "xgi4": 0.28,
-        "xgi2": 0.33,
+        "xgi4": 0.27,
+        "xgi2": 0.32,
         "minshare4": 0.62
       },
-      "xp": 2.47,
+      "xp": 2.44,
       "xpgw": {
-        "17": 2.47,
-        "18": 2.72,
-        "19": 3.3,
-        "20": 2.73,
-        "21": 2.31,
-        "22": 2.89
+        "17": 2.44,
+        "18": 2.7,
+        "19": 3.27,
+        "20": 2.71,
+        "21": 2.29,
+        "22": 2.86
       }
     },
     "11": {
@@ -1102,7 +1102,7 @@
       "cost": 9.4,
       "status": "i",
       "news": "Thigh injury - Expected back 27 Dec",
-      "selected_pct": 4.6,
+      "selected_pct": 4.5,
       "ep_next": 0,
       "chance_next": 0,
       "v1gw": 95,
@@ -1261,8 +1261,8 @@
       "cost": 6.2,
       "status": "a",
       "news": "",
-      "selected_pct": 1.2,
-      "ep_next": 4.3,
+      "selected_pct": 1.1,
+      "ep_next": 3.2,
       "chance_next": null,
       "v1gw": 65,
       "recent": [
@@ -1348,8 +1348,8 @@
       "cost": 6.8,
       "status": "a",
       "news": "",
-      "selected_pct": 19.7,
-      "ep_next": 4.5,
+      "selected_pct": 19.8,
+      "ep_next": 4.4,
       "chance_next": null,
       "v1gw": 65,
       "recent": [
@@ -1399,7 +1399,7 @@
           "gw": 16,
           "pts": 2,
           "mins": 82,
-          "xgi": 0.07
+          "xgi": 0.1
         }
       ],
       "fixgw": {
@@ -1414,18 +1414,18 @@
       "f": {
         "pts4": 5.25,
         "pts2": 8.5,
-        "xgi4": 0.52,
-        "xgi2": 0.71,
+        "xgi4": 0.53,
+        "xgi2": 0.72,
         "minshare4": 0.9
       },
-      "xp": 4.23,
+      "xp": 4.25,
       "xpgw": {
-        "17": 4.23,
-        "18": 4.26,
-        "19": 4.83,
-        "20": 4.36,
-        "21": 3.96,
-        "22": 4.42
+        "17": 4.25,
+        "18": 4.27,
+        "19": 4.84,
+        "20": 4.38,
+        "21": 3.97,
+        "22": 4.44
       }
     },
     "16": {
@@ -1436,7 +1436,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.8,
-      "ep_next": 3.2,
+      "ep_next": 2.2,
       "chance_next": 100,
       "v1gw": 65,
       "recent": [
@@ -1486,7 +1486,7 @@
           "gw": 16,
           "pts": 2,
           "mins": 74,
-          "xgi": 0.23
+          "xgi": 0.41
         }
       ],
       "fixgw": {
@@ -1501,18 +1501,18 @@
       "f": {
         "pts4": 2.25,
         "pts2": 2,
-        "xgi4": 0.2,
-        "xgi2": 0.23,
+        "xgi4": 0.24,
+        "xgi2": 0.32,
         "minshare4": 0.81
       },
-      "xp": 2.59,
+      "xp": 2.69,
       "xpgw": {
-        "17": 2.59,
-        "18": 2.62,
-        "19": 3.19,
-        "20": 2.72,
-        "21": 2.32,
-        "22": 2.78
+        "17": 2.69,
+        "18": 2.72,
+        "19": 3.29,
+        "20": 2.82,
+        "21": 2.42,
+        "22": 2.88
       }
     },
     "17": {
@@ -1523,7 +1523,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.3,
-      "ep_next": 1.5,
+      "ep_next": 1.6,
       "chance_next": null,
       "v1gw": 60,
       "recent": [
@@ -1739,7 +1739,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.1,
-      "ep_next": 0.5,
+      "ep_next": 0.6,
       "chance_next": 100,
       "v1gw": 55,
       "recent": [
@@ -2099,7 +2099,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 2.8,
-      "ep_next": 0.8,
+      "ep_next": 1,
       "chance_next": null,
       "v1gw": 75,
       "recent": [
@@ -2170,7 +2170,7 @@
       "cost": 7.4,
       "status": "a",
       "news": "",
-      "selected_pct": 6.5,
+      "selected_pct": 6.7,
       "ep_next": 5,
       "chance_next": 100,
       "v1gw": 75,
@@ -2221,7 +2221,7 @@
           "gw": 16,
           "pts": 8,
           "mins": 90,
-          "xgi": 0.68
+          "xgi": 0.53
         }
       ],
       "fixgw": {
@@ -2236,18 +2236,18 @@
       "f": {
         "pts4": 4.25,
         "pts2": 7,
-        "xgi4": 0.4,
-        "xgi2": 0.79,
+        "xgi4": 0.36,
+        "xgi2": 0.72,
         "minshare4": 0.66
       },
-      "xp": 3.69,
+      "xp": 3.6,
       "xpgw": {
-        "17": 3.69,
-        "18": 3.72,
-        "19": 4.29,
-        "20": 3.82,
-        "21": 3.42,
-        "22": 3.88
+        "17": 3.6,
+        "18": 3.63,
+        "19": 4.2,
+        "20": 3.74,
+        "21": 3.33,
+        "22": 3.79
       }
     },
     "27": {
@@ -2330,7 +2330,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 3.1,
-      "ep_next": 2,
+      "ep_next": 2.4,
       "chance_next": 100,
       "v1gw": 50,
       "recent": [
@@ -2378,8 +2378,8 @@
         },
         {
           "gw": 16,
-          "pts": 0,
-          "mins": 0,
+          "pts": 1,
+          "mins": 90,
           "xgi": 0
         }
       ],
@@ -2393,20 +2393,20 @@
       },
       "rated": true,
       "f": {
-        "pts4": 2.25,
-        "pts2": 1,
+        "pts4": 2.5,
+        "pts2": 1.5,
         "xgi4": 0,
         "xgi2": 0,
-        "minshare4": 0.75
+        "minshare4": 1
       },
-      "xp": 2.6,
+      "xp": 3.05,
       "xpgw": {
-        "17": 2.6,
-        "18": 2.52,
-        "19": 2.56,
-        "20": 2.14,
-        "21": 2.82,
-        "22": 2.21
+        "17": 3.05,
+        "18": 2.97,
+        "19": 3.01,
+        "20": 2.59,
+        "21": 3.27,
+        "22": 2.67
       }
     },
     "29": {
@@ -2560,7 +2560,7 @@
       "cost": 4.6,
       "status": "a",
       "news": "",
-      "selected_pct": 16.9,
+      "selected_pct": 16.7,
       "ep_next": 1,
       "chance_next": 100,
       "v1gw": 45,
@@ -2648,7 +2648,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 2.9,
-      "ep_next": 1,
+      "ep_next": 2.4,
       "chance_next": 100,
       "v1gw": 45,
       "recent": [
@@ -2696,8 +2696,8 @@
         },
         {
           "gw": 16,
-          "pts": 0,
-          "mins": 0,
+          "pts": 6,
+          "mins": 77,
           "xgi": 0
         }
       ],
@@ -2709,8 +2709,23 @@
         "21": "MUN (H)",
         "22": "FUL (A)"
       },
-      "rated": false,
-      "reason": "cold start: under 180 recent minutes"
+      "rated": true,
+      "f": {
+        "pts4": 3,
+        "pts2": 3.5,
+        "xgi4": 0.12,
+        "xgi2": 0,
+        "minshare4": 0.68
+      },
+      "xp": 2.4,
+      "xpgw": {
+        "17": 2.4,
+        "18": 2.6,
+        "19": 2.2,
+        "20": 2.05,
+        "21": 2.55,
+        "22": 2.13
+      }
     },
     "33": {
       "name": "Mings",
@@ -2720,7 +2735,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.3,
-      "ep_next": 1,
+      "ep_next": 1.4,
       "chance_next": 100,
       "v1gw": 45,
       "recent": [
@@ -2768,8 +2783,8 @@
         },
         {
           "gw": 16,
-          "pts": 0,
-          "mins": 0,
+          "pts": 1,
+          "mins": 12,
           "xgi": 0
         }
       ],
@@ -2792,7 +2807,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.4,
-      "ep_next": 2.3,
+      "ep_next": 3,
       "chance_next": 100,
       "v1gw": 45,
       "recent": [
@@ -2840,8 +2855,8 @@
         },
         {
           "gw": 16,
-          "pts": 0,
-          "mins": 0,
+          "pts": 8,
+          "mins": 90,
           "xgi": 0
         }
       ],
@@ -2855,20 +2870,20 @@
       },
       "rated": true,
       "f": {
-        "pts4": 0.75,
-        "pts2": 0.5,
+        "pts4": 2.75,
+        "pts2": 4.5,
         "xgi4": 0.12,
         "xgi2": 0,
-        "minshare4": 0.54
+        "minshare4": 0.79
       },
-      "xp": 1.68,
+      "xp": 2.62,
       "xpgw": {
-        "17": 1.68,
-        "18": 1.88,
-        "19": 1.49,
-        "20": 1.33,
-        "21": 1.84,
-        "22": 1.41
+        "17": 2.62,
+        "18": 2.82,
+        "19": 2.43,
+        "20": 2.27,
+        "21": 2.78,
+        "22": 2.35
       }
     },
     "35": {
@@ -2951,7 +2966,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.5,
-      "ep_next": 2.7,
+      "ep_next": 3.8,
       "chance_next": 100,
       "v1gw": 45,
       "recent": [
@@ -2999,9 +3014,9 @@
         },
         {
           "gw": 16,
-          "pts": 0,
-          "mins": 0,
-          "xgi": 0
+          "pts": 8,
+          "mins": 90,
+          "xgi": 0.35
         }
       ],
       "fixgw": {
@@ -3014,20 +3029,20 @@
       },
       "rated": true,
       "f": {
-        "pts4": 2.5,
-        "pts2": 4,
-        "xgi4": 0.04,
-        "xgi2": 0.02,
-        "minshare4": 0.75
+        "pts4": 4.5,
+        "pts2": 8,
+        "xgi4": 0.13,
+        "xgi2": 0.19,
+        "minshare4": 1
       },
-      "xp": 2.41,
+      "xp": 3.55,
       "xpgw": {
-        "17": 2.41,
-        "18": 2.61,
-        "19": 2.22,
-        "20": 2.06,
-        "21": 2.56,
-        "22": 2.14
+        "17": 3.55,
+        "18": 3.75,
+        "19": 3.36,
+        "20": 3.2,
+        "21": 3.71,
+        "22": 3.28
       }
     },
     "37": {
@@ -3269,7 +3284,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 42.2,
-      "ep_next": 3.7,
+      "ep_next": 3.8,
       "chance_next": null,
       "v1gw": 75,
       "recent": [
@@ -3317,9 +3332,9 @@
         },
         {
           "gw": 16,
-          "pts": 0,
-          "mins": 0,
-          "xgi": 0
+          "pts": 2,
+          "mins": 90,
+          "xgi": 0.18
         }
       ],
       "fixgw": {
@@ -3332,20 +3347,20 @@
       },
       "rated": true,
       "f": {
-        "pts4": 3.75,
-        "pts2": 5,
-        "xgi4": 0.26,
-        "xgi2": 0.07,
-        "minshare4": 0.75
+        "pts4": 4.25,
+        "pts2": 6,
+        "xgi4": 0.3,
+        "xgi2": 0.16,
+        "minshare4": 1
       },
-      "xp": 3.16,
+      "xp": 3.79,
       "xpgw": {
-        "17": 3.16,
-        "18": 3.02,
-        "19": 3.07,
-        "20": 2.88,
-        "21": 3.31,
-        "22": 2.69
+        "17": 3.79,
+        "18": 3.65,
+        "19": 3.7,
+        "20": 3.51,
+        "21": 3.94,
+        "22": 3.32
       }
     },
     "41": {
@@ -3356,7 +3371,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.8,
-      "ep_next": 2.2,
+      "ep_next": 2.6,
       "chance_next": null,
       "v1gw": 60,
       "recent": [
@@ -3404,9 +3419,9 @@
         },
         {
           "gw": 16,
-          "pts": 0,
-          "mins": 0,
-          "xgi": 0
+          "pts": 1,
+          "mins": 12,
+          "xgi": 0.01
         }
       ],
       "fixgw": {
@@ -3417,8 +3432,23 @@
         "21": "MUN (H)",
         "22": "FUL (A)"
       },
-      "rated": false,
-      "reason": "cold start: under 180 recent minutes"
+      "rated": true,
+      "f": {
+        "pts4": 3.25,
+        "pts2": 2.5,
+        "xgi4": 0.38,
+        "xgi2": 0.32,
+        "minshare4": 0.5
+      },
+      "xp": 2.79,
+      "xpgw": {
+        "17": 2.79,
+        "18": 2.94,
+        "19": 2.58,
+        "20": 2.52,
+        "21": 3.06,
+        "22": 2.55
+      }
     },
     "42": {
       "name": "Guessand",
@@ -3659,7 +3689,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 3.4,
-      "ep_next": 2,
+      "ep_next": 2.6,
       "chance_next": null,
       "v1gw": 55,
       "recent": [
@@ -3707,9 +3737,9 @@
         },
         {
           "gw": 16,
-          "pts": 0,
-          "mins": 0,
-          "xgi": 0
+          "pts": 2,
+          "mins": 87,
+          "xgi": 0.1
         }
       ],
       "fixgw": {
@@ -3722,20 +3752,20 @@
       },
       "rated": true,
       "f": {
-        "pts4": 2.5,
-        "pts2": 3,
-        "xgi4": 0.27,
-        "xgi2": 0.38,
-        "minshare4": 0.71
+        "pts4": 3,
+        "pts2": 4,
+        "xgi4": 0.29,
+        "xgi2": 0.43,
+        "minshare4": 0.96
       },
-      "xp": 2.98,
+      "xp": 3.55,
       "xpgw": {
-        "17": 2.98,
-        "18": 3.13,
-        "19": 2.77,
-        "20": 2.71,
-        "21": 3.25,
-        "22": 2.74
+        "17": 3.55,
+        "18": 3.7,
+        "19": 3.34,
+        "20": 3.28,
+        "21": 3.82,
+        "22": 3.31
       }
     },
     "46": {
@@ -3746,7 +3776,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.2,
-      "ep_next": 0.5,
+      "ep_next": 0.6,
       "chance_next": 100,
       "v1gw": 50,
       "recent": [
@@ -3794,8 +3824,8 @@
         },
         {
           "gw": 16,
-          "pts": 0,
-          "mins": 0,
+          "pts": 1,
+          "mins": 2,
           "xgi": 0
         }
       ],
@@ -3814,11 +3844,11 @@
       "name": "Kamara",
       "team": "AVL",
       "pos": 3,
-      "cost": 5,
+      "cost": 4.9,
       "status": "a",
       "news": "",
       "selected_pct": 0.3,
-      "ep_next": 2,
+      "ep_next": 2.4,
       "chance_next": 100,
       "v1gw": 50,
       "recent": [
@@ -3866,8 +3896,8 @@
         },
         {
           "gw": 16,
-          "pts": 0,
-          "mins": 0,
+          "pts": 3,
+          "mins": 90,
           "xgi": 0
         }
       ],
@@ -3879,8 +3909,23 @@
         "21": "MUN (H)",
         "22": "FUL (A)"
       },
-      "rated": false,
-      "reason": "cold start: under 180 recent minutes"
+      "rated": true,
+      "f": {
+        "pts4": 2.25,
+        "pts2": 4,
+        "xgi4": 0.02,
+        "xgi2": 0.03,
+        "minshare4": 0.63
+      },
+      "xp": 2.4,
+      "xpgw": {
+        "17": 2.4,
+        "18": 2.55,
+        "19": 2.19,
+        "20": 2.13,
+        "21": 2.67,
+        "22": 2.16
+      }
     },
     "48": {
       "name": "Onana",
@@ -4177,8 +4222,8 @@
       "cost": 5,
       "status": "a",
       "news": "",
-      "selected_pct": 2,
-      "ep_next": 5,
+      "selected_pct": 2.6,
+      "ep_next": 8.4,
       "chance_next": 100,
       "v1gw": 50,
       "recent": [
@@ -4226,9 +4271,9 @@
         },
         {
           "gw": 16,
-          "pts": 0,
-          "mins": 0,
-          "xgi": 0
+          "pts": 15,
+          "mins": 72,
+          "xgi": 1.05
         }
       ],
       "fixgw": {
@@ -4249,8 +4294,8 @@
       "cost": 6.2,
       "status": "a",
       "news": "",
-      "selected_pct": 8.1,
-      "ep_next": 4,
+      "selected_pct": 8.3,
+      "ep_next": 6.8,
       "chance_next": 100,
       "v1gw": 60,
       "recent": [
@@ -4298,9 +4343,9 @@
         },
         {
           "gw": 16,
-          "pts": 0,
-          "mins": 0,
-          "xgi": 0
+          "pts": 11,
+          "mins": 77,
+          "xgi": 0.33
         }
       ],
       "fixgw": {
@@ -4313,20 +4358,20 @@
       },
       "rated": true,
       "f": {
-        "pts4": 3.5,
-        "pts2": 5.5,
-        "xgi4": 0.34,
-        "xgi2": 0.46,
-        "minshare4": 0.51
+        "pts4": 6.25,
+        "pts2": 11,
+        "xgi4": 0.42,
+        "xgi2": 0.62,
+        "minshare4": 0.72
       },
-      "xp": 3.11,
+      "xp": 4.39,
       "xpgw": {
-        "17": 3.11,
-        "18": 3.26,
-        "19": 2.9,
-        "20": 2.84,
-        "21": 3.38,
-        "22": 2.87
+        "17": 4.39,
+        "18": 4.54,
+        "19": 4.18,
+        "20": 4.12,
+        "21": 4.66,
+        "22": 4.15
       }
     },
     "54": {
@@ -4334,11 +4379,11 @@
       "team": "AVL",
       "pos": 3,
       "cost": 5.5,
-      "status": "a",
-      "news": "",
+      "status": "s",
+      "news": "Suspended until 2 Jan",
       "selected_pct": 0.1,
-      "ep_next": 4.5,
-      "chance_next": 100,
+      "ep_next": 0,
+      "chance_next": 0,
       "v1gw": 55,
       "recent": [
         {
@@ -4385,8 +4430,8 @@
         },
         {
           "gw": 16,
-          "pts": 0,
-          "mins": 0,
+          "pts": -2,
+          "mins": 54,
           "xgi": 0
         }
       ],
@@ -4400,20 +4445,20 @@
       },
       "rated": true,
       "f": {
-        "pts4": 4,
-        "pts2": 3,
+        "pts4": 3.5,
+        "pts2": 2,
         "xgi4": 0.12,
         "xgi2": 0.1,
-        "minshare4": 0.6
+        "minshare4": 0.75
       },
-      "xp": 2.66,
+      "xp": 2.75,
       "xpgw": {
-        "17": 2.66,
-        "18": 2.81,
-        "19": 2.45,
-        "20": 2.39,
-        "21": 2.93,
-        "22": 2.42
+        "17": 2.75,
+        "18": 2.9,
+        "19": 2.54,
+        "20": 2.48,
+        "21": 3.02,
+        "22": 2.51
       }
     },
     "55": {
@@ -4568,7 +4613,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 3.9,
-      "ep_next": 3.2,
+      "ep_next": 2.6,
       "chance_next": null,
       "v1gw": 45,
       "recent": [
@@ -4798,8 +4843,8 @@
       "cost": 5.9,
       "status": "a",
       "news": "",
-      "selected_pct": 13.2,
-      "ep_next": 6.7,
+      "selected_pct": 13.3,
+      "ep_next": 5.2,
       "chance_next": null,
       "v1gw": 55,
       "recent": [
@@ -4886,7 +4931,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 3.4,
-      "ep_next": 2.5,
+      "ep_next": 1.8,
       "chance_next": null,
       "v1gw": 55,
       "recent": [
@@ -4973,7 +5018,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.1,
-      "ep_next": 0.5,
+      "ep_next": 0.4,
       "chance_next": null,
       "v1gw": 50,
       "recent": [
@@ -5117,7 +5162,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.3,
-      "ep_next": 3.7,
+      "ep_next": 3.2,
       "chance_next": null,
       "v1gw": 45,
       "recent": [
@@ -5348,7 +5393,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 1.9,
-      "ep_next": 2.2,
+      "ep_next": 2,
       "chance_next": null,
       "v1gw": 65,
       "recent": [
@@ -5431,11 +5476,11 @@
       "name": "Tavernier",
       "team": "BOU",
       "pos": 3,
-      "cost": 6.9,
+      "cost": 6.8,
       "status": "a",
       "news": "",
-      "selected_pct": 36.8,
-      "ep_next": 4.3,
+      "selected_pct": 35.9,
+      "ep_next": 3.6,
       "chance_next": null,
       "v1gw": 60,
       "recent": [
@@ -5522,7 +5567,7 @@
       "status": "d",
       "news": "Head injury - 75% chance of playing",
       "selected_pct": 2.1,
-      "ep_next": 1.4,
+      "ep_next": 1.7,
       "chance_next": 75,
       "v1gw": 60,
       "recent": [
@@ -5609,7 +5654,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 1.4,
-      "ep_next": 3.5,
+      "ep_next": 2.4,
       "chance_next": 100,
       "v1gw": 60,
       "recent": [
@@ -5696,7 +5741,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.1,
-      "ep_next": 0.3,
+      "ep_next": 0.2,
       "chance_next": null,
       "v1gw": 50,
       "recent": [
@@ -5768,7 +5813,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0,
-      "ep_next": 0.5,
+      "ep_next": 0.4,
       "chance_next": 100,
       "v1gw": 50,
       "recent": [
@@ -5840,7 +5885,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.3,
-      "ep_next": 3.5,
+      "ep_next": 3.6,
       "chance_next": 100,
       "v1gw": 50,
       "recent": [
@@ -5927,7 +5972,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0,
-      "ep_next": 0.8,
+      "ep_next": 1,
       "chance_next": 100,
       "v1gw": 50,
       "recent": [
@@ -5999,7 +6044,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0,
-      "ep_next": 1,
+      "ep_next": 0.6,
       "chance_next": 100,
       "v1gw": 50,
       "recent": [
@@ -6143,7 +6188,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0,
-      "ep_next": 1.3,
+      "ep_next": 1.6,
       "chance_next": 100,
       "v1gw": 50,
       "recent": [
@@ -6286,8 +6331,8 @@
       "cost": 6.8,
       "status": "a",
       "news": "",
-      "selected_pct": 32,
-      "ep_next": 3.5,
+      "selected_pct": 31.1,
+      "ep_next": 3,
       "chance_next": null,
       "v1gw": 60,
       "recent": [
@@ -6446,7 +6491,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.2,
-      "ep_next": 0.3,
+      "ep_next": 0.4,
       "chance_next": 100,
       "v1gw": 60,
       "recent": [
@@ -6517,7 +6562,7 @@
       "cost": 5,
       "status": "s",
       "news": "Suspended until 30 Dec",
-      "selected_pct": 6.3,
+      "selected_pct": 6.2,
       "ep_next": 0,
       "chance_next": 0,
       "v1gw": 50,
@@ -6676,7 +6721,7 @@
       "cost": 5.4,
       "status": "i",
       "news": "Knee injury - Expected back 26 Dec",
-      "selected_pct": 0.7,
+      "selected_pct": 0.6,
       "ep_next": 0,
       "chance_next": 0,
       "v1gw": 55,
@@ -6922,7 +6967,7 @@
       "cost": 4.7,
       "status": "a",
       "news": "",
-      "selected_pct": 6.2,
+      "selected_pct": 6.3,
       "ep_next": 4.3,
       "chance_next": 100,
       "v1gw": 45,
@@ -7241,7 +7286,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.1,
-      "ep_next": 2.5,
+      "ep_next": 2.4,
       "chance_next": null,
       "v1gw": 45,
       "recent": [
@@ -7471,7 +7516,7 @@
       "cost": 5.8,
       "status": "a",
       "news": "",
-      "selected_pct": 6.7,
+      "selected_pct": 6.6,
       "ep_next": 1.8,
       "chance_next": 100,
       "v1gw": 60,
@@ -7543,7 +7588,7 @@
       "cost": 6.3,
       "status": "a",
       "news": "",
-      "selected_pct": 3.4,
+      "selected_pct": 3.8,
       "ep_next": 7,
       "chance_next": null,
       "v1gw": 65,
@@ -8021,7 +8066,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.8,
-      "ep_next": 0.8,
+      "ep_next": 0.6,
       "chance_next": 100,
       "v1gw": 50,
       "recent": [
@@ -8308,7 +8353,7 @@
       "cost": 5.9,
       "status": "a",
       "news": "",
-      "selected_pct": 0.4,
+      "selected_pct": 0.5,
       "ep_next": 4.8,
       "chance_next": null,
       "v1gw": 60,
@@ -8395,7 +8440,7 @@
       "cost": 7.8,
       "status": "a",
       "news": "",
-      "selected_pct": 8.4,
+      "selected_pct": 8.7,
       "ep_next": 2.7,
       "chance_next": 100,
       "v1gw": 80,
@@ -8623,10 +8668,10 @@
       "name": "Verbruggen",
       "team": "BHA",
       "pos": 1,
-      "cost": 4.9,
+      "cost": 5,
       "status": "a",
       "news": "",
-      "selected_pct": 28.3,
+      "selected_pct": 28.4,
       "ep_next": 5.5,
       "chance_next": null,
       "v1gw": 45,
@@ -8714,7 +8759,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.8,
-      "ep_next": 2.7,
+      "ep_next": 2.8,
       "chance_next": null,
       "v1gw": 45,
       "recent": [
@@ -8872,8 +8917,8 @@
       "cost": 5.2,
       "status": "a",
       "news": "",
-      "selected_pct": 20.4,
-      "ep_next": 3,
+      "selected_pct": 20.3,
+      "ep_next": 2.4,
       "chance_next": 100,
       "v1gw": 50,
       "recent": [
@@ -9118,7 +9163,7 @@
       "cost": 5.8,
       "status": "a",
       "news": "",
-      "selected_pct": 54.5,
+      "selected_pct": 54.7,
       "ep_next": 5,
       "chance_next": null,
       "v1gw": 45,
@@ -9652,7 +9697,7 @@
       "cost": 5.8,
       "status": "a",
       "news": "",
-      "selected_pct": 0,
+      "selected_pct": 0.1,
       "ep_next": 1.5,
       "chance_next": 100,
       "v1gw": 60,
@@ -9811,7 +9856,7 @@
       "cost": 6.4,
       "status": "a",
       "news": "",
-      "selected_pct": 49.7,
+      "selected_pct": 49.8,
       "ep_next": 5,
       "chance_next": null,
       "v1gw": 55,
@@ -10042,7 +10087,7 @@
       "cost": 5,
       "status": "a",
       "news": "",
-      "selected_pct": 5.1,
+      "selected_pct": 5.5,
       "ep_next": 6.3,
       "chance_next": null,
       "v1gw": 50,
@@ -10706,7 +10751,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.6,
-      "ep_next": 1,
+      "ep_next": 1.4,
       "chance_next": 100,
       "v1gw": 60,
       "recent": [
@@ -10754,9 +10799,9 @@
         },
         {
           "gw": 16,
-          "pts": 0,
-          "mins": 0,
-          "xgi": 0
+          "pts": 2,
+          "mins": 90,
+          "xgi": 0.21
         }
       ],
       "fixgw": {
@@ -10767,8 +10812,23 @@
         "21": "SUN (H)",
         "22": "LEE (A)"
       },
-      "rated": false,
-      "reason": "cold start: under 180 recent minutes"
+      "rated": true,
+      "f": {
+        "pts4": 1.5,
+        "pts2": 1.5,
+        "xgi4": 0.11,
+        "xgi2": 0.1,
+        "minshare4": 0.56
+      },
+      "xp": 2.34,
+      "xpgw": {
+        "17": 2.34,
+        "18": 2.2,
+        "19": 2.24,
+        "20": 2.05,
+        "21": 2.49,
+        "22": 1.87
+      }
     },
     "137": {
       "name": "Tzimas",
@@ -11297,7 +11357,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.7,
-      "ep_next": 0.8,
+      "ep_next": 1,
       "chance_next": 100,
       "v1gw": 50,
       "recent": [
@@ -11345,9 +11405,9 @@
         },
         {
           "gw": 16,
-          "pts": 0,
-          "mins": 0,
-          "xgi": 0
+          "pts": 1,
+          "mins": 61,
+          "xgi": 0.05
         }
       ],
       "fixgw": {
@@ -11369,7 +11429,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.2,
-      "ep_next": 0.2,
+      "ep_next": -0.2,
       "chance_next": 100,
       "v1gw": 50,
       "recent": [
@@ -11654,11 +11714,11 @@
       "team": "CHE",
       "pos": 2,
       "cost": 4.8,
-      "status": "a",
-      "news": "",
+      "status": "s",
+      "news": "Suspended until 30 Dec",
       "selected_pct": 1,
-      "ep_next": 3,
-      "chance_next": null,
+      "ep_next": 0,
+      "chance_next": 0,
       "v1gw": 50,
       "recent": [
         {
@@ -11706,8 +11766,8 @@
         {
           "gw": 16,
           "pts": 0,
-          "mins": 0,
-          "xgi": 0
+          "mins": 90,
+          "xgi": 0.08
         }
       ],
       "fixgw": {
@@ -11722,18 +11782,18 @@
       "f": {
         "pts4": 4.25,
         "pts2": 2,
-        "xgi4": 0.37,
-        "xgi2": 0.55,
-        "minshare4": 0.75
+        "xgi4": 0.39,
+        "xgi2": 0.59,
+        "minshare4": 1
       },
-      "xp": 3.09,
+      "xp": 3.52,
       "xpgw": {
-        "17": 3.09,
-        "18": 3.01,
-        "19": 3.05,
-        "20": 2.63,
-        "21": 3.3,
-        "22": 2.7
+        "17": 3.52,
+        "18": 3.44,
+        "19": 3.48,
+        "20": 3.06,
+        "21": 3.74,
+        "22": 3.13
       }
     },
     "150": {
@@ -11816,7 +11876,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.6,
-      "ep_next": 2.5,
+      "ep_next": 3,
       "chance_next": 100,
       "v1gw": 45,
       "recent": [
@@ -11864,9 +11924,9 @@
         },
         {
           "gw": 16,
-          "pts": 0,
-          "mins": 0,
-          "xgi": 0
+          "pts": 1,
+          "mins": 90,
+          "xgi": 0.01
         }
       ],
       "fixgw": {
@@ -11879,20 +11939,20 @@
       },
       "rated": true,
       "f": {
-        "pts4": 3.25,
-        "pts2": 1.5,
+        "pts4": 3.5,
+        "pts2": 2,
         "xgi4": 0.04,
-        "xgi2": 0,
-        "minshare4": 0.58
+        "xgi2": 0.01,
+        "minshare4": 0.83
       },
-      "xp": 1.97,
+      "xp": 2.43,
       "xpgw": {
-        "17": 1.97,
-        "18": 1.89,
-        "19": 1.93,
-        "20": 1.51,
-        "21": 2.18,
-        "22": 1.58
+        "17": 2.43,
+        "18": 2.35,
+        "19": 2.39,
+        "20": 1.97,
+        "21": 2.65,
+        "22": 2.04
       }
     },
     "152": {
@@ -11903,7 +11963,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.5,
-      "ep_next": 1.3,
+      "ep_next": 1.6,
       "chance_next": 100,
       "v1gw": 55,
       "recent": [
@@ -11975,7 +12035,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.1,
-      "ep_next": 2.5,
+      "ep_next": 2.8,
       "chance_next": 100,
       "v1gw": 45,
       "recent": [
@@ -12062,7 +12122,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 16.9,
-      "ep_next": 3,
+      "ep_next": 3.4,
       "chance_next": 100,
       "v1gw": 95,
       "recent": [
@@ -12110,9 +12170,9 @@
         },
         {
           "gw": 16,
-          "pts": 0,
-          "mins": 0,
-          "xgi": 0
+          "pts": 1,
+          "mins": 28,
+          "xgi": 0.24
         }
       ],
       "fixgw": {
@@ -12125,20 +12185,20 @@
       },
       "rated": true,
       "f": {
-        "pts4": 3.5,
-        "pts2": 3.5,
-        "xgi4": 0.36,
-        "xgi2": 0.14,
-        "minshare4": 0.73
+        "pts4": 3.75,
+        "pts2": 4,
+        "xgi4": 0.42,
+        "xgi2": 0.26,
+        "minshare4": 0.81
       },
-      "xp": 3.13,
+      "xp": 3.46,
       "xpgw": {
-        "17": 3.13,
-        "18": 3,
-        "19": 3.04,
-        "20": 2.85,
-        "21": 3.28,
-        "22": 2.66
+        "17": 3.46,
+        "18": 3.32,
+        "19": 3.37,
+        "20": 3.18,
+        "21": 3.61,
+        "22": 2.99
       }
     },
     "155": {
@@ -12149,7 +12209,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 4.1,
-      "ep_next": 5.2,
+      "ep_next": 6,
       "chance_next": null,
       "v1gw": 70,
       "recent": [
@@ -12236,7 +12296,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 5.3,
-      "ep_next": 5,
+      "ep_next": 6.2,
       "chance_next": null,
       "v1gw": 65,
       "recent": [
@@ -12284,9 +12344,9 @@
         },
         {
           "gw": 16,
-          "pts": 0,
-          "mins": 0,
-          "xgi": 0
+          "pts": 2,
+          "mins": 90,
+          "xgi": 0.42
         }
       ],
       "fixgw": {
@@ -12299,20 +12359,20 @@
       },
       "rated": true,
       "f": {
-        "pts4": 5,
-        "pts2": 4.5,
-        "xgi4": 0.34,
-        "xgi2": 0.26,
-        "minshare4": 0.73
+        "pts4": 5.5,
+        "pts2": 5.5,
+        "xgi4": 0.44,
+        "xgi2": 0.46,
+        "minshare4": 0.98
       },
-      "xp": 3.44,
+      "xp": 4.21,
       "xpgw": {
-        "17": 3.44,
-        "18": 3.3,
-        "19": 3.35,
-        "20": 3.16,
-        "21": 3.59,
-        "22": 2.97
+        "17": 4.21,
+        "18": 4.07,
+        "19": 4.11,
+        "20": 3.92,
+        "21": 4.35,
+        "22": 3.74
       }
     },
     "157": {
@@ -12323,7 +12383,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 1,
-      "ep_next": 3.3,
+      "ep_next": 4,
       "chance_next": null,
       "v1gw": 65,
       "recent": [
@@ -12371,9 +12431,9 @@
         },
         {
           "gw": 16,
-          "pts": 0,
-          "mins": 0,
-          "xgi": 0
+          "pts": 2,
+          "mins": 90,
+          "xgi": 0.21
         }
       ],
       "fixgw": {
@@ -12392,11 +12452,11 @@
       "team": "CHE",
       "pos": 3,
       "cost": 5.8,
-      "status": "a",
-      "news": "",
+      "status": "d",
+      "news": "Unspecified injury - 75% chance of playing",
       "selected_pct": 0,
       "ep_next": 0,
-      "chance_next": 100,
+      "chance_next": 75,
       "v1gw": 60,
       "recent": [
         {
@@ -12467,7 +12527,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 1.2,
-      "ep_next": 4.2,
+      "ep_next": 5.6,
       "chance_next": 100,
       "v1gw": 55,
       "recent": [
@@ -12515,9 +12575,9 @@
         },
         {
           "gw": 16,
-          "pts": 0,
-          "mins": 0,
-          "xgi": 0
+          "pts": 4,
+          "mins": 90,
+          "xgi": 0.17
         }
       ],
       "fixgw": {
@@ -12530,20 +12590,20 @@
       },
       "rated": true,
       "f": {
-        "pts4": 5,
-        "pts2": 0.5,
-        "xgi4": 0.17,
-        "xgi2": 0.01,
-        "minshare4": 0.71
+        "pts4": 6,
+        "pts2": 2.5,
+        "xgi4": 0.21,
+        "xgi2": 0.1,
+        "minshare4": 0.96
       },
-      "xp": 2.78,
+      "xp": 3.54,
       "xpgw": {
-        "17": 2.78,
-        "18": 2.64,
-        "19": 2.68,
-        "20": 2.49,
-        "21": 2.92,
-        "22": 2.31
+        "17": 3.54,
+        "18": 3.4,
+        "19": 3.44,
+        "20": 3.25,
+        "21": 3.68,
+        "22": 3.07
       }
     },
     "160": {
@@ -12551,11 +12611,11 @@
       "team": "AVL",
       "pos": 3,
       "cost": 5.6,
-      "status": "n",
-      "news": "Ineligible to face parent club - Expected back 21 Dec",
+      "status": "a",
+      "news": "",
       "selected_pct": 0.2,
       "ep_next": 0,
-      "chance_next": 0,
+      "chance_next": 100,
       "v1gw": 60,
       "recent": [
         {
@@ -12626,7 +12686,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.2,
-      "ep_next": 2.3,
+      "ep_next": 3,
       "chance_next": null,
       "v1gw": 50,
       "recent": [
@@ -12674,9 +12734,9 @@
         },
         {
           "gw": 16,
-          "pts": 0,
-          "mins": 0,
-          "xgi": 0
+          "pts": 2,
+          "mins": 61,
+          "xgi": 0.04
         }
       ],
       "fixgw": {
@@ -12689,20 +12749,20 @@
       },
       "rated": true,
       "f": {
-        "pts4": 2.25,
-        "pts2": 2,
-        "xgi4": 0.02,
-        "xgi2": 0.01,
-        "minshare4": 0.71
+        "pts4": 2.75,
+        "pts2": 3,
+        "xgi4": 0.03,
+        "xgi2": 0.03,
+        "minshare4": 0.88
       },
-      "xp": 2.39,
+      "xp": 2.81,
       "xpgw": {
-        "17": 2.39,
-        "18": 2.25,
-        "19": 2.3,
-        "20": 2.11,
-        "21": 2.54,
-        "22": 1.92
+        "17": 2.81,
+        "18": 2.68,
+        "19": 2.72,
+        "20": 2.53,
+        "21": 2.96,
+        "22": 2.34
       }
     },
     "162": {
@@ -12763,7 +12823,7 @@
           "gw": 16,
           "pts": 1,
           "mins": 65,
-          "xgi": 0.01
+          "xgi": 0.02
         }
       ],
       "fixgw": {
@@ -12778,16 +12838,16 @@
       "f": {
         "pts4": 1.75,
         "pts2": 1.5,
-        "xgi4": 0.03,
-        "xgi2": 0.01,
+        "xgi4": 0.04,
+        "xgi2": 0.02,
         "minshare4": 0.67
       },
       "xp": 2.29,
       "xpgw": {
         "17": 2.29,
-        "18": 2.39,
+        "18": 2.4,
         "19": 1.82,
-        "20": 2.15,
+        "20": 2.16,
         "21": 1.68,
         "22": 2.38
       }
@@ -12872,7 +12932,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0,
-      "ep_next": 0.3,
+      "ep_next": 0.2,
       "chance_next": 100,
       "v1gw": 55,
       "recent": [
@@ -12941,11 +13001,11 @@
       "team": "CHE",
       "pos": 4,
       "cost": 7.5,
-      "status": "d",
-      "news": "Thigh injury - 75% chance of playing",
-      "selected_pct": 22.7,
-      "ep_next": 0,
-      "chance_next": 75,
+      "status": "a",
+      "news": "",
+      "selected_pct": 23.3,
+      "ep_next": 0.2,
+      "chance_next": 100,
       "v1gw": 75,
       "recent": [
         {
@@ -12992,9 +13052,9 @@
         },
         {
           "gw": 16,
-          "pts": 0,
-          "mins": 0,
-          "xgi": 0
+          "pts": 1,
+          "mins": 28,
+          "xgi": 0.04
         }
       ],
       "fixgw": {
@@ -13015,8 +13075,8 @@
       "cost": 7.1,
       "status": "a",
       "news": "",
-      "selected_pct": 31.3,
-      "ep_next": 4.5,
+      "selected_pct": 31.1,
+      "ep_next": 5.4,
       "chance_next": null,
       "v1gw": 65,
       "recent": [
@@ -13064,9 +13124,9 @@
         },
         {
           "gw": 16,
-          "pts": 0,
-          "mins": 0,
-          "xgi": 0
+          "pts": 2,
+          "mins": 87,
+          "xgi": 0.32
         }
       ],
       "fixgw": {
@@ -13079,20 +13139,20 @@
       },
       "rated": true,
       "f": {
-        "pts4": 5.75,
-        "pts2": 10,
-        "xgi4": 0.67,
-        "xgi2": 1.14,
-        "minshare4": 0.62
+        "pts4": 6.25,
+        "pts2": 11,
+        "xgi4": 0.74,
+        "xgi2": 1.29,
+        "minshare4": 0.86
       },
-      "xp": 4.81,
+      "xp": 5.51,
       "xpgw": {
-        "17": 4.81,
-        "18": 4.96,
-        "19": 4.6,
-        "20": 4.54,
-        "21": 5.08,
-        "22": 4.57
+        "17": 5.51,
+        "18": 5.66,
+        "19": 5.3,
+        "20": 5.24,
+        "21": 5.78,
+        "22": 5.27
       }
     },
     "167": {
@@ -13102,8 +13162,8 @@
       "cost": 5.3,
       "status": "a",
       "news": "",
-      "selected_pct": 1.7,
-      "ep_next": 4.2,
+      "selected_pct": 1.8,
+      "ep_next": 4.8,
       "chance_next": 100,
       "v1gw": 55,
       "recent": [
@@ -13709,7 +13769,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 6,
-      "ep_next": 1.8,
+      "ep_next": 2,
       "chance_next": 100,
       "v1gw": 40,
       "recent": [
@@ -13796,7 +13856,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 1.1,
-      "ep_next": 0.3,
+      "ep_next": 0.4,
       "chance_next": null,
       "v1gw": 40,
       "recent": [
@@ -14228,7 +14288,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.4,
-      "ep_next": 0.3,
+      "ep_next": 0.4,
       "chance_next": 100,
       "v1gw": 40,
       "recent": [
@@ -14299,8 +14359,8 @@
       "cost": 5.1,
       "status": "a",
       "news": "",
-      "selected_pct": 4.3,
-      "ep_next": 5.7,
+      "selected_pct": 4.2,
+      "ep_next": 4.8,
       "chance_next": 100,
       "v1gw": 50,
       "recent": [
@@ -14459,7 +14519,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.1,
-      "ep_next": 4,
+      "ep_next": 3.4,
       "chance_next": null,
       "v1gw": 50,
       "recent": [
@@ -14546,7 +14606,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.1,
-      "ep_next": 0.5,
+      "ep_next": 0.6,
       "chance_next": 100,
       "v1gw": 55,
       "recent": [
@@ -14690,7 +14750,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.1,
-      "ep_next": 3.5,
+      "ep_next": 3.8,
       "chance_next": null,
       "v1gw": 55,
       "recent": [
@@ -15440,7 +15500,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 1,
-      "ep_next": 2.3,
+      "ep_next": 2.4,
       "chance_next": 100,
       "v1gw": 50,
       "recent": [
@@ -15671,7 +15731,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 3.7,
-      "ep_next": 3.2,
+      "ep_next": 3.8,
       "chance_next": null,
       "v1gw": 55,
       "recent": [
@@ -15758,7 +15818,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.5,
-      "ep_next": 2.3,
+      "ep_next": 2.2,
       "chance_next": null,
       "v1gw": 50,
       "recent": [
@@ -16148,7 +16208,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0,
-      "ep_next": 1.8,
+      "ep_next": 2.2,
       "chance_next": 100,
       "v1gw": 45,
       "recent": [
@@ -16379,7 +16439,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.5,
-      "ep_next": 3.3,
+      "ep_next": 3.8,
       "chance_next": 100,
       "v1gw": 55,
       "recent": [
@@ -16466,7 +16526,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.5,
-      "ep_next": 5.8,
+      "ep_next": 4.6,
       "chance_next": 100,
       "v1gw": 55,
       "recent": [
@@ -16552,7 +16612,7 @@
       "cost": 4.2,
       "status": "a",
       "news": "",
-      "selected_pct": 4.7,
+      "selected_pct": 4.6,
       "ep_next": 0.2,
       "chance_next": null,
       "v1gw": 45,
@@ -16625,7 +16685,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.1,
-      "ep_next": 2.8,
+      "ep_next": 3.2,
       "chance_next": null,
       "v1gw": 50,
       "recent": [
@@ -16712,7 +16772,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.4,
-      "ep_next": 2.7,
+      "ep_next": 2.8,
       "chance_next": null,
       "v1gw": 50,
       "recent": [
@@ -17303,7 +17363,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.4,
-      "ep_next": 2.8,
+      "ep_next": 1.4,
       "chance_next": 100,
       "v1gw": 60,
       "recent": [
@@ -17374,8 +17434,8 @@
       "cost": 6.4,
       "status": "d",
       "news": "Thigh injury - 75% chance of playing",
-      "selected_pct": 3.6,
-      "ep_next": 4.3,
+      "selected_pct": 3.4,
+      "ep_next": 5.2,
       "chance_next": 75,
       "v1gw": 65,
       "recent": [
@@ -17462,7 +17522,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.3,
-      "ep_next": 0.5,
+      "ep_next": 0.4,
       "chance_next": 100,
       "v1gw": 55,
       "recent": [
@@ -18385,7 +18445,7 @@
       "cost": 6.7,
       "status": "a",
       "news": "",
-      "selected_pct": 6.8,
+      "selected_pct": 6.7,
       "ep_next": 3.8,
       "chance_next": null,
       "v1gw": 65,
@@ -18472,8 +18532,8 @@
       "cost": 5.6,
       "status": "a",
       "news": "",
-      "selected_pct": 4.4,
-      "ep_next": 3.2,
+      "selected_pct": 4.3,
+      "ep_next": 3.4,
       "chance_next": null,
       "v1gw": 60,
       "recent": [
@@ -18806,7 +18866,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.1,
-      "ep_next": 1.3,
+      "ep_next": 1.6,
       "chance_next": null,
       "v1gw": 55,
       "recent": [
@@ -19514,7 +19574,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 3.8,
-      "ep_next": 2.5,
+      "ep_next": 2.6,
       "chance_next": null,
       "v1gw": 45,
       "recent": [
@@ -19976,7 +20036,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.2,
-      "ep_next": 3.5,
+      "ep_next": 3.4,
       "chance_next": 100,
       "v1gw": 45,
       "recent": [
@@ -20063,7 +20123,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 1,
-      "ep_next": 1.5,
+      "ep_next": 1.6,
       "chance_next": 100,
       "v1gw": 45,
       "recent": [
@@ -20150,7 +20210,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.9,
-      "ep_next": 0.8,
+      "ep_next": 1,
       "chance_next": null,
       "v1gw": 45,
       "recent": [
@@ -20222,7 +20282,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 8.2,
-      "ep_next": 1,
+      "ep_next": 1.2,
       "chance_next": null,
       "v1gw": 40,
       "recent": [
@@ -20309,7 +20369,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 1.1,
-      "ep_next": 2.5,
+      "ep_next": 2.2,
       "chance_next": 100,
       "v1gw": 65,
       "recent": [
@@ -20396,7 +20456,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 1,
-      "ep_next": 1.8,
+      "ep_next": 2,
       "chance_next": null,
       "v1gw": 55,
       "recent": [
@@ -20555,7 +20615,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0,
-      "ep_next": 0.8,
+      "ep_next": 1,
       "chance_next": null,
       "v1gw": 55,
       "recent": [
@@ -20699,7 +20759,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.2,
-      "ep_next": 2.3,
+      "ep_next": 2,
       "chance_next": null,
       "v1gw": 50,
       "recent": [
@@ -20858,7 +20918,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.1,
-      "ep_next": 1.8,
+      "ep_next": 1.4,
       "chance_next": 100,
       "v1gw": 50,
       "recent": [
@@ -20944,7 +21004,7 @@
       "cost": 5.1,
       "status": "i",
       "news": "Ankle injury - Expected back 16 Jan",
-      "selected_pct": 1.2,
+      "selected_pct": 1.1,
       "ep_next": 0,
       "chance_next": 0,
       "v1gw": 55,
@@ -21161,7 +21221,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 1.1,
-      "ep_next": 5.2,
+      "ep_next": 4.6,
       "chance_next": null,
       "v1gw": 55,
       "recent": [
@@ -21319,7 +21379,7 @@
       "cost": 3.9,
       "status": "a",
       "news": "",
-      "selected_pct": 1.2,
+      "selected_pct": 1.1,
       "ep_next": 0,
       "chance_next": null,
       "v1gw": 40,
@@ -22315,7 +22375,7 @@
       "cost": 5,
       "status": "a",
       "news": "",
-      "selected_pct": 6.8,
+      "selected_pct": 6.7,
       "ep_next": 3.7,
       "chance_next": 100,
       "v1gw": 50,
@@ -23008,7 +23068,7 @@
       "cost": 5.5,
       "status": "i",
       "news": "Thigh injury - Unknown return date",
-      "selected_pct": 2.6,
+      "selected_pct": 2.5,
       "ep_next": 0,
       "chance_next": 0,
       "v1gw": 55,
@@ -23369,7 +23429,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.5,
-      "ep_next": 1.7,
+      "ep_next": 1.4,
       "chance_next": null,
       "v1gw": 45,
       "recent": [
@@ -23455,7 +23515,7 @@
       "cost": 3.9,
       "status": "a",
       "news": "",
-      "selected_pct": 2.9,
+      "selected_pct": 2.8,
       "ep_next": 0,
       "chance_next": null,
       "v1gw": 40,
@@ -23672,7 +23732,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 2.3,
-      "ep_next": 2.2,
+      "ep_next": 2,
       "chance_next": null,
       "v1gw": 40,
       "recent": [
@@ -23757,9 +23817,9 @@
       "pos": 2,
       "cost": 3.9,
       "status": "d",
-      "news": "Unspecified injury - 75% chance of playing",
+      "news": "Illness - 75% chance of playing",
       "selected_pct": 5.1,
-      "ep_next": 1.7,
+      "ep_next": 2,
       "chance_next": 75,
       "v1gw": 40,
       "recent": [
@@ -23846,7 +23906,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 1.1,
-      "ep_next": 0.7,
+      "ep_next": 0.6,
       "chance_next": null,
       "v1gw": 40,
       "recent": [
@@ -24077,7 +24137,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.1,
-      "ep_next": 0.3,
+      "ep_next": 0.4,
       "chance_next": null,
       "v1gw": 50,
       "recent": [
@@ -24149,7 +24209,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0,
-      "ep_next": 0.8,
+      "ep_next": 1,
       "chance_next": 100,
       "v1gw": 50,
       "recent": [
@@ -24365,7 +24425,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.1,
-      "ep_next": 1.5,
+      "ep_next": 1.6,
       "chance_next": null,
       "v1gw": 55,
       "recent": [
@@ -24509,7 +24569,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.1,
-      "ep_next": 1.7,
+      "ep_next": 1.8,
       "chance_next": 100,
       "v1gw": 55,
       "recent": [
@@ -24596,7 +24656,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 2.2,
-      "ep_next": 1.8,
+      "ep_next": 2,
       "chance_next": 100,
       "v1gw": 55,
       "recent": [
@@ -24752,11 +24812,11 @@
       "team": "IPS",
       "pos": 3,
       "cost": 5.3,
-      "status": "a",
-      "news": "",
+      "status": "d",
+      "news": "Illness - 75% chance of playing",
       "selected_pct": 0.1,
       "ep_next": 0.3,
-      "chance_next": 100,
+      "chance_next": 75,
       "v1gw": 55,
       "recent": [
         {
@@ -24899,7 +24959,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.6,
-      "ep_next": 0.3,
+      "ep_next": 0.4,
       "chance_next": null,
       "v1gw": 50,
       "recent": [
@@ -25562,7 +25622,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.4,
-      "ep_next": 0.3,
+      "ep_next": 0.2,
       "chance_next": 100,
       "v1gw": 45,
       "recent": [
@@ -25721,7 +25781,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.2,
-      "ep_next": 4.7,
+      "ep_next": 5.4,
       "chance_next": 100,
       "v1gw": 45,
       "recent": [
@@ -25966,8 +26026,8 @@
       "cost": 5.4,
       "status": "a",
       "news": "",
-      "selected_pct": 14.9,
-      "ep_next": 4.8,
+      "selected_pct": 15.1,
+      "ep_next": 5.4,
       "chance_next": null,
       "v1gw": 50,
       "recent": [
@@ -26125,7 +26185,7 @@
       "cost": 5.6,
       "status": "i",
       "news": "Thigh injury - Expected back 1 Jan",
-      "selected_pct": 0.8,
+      "selected_pct": 0.7,
       "ep_next": 0,
       "chance_next": 0,
       "v1gw": 60,
@@ -26269,7 +26329,7 @@
       "cost": 5.3,
       "status": "s",
       "news": "Suspended until 29 Dec",
-      "selected_pct": 0.8,
+      "selected_pct": 0.7,
       "ep_next": 0,
       "chance_next": 0,
       "v1gw": 55,
@@ -26357,7 +26417,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.3,
-      "ep_next": 4.7,
+      "ep_next": 5.4,
       "chance_next": null,
       "v1gw": 50,
       "recent": [
@@ -26660,7 +26720,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.1,
-      "ep_next": 2,
+      "ep_next": 2.4,
       "chance_next": 100,
       "v1gw": 50,
       "recent": [
@@ -26804,7 +26864,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.3,
-      "ep_next": 2.3,
+      "ep_next": 2.4,
       "chance_next": null,
       "v1gw": 50,
       "recent": [
@@ -26890,8 +26950,8 @@
       "cost": 6.5,
       "status": "a",
       "news": "",
-      "selected_pct": 27.8,
-      "ep_next": 7.3,
+      "selected_pct": 28.4,
+      "ep_next": 7,
       "chance_next": 100,
       "v1gw": 60,
       "recent": [
@@ -26978,7 +27038,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.3,
-      "ep_next": 1.3,
+      "ep_next": 1.6,
       "chance_next": 100,
       "v1gw": 55,
       "recent": [
@@ -27640,7 +27700,7 @@
       "cost": 6.4,
       "status": "d",
       "news": "Knee injury - 25% chance of playing",
-      "selected_pct": 12.3,
+      "selected_pct": 12.2,
       "ep_next": 0.6,
       "chance_next": 25,
       "v1gw": 65,
@@ -28102,7 +28162,7 @@
       "cost": 5.3,
       "status": "a",
       "news": "",
-      "selected_pct": 8.4,
+      "selected_pct": 8.5,
       "ep_next": 4.3,
       "chance_next": 100,
       "v1gw": 50,
@@ -28492,7 +28552,7 @@
       "cost": 7,
       "status": "a",
       "news": "",
-      "selected_pct": 5.1,
+      "selected_pct": 5.2,
       "ep_next": 3,
       "chance_next": 100,
       "v1gw": 70,
@@ -28564,7 +28624,7 @@
       "cost": 6.9,
       "status": "a",
       "news": "",
-      "selected_pct": 16.9,
+      "selected_pct": 16.8,
       "ep_next": 4.7,
       "chance_next": 100,
       "v1gw": 70,
@@ -29416,7 +29476,7 @@
       "cost": 9.2,
       "status": "a",
       "news": "",
-      "selected_pct": 23.9,
+      "selected_pct": 23.5,
       "ep_next": 2.5,
       "chance_next": 100,
       "v1gw": 90,
@@ -29792,7 +29852,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 6.3,
-      "ep_next": 2.7,
+      "ep_next": 2.8,
       "chance_next": null,
       "v1gw": 55,
       "recent": [
@@ -29878,8 +29938,8 @@
       "cost": 5.2,
       "status": "a",
       "news": "",
-      "selected_pct": 11.1,
-      "ep_next": 4.8,
+      "selected_pct": 11.2,
+      "ep_next": 5.4,
       "chance_next": null,
       "v1gw": 50,
       "recent": [
@@ -30038,7 +30098,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 7.4,
-      "ep_next": 2.7,
+      "ep_next": 2.8,
       "chance_next": 100,
       "v1gw": 65,
       "recent": [
@@ -30109,8 +30169,8 @@
       "cost": 5.9,
       "status": "a",
       "news": "",
-      "selected_pct": 11.4,
-      "ep_next": 3,
+      "selected_pct": 11.3,
+      "ep_next": 3.2,
       "chance_next": 100,
       "v1gw": 60,
       "recent": [
@@ -30197,7 +30257,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.9,
-      "ep_next": 2.2,
+      "ep_next": 2.6,
       "chance_next": 100,
       "v1gw": 60,
       "recent": [
@@ -30371,7 +30431,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 17.6,
-      "ep_next": 3.7,
+      "ep_next": 4.2,
       "chance_next": 100,
       "v1gw": 55,
       "recent": [
@@ -30530,7 +30590,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 1.2,
-      "ep_next": 2.7,
+      "ep_next": 2.8,
       "chance_next": 100,
       "v1gw": 55,
       "recent": [
@@ -30832,8 +30892,8 @@
       "cost": 8.1,
       "status": "a",
       "news": "",
-      "selected_pct": 5.3,
-      "ep_next": 1,
+      "selected_pct": 5.2,
+      "ep_next": 1.2,
       "chance_next": 100,
       "v1gw": 85,
       "recent": [
@@ -30905,7 +30965,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 1.5,
-      "ep_next": 0.8,
+      "ep_next": 0.6,
       "chance_next": 100,
       "v1gw": 70,
       "recent": [
@@ -30976,7 +31036,7 @@
       "cost": 7.4,
       "status": "a",
       "news": "",
-      "selected_pct": 18.4,
+      "selected_pct": 18.2,
       "ep_next": 1,
       "chance_next": null,
       "v1gw": 75,
@@ -31048,8 +31108,8 @@
       "cost": 7.4,
       "status": "a",
       "news": "",
-      "selected_pct": 3.2,
-      "ep_next": 3.2,
+      "selected_pct": 3.1,
+      "ep_next": 3.4,
       "chance_next": 100,
       "v1gw": 75,
       "recent": [
@@ -31136,7 +31196,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 1.6,
-      "ep_next": 1.8,
+      "ep_next": 2,
       "chance_next": 100,
       "v1gw": 70,
       "recent": [
@@ -31424,7 +31484,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.2,
-      "ep_next": 1.3,
+      "ep_next": 1.6,
       "chance_next": 100,
       "v1gw": 55,
       "recent": [
@@ -31870,8 +31930,8 @@
       "cost": 15.9,
       "status": "a",
       "news": "",
-      "selected_pct": 78.7,
-      "ep_next": 7.3,
+      "selected_pct": 78.8,
+      "ep_next": 8.4,
       "chance_next": 100,
       "v1gw": 155,
       "recent": [
@@ -32239,7 +32299,7 @@
           "gw": 16,
           "pts": 1,
           "mins": 45,
-          "xgi": 0.05
+          "xgi": 0.09
         }
       ],
       "fixgw": {
@@ -32383,7 +32443,7 @@
           "gw": 16,
           "pts": 3,
           "mins": 90,
-          "xgi": 0.35
+          "xgi": 0.44
         }
       ],
       "fixgw": {
@@ -32398,18 +32458,18 @@
       "f": {
         "pts4": 2.5,
         "pts2": 2,
-        "xgi4": 0.2,
-        "xgi2": 0.2,
+        "xgi4": 0.22,
+        "xgi2": 0.24,
         "minshare4": 0.78
       },
-      "xp": 2.56,
+      "xp": 2.61,
       "xpgw": {
-        "17": 2.56,
-        "18": 2.74,
-        "19": 2.34,
-        "20": 2.48,
-        "21": 1.6,
-        "22": 2.79
+        "17": 2.61,
+        "18": 2.79,
+        "19": 2.39,
+        "20": 2.53,
+        "21": 1.65,
+        "22": 2.84
       }
     },
     "418": {
@@ -32470,7 +32530,7 @@
           "gw": 16,
           "pts": 4,
           "mins": 90,
-          "xgi": 0.04
+          "xgi": 0.03
         }
       ],
       "fixgw": {
@@ -32485,18 +32545,18 @@
       "f": {
         "pts4": 1.75,
         "pts2": 2.5,
-        "xgi4": 0.18,
+        "xgi4": 0.17,
         "xgi2": 0.29,
         "minshare4": 0.71
       },
       "xp": 2.43,
       "xpgw": {
         "17": 2.43,
-        "18": 2.61,
-        "19": 2.21,
+        "18": 2.6,
+        "19": 2.2,
         "20": 2.35,
         "21": 1.47,
-        "22": 2.66
+        "22": 2.65
       }
     },
     "419": {
@@ -33025,7 +33085,7 @@
       "cost": 11.7,
       "status": "a",
       "news": "",
-      "selected_pct": 19.8,
+      "selected_pct": 20.1,
       "ep_next": 6.8,
       "chance_next": 100,
       "v1gw": 120,
@@ -33076,7 +33136,7 @@
           "gw": 16,
           "pts": 15,
           "mins": 90,
-          "xgi": 1.57
+          "xgi": 1.73
         }
       ],
       "fixgw": {
@@ -33091,18 +33151,18 @@
       "f": {
         "pts4": 8.75,
         "pts2": 9,
-        "xgi4": 0.85,
-        "xgi2": 1.1,
+        "xgi4": 0.89,
+        "xgi2": 1.19,
         "minshare4": 1
       },
-      "xp": 5.79,
+      "xp": 5.88,
       "xpgw": {
-        "17": 5.79,
-        "18": 5.89,
-        "19": 5.32,
-        "20": 5.65,
-        "21": 5.18,
-        "22": 5.88
+        "17": 5.88,
+        "18": 5.98,
+        "19": 5.41,
+        "20": 5.74,
+        "21": 5.27,
+        "22": 5.97
       }
     },
     "427": {
@@ -33112,7 +33172,7 @@
       "cost": 7.5,
       "status": "a",
       "news": "",
-      "selected_pct": 11.5,
+      "selected_pct": 11.4,
       "ep_next": 2.7,
       "chance_next": null,
       "v1gw": 80,
@@ -33199,7 +33259,7 @@
       "cost": 7.7,
       "status": "a",
       "news": "",
-      "selected_pct": 5.4,
+      "selected_pct": 5.3,
       "ep_next": 3,
       "chance_next": 100,
       "v1gw": 80,
@@ -33322,7 +33382,7 @@
           "gw": 16,
           "pts": 4,
           "mins": 90,
-          "xgi": 0.75
+          "xgi": 0.89
         }
       ],
       "fixgw": {
@@ -33394,7 +33454,7 @@
           "gw": 16,
           "pts": 0,
           "mins": 45,
-          "xgi": 0.29
+          "xgi": 0.36
         }
       ],
       "fixgw": {
@@ -33409,18 +33469,18 @@
       "f": {
         "pts4": 1.5,
         "pts2": 1,
-        "xgi4": 0.25,
-        "xgi2": 0.29,
+        "xgi4": 0.27,
+        "xgi2": 0.33,
         "minshare4": 0.63
       },
-      "xp": 2.56,
+      "xp": 2.6,
       "xpgw": {
-        "17": 2.56,
-        "18": 2.66,
-        "19": 2.09,
-        "20": 2.42,
-        "21": 1.95,
-        "22": 2.65
+        "17": 2.6,
+        "18": 2.7,
+        "19": 2.13,
+        "20": 2.46,
+        "21": 1.99,
+        "22": 2.69
       }
     },
     "431": {
@@ -33553,7 +33613,7 @@
           "gw": 16,
           "pts": 2,
           "mins": 78,
-          "xgi": 0.29
+          "xgi": 0.31
         }
       ],
       "fixgw": {
@@ -33569,17 +33629,17 @@
         "pts4": 2,
         "pts2": 1.5,
         "xgi4": 0.1,
-        "xgi2": 0.17,
+        "xgi2": 0.18,
         "minshare4": 0.54
       },
-      "xp": 2.28,
+      "xp": 2.29,
       "xpgw": {
-        "17": 2.28,
-        "18": 2.39,
-        "19": 1.81,
-        "20": 2.15,
-        "21": 1.67,
-        "22": 2.37
+        "17": 2.29,
+        "18": 2.4,
+        "19": 1.83,
+        "20": 2.16,
+        "21": 1.68,
+        "22": 2.38
       }
     },
     "433": {
@@ -34454,7 +34514,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 2.2,
-      "ep_next": 5.3,
+      "ep_next": 5,
       "chance_next": null,
       "v1gw": 50,
       "recent": [
@@ -34613,7 +34673,7 @@
       "status": "d",
       "news": "Back injury - 75% chance of playing",
       "selected_pct": 0.6,
-      "ep_next": 0.4,
+      "ep_next": 0.3,
       "chance_next": 75,
       "v1gw": 50,
       "recent": [
@@ -34685,7 +34745,7 @@
       "status": "d",
       "news": "Ankle injury - 75% chance of playing",
       "selected_pct": 0.8,
-      "ep_next": 2.8,
+      "ep_next": 3.2,
       "chance_next": 75,
       "v1gw": 50,
       "recent": [
@@ -34771,8 +34831,8 @@
       "cost": 5.2,
       "status": "a",
       "news": "",
-      "selected_pct": 17.6,
-      "ep_next": 5.3,
+      "selected_pct": 17.7,
+      "ep_next": 6.2,
       "chance_next": 100,
       "v1gw": 50,
       "recent": [
@@ -35003,7 +35063,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 1.8,
-      "ep_next": 3.3,
+      "ep_next": 3.6,
       "chance_next": 100,
       "v1gw": 70,
       "recent": [
@@ -35053,7 +35113,7 @@
           "gw": 16,
           "pts": 2,
           "mins": 82,
-          "xgi": 0.18
+          "xgi": 0.3
         }
       ],
       "fixgw": {
@@ -35068,18 +35128,18 @@
       "f": {
         "pts4": 3.75,
         "pts2": 5.5,
-        "xgi4": 0.27,
-        "xgi2": 0.3,
+        "xgi4": 0.3,
+        "xgi2": 0.36,
         "minshare4": 0.86
       },
-      "xp": 3.25,
+      "xp": 3.32,
       "xpgw": {
-        "17": 3.25,
-        "18": 3.28,
-        "19": 3.85,
-        "20": 3.38,
-        "21": 2.98,
-        "22": 3.44
+        "17": 3.32,
+        "18": 3.34,
+        "19": 3.92,
+        "20": 3.45,
+        "21": 3.04,
+        "22": 3.51
       }
     },
     "453": {
@@ -35089,8 +35149,8 @@
       "cost": 6.5,
       "status": "a",
       "news": "",
-      "selected_pct": 24,
-      "ep_next": 9,
+      "selected_pct": 24.4,
+      "ep_next": 9.4,
       "chance_next": null,
       "v1gw": 60,
       "recent": [
@@ -35177,7 +35237,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 2.1,
-      "ep_next": 2.2,
+      "ep_next": 2.4,
       "chance_next": 100,
       "v1gw": 60,
       "recent": [
@@ -35249,7 +35309,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 1.4,
-      "ep_next": 1.7,
+      "ep_next": 2,
       "chance_next": 100,
       "v1gw": 55,
       "recent": [
@@ -35335,8 +35395,8 @@
       "cost": 4.8,
       "status": "a",
       "news": "",
-      "selected_pct": 0.1,
-      "ep_next": 3,
+      "selected_pct": 0.2,
+      "ep_next": 3.4,
       "chance_next": 100,
       "v1gw": 50,
       "recent": [
@@ -35423,7 +35483,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.2,
-      "ep_next": 3.3,
+      "ep_next": 3.8,
       "chance_next": null,
       "v1gw": 60,
       "recent": [
@@ -35510,7 +35570,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0,
-      "ep_next": 2,
+      "ep_next": 2.4,
       "chance_next": 100,
       "v1gw": 55,
       "recent": [
@@ -35582,7 +35642,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.1,
-      "ep_next": 2.7,
+      "ep_next": 2.8,
       "chance_next": 100,
       "v1gw": 55,
       "recent": [
@@ -35669,7 +35729,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.4,
-      "ep_next": 2.8,
+      "ep_next": 2.4,
       "chance_next": 100,
       "v1gw": 50,
       "recent": [
@@ -35813,7 +35873,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0,
-      "ep_next": 0.2,
+      "ep_next": 0,
       "chance_next": 100,
       "v1gw": 50,
       "recent": [
@@ -36029,7 +36089,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.4,
-      "ep_next": 1.8,
+      "ep_next": 1.2,
       "chance_next": 100,
       "v1gw": 60,
       "recent": [
@@ -36173,7 +36233,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 1.2,
-      "ep_next": 2.5,
+      "ep_next": 2.6,
       "chance_next": null,
       "v1gw": 50,
       "recent": [
@@ -36332,7 +36392,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 4.3,
-      "ep_next": 2,
+      "ep_next": 2.2,
       "chance_next": 100,
       "v1gw": 50,
       "recent": [
@@ -36563,7 +36623,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 1.7,
-      "ep_next": 3,
+      "ep_next": 3.6,
       "chance_next": 100,
       "v1gw": 55,
       "recent": [
@@ -36650,7 +36710,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 1.1,
-      "ep_next": 0.2,
+      "ep_next": 0,
       "chance_next": null,
       "v1gw": 45,
       "recent": [
@@ -36722,7 +36782,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.3,
-      "ep_next": 2.5,
+      "ep_next": 2.8,
       "chance_next": 100,
       "v1gw": 45,
       "recent": [
@@ -37025,7 +37085,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0,
-      "ep_next": 0.7,
+      "ep_next": 0.6,
       "chance_next": null,
       "v1gw": 45,
       "recent": [
@@ -37168,8 +37228,8 @@
       "cost": 8,
       "status": "a",
       "news": "",
-      "selected_pct": 15.5,
-      "ep_next": 5,
+      "selected_pct": 15.3,
+      "ep_next": 5.6,
       "chance_next": 100,
       "v1gw": 80,
       "recent": [
@@ -37256,7 +37316,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 3.6,
-      "ep_next": 4.8,
+      "ep_next": 3.8,
       "chance_next": 100,
       "v1gw": 65,
       "recent": [
@@ -37343,7 +37403,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.1,
-      "ep_next": 0.3,
+      "ep_next": 0.4,
       "chance_next": 100,
       "v1gw": 60,
       "recent": [
@@ -37415,7 +37475,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.4,
-      "ep_next": 3.8,
+      "ep_next": 4.4,
       "chance_next": 100,
       "v1gw": 55,
       "recent": [
@@ -37790,7 +37850,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.2,
-      "ep_next": 1.8,
+      "ep_next": 2.2,
       "chance_next": 100,
       "v1gw": 50,
       "recent": [
@@ -37862,7 +37922,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 1,
-      "ep_next": 2.7,
+      "ep_next": 3,
       "chance_next": 100,
       "v1gw": 45,
       "recent": [
@@ -38021,7 +38081,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 1.1,
-      "ep_next": 2,
+      "ep_next": 2.2,
       "chance_next": 100,
       "v1gw": 60,
       "recent": [
@@ -38381,7 +38441,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 16.6,
-      "ep_next": 3.5,
+      "ep_next": 2.8,
       "chance_next": null,
       "v1gw": 45,
       "recent": [
@@ -38467,7 +38527,7 @@
       "cost": 3.8,
       "status": "a",
       "news": "",
-      "selected_pct": 12.8,
+      "selected_pct": 12.9,
       "ep_next": 0,
       "chance_next": null,
       "v1gw": 40,
@@ -38540,7 +38600,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 2.7,
-      "ep_next": 1.5,
+      "ep_next": 0.2,
       "chance_next": null,
       "v1gw": 60,
       "recent": [
@@ -38612,7 +38672,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 5.2,
-      "ep_next": 2.5,
+      "ep_next": 0.8,
       "chance_next": 100,
       "v1gw": 55,
       "recent": [
@@ -38770,8 +38830,8 @@
       "cost": 5,
       "status": "a",
       "news": "",
-      "selected_pct": 0.1,
-      "ep_next": 3.3,
+      "selected_pct": 0.2,
+      "ep_next": 4,
       "chance_next": 100,
       "v1gw": 50,
       "recent": [
@@ -38858,7 +38918,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 3.1,
-      "ep_next": 3.5,
+      "ep_next": 4,
       "chance_next": 100,
       "v1gw": 45,
       "recent": [
@@ -38945,7 +39005,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 3.6,
-      "ep_next": 2.2,
+      "ep_next": 2.6,
       "chance_next": 100,
       "v1gw": 50,
       "recent": [
@@ -39031,7 +39091,7 @@
       "cost": 5.6,
       "status": "a",
       "news": "",
-      "selected_pct": 14.6,
+      "selected_pct": 14.7,
       "ep_next": 4.2,
       "chance_next": 100,
       "v1gw": 50,
@@ -39191,7 +39251,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.3,
-      "ep_next": 1.8,
+      "ep_next": 1,
       "chance_next": 100,
       "v1gw": 45,
       "recent": [
@@ -39623,7 +39683,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 1.3,
-      "ep_next": 3.7,
+      "ep_next": 4,
       "chance_next": 100,
       "v1gw": 65,
       "recent": [
@@ -39782,7 +39842,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.2,
-      "ep_next": 0.3,
+      "ep_next": 0.4,
       "chance_next": 100,
       "v1gw": 60,
       "recent": [
@@ -39854,7 +39914,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 1.4,
-      "ep_next": 5.2,
+      "ep_next": 5.8,
       "chance_next": 100,
       "v1gw": 65,
       "recent": [
@@ -39941,7 +40001,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.1,
-      "ep_next": 1.2,
+      "ep_next": 1.4,
       "chance_next": 100,
       "v1gw": 55,
       "recent": [
@@ -40172,7 +40232,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.2,
-      "ep_next": 0.8,
+      "ep_next": 0.4,
       "chance_next": null,
       "v1gw": 55,
       "recent": [
@@ -40244,7 +40304,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.1,
-      "ep_next": 1.7,
+      "ep_next": 1.8,
       "chance_next": 100,
       "v1gw": 55,
       "recent": [
@@ -40316,7 +40376,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0,
-      "ep_next": 0.8,
+      "ep_next": 1,
       "chance_next": 100,
       "v1gw": 65,
       "recent": [
@@ -40388,7 +40448,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.2,
-      "ep_next": 2.2,
+      "ep_next": 2.4,
       "chance_next": null,
       "v1gw": 50,
       "recent": [
@@ -40604,7 +40664,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.6,
-      "ep_next": 1.7,
+      "ep_next": 1.2,
       "chance_next": null,
       "v1gw": 60,
       "recent": [
@@ -40691,7 +40751,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 1,
-      "ep_next": 2.5,
+      "ep_next": 1.6,
       "chance_next": null,
       "v1gw": 60,
       "recent": [
@@ -40922,7 +40982,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 2.2,
-      "ep_next": 4.2,
+      "ep_next": 2.8,
       "chance_next": null,
       "v1gw": 50,
       "recent": [
@@ -41225,7 +41285,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 1.6,
-      "ep_next": 5.2,
+      "ep_next": 4.6,
       "chance_next": 100,
       "v1gw": 55,
       "recent": [
@@ -41311,8 +41371,8 @@
       "cost": 4.1,
       "status": "a",
       "news": "",
-      "selected_pct": 2.3,
-      "ep_next": 5.8,
+      "selected_pct": 2.4,
+      "ep_next": 6,
       "chance_next": null,
       "v1gw": 45,
       "recent": [
@@ -41471,7 +41531,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.2,
-      "ep_next": 3.3,
+      "ep_next": 2.8,
       "chance_next": 100,
       "v1gw": 45,
       "recent": [
@@ -41702,7 +41762,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 3,
-      "ep_next": 4.8,
+      "ep_next": 4.6,
       "chance_next": null,
       "v1gw": 40,
       "recent": [
@@ -41861,7 +41921,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.2,
-      "ep_next": 0.7,
+      "ep_next": -0.4,
       "chance_next": 100,
       "v1gw": 45,
       "recent": [
@@ -41932,8 +41992,8 @@
       "cost": 5.6,
       "status": "d",
       "news": "Knee injury - 50% chance of playing",
-      "selected_pct": 1.7,
-      "ep_next": 0.3,
+      "selected_pct": 1.6,
+      "ep_next": 0.1,
       "chance_next": 50,
       "v1gw": 60,
       "recent": [
@@ -42005,7 +42065,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0,
-      "ep_next": 0.5,
+      "ep_next": 0.6,
       "chance_next": 100,
       "v1gw": 55,
       "recent": [
@@ -42149,7 +42209,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.2,
-      "ep_next": 2.3,
+      "ep_next": 2.2,
       "chance_next": 100,
       "v1gw": 50,
       "recent": [
@@ -42380,7 +42440,7 @@
       "status": "d",
       "news": "Unspecified injury - 75% chance of playing",
       "selected_pct": 0,
-      "ep_next": 1.3,
+      "ep_next": 1.5,
       "chance_next": 75,
       "v1gw": 50,
       "recent": [
@@ -42539,7 +42599,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0,
-      "ep_next": 0.3,
+      "ep_next": 0.4,
       "chance_next": null,
       "v1gw": 50,
       "recent": [
@@ -42611,7 +42671,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.1,
-      "ep_next": 1,
+      "ep_next": 1.2,
       "chance_next": null,
       "v1gw": 50,
       "recent": [
@@ -42697,7 +42757,7 @@
       "cost": 5.6,
       "status": "d",
       "news": "Hamstring injury - 75% chance of playing",
-      "selected_pct": 3.3,
+      "selected_pct": 3.2,
       "ep_next": 0.2,
       "chance_next": 75,
       "v1gw": 60,
@@ -42770,7 +42830,7 @@
       "status": "d",
       "news": "Hamstring injury - 75% chance of playing",
       "selected_pct": 0.7,
-      "ep_next": 2.8,
+      "ep_next": 3.2,
       "chance_next": 75,
       "v1gw": 55,
       "recent": [
@@ -43073,7 +43133,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 3.5,
-      "ep_next": 3,
+      "ep_next": 3.4,
       "chance_next": 100,
       "v1gw": 65,
       "recent": [
@@ -43123,7 +43183,7 @@
           "gw": 16,
           "pts": 6,
           "mins": 90,
-          "xgi": 0.1
+          "xgi": 0.12
         }
       ],
       "fixgw": {
@@ -43138,18 +43198,18 @@
       "f": {
         "pts4": 4,
         "pts2": 7.5,
-        "xgi4": 0.32,
-        "xgi2": 0.64,
+        "xgi4": 0.33,
+        "xgi2": 0.65,
         "minshare4": 0.51
       },
-      "xp": 3.14,
+      "xp": 3.16,
       "xpgw": {
-        "17": 3.14,
-        "18": 3.17,
-        "19": 3.74,
-        "20": 3.27,
-        "21": 2.87,
-        "22": 3.33
+        "17": 3.16,
+        "18": 3.18,
+        "19": 3.75,
+        "20": 3.29,
+        "21": 2.88,
+        "22": 3.35
       }
     },
     "558": {
@@ -43160,7 +43220,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.1,
-      "ep_next": 3.5,
+      "ep_next": 4,
       "chance_next": 100,
       "v1gw": 50,
       "recent": [
@@ -43247,7 +43307,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.1,
-      "ep_next": 0.7,
+      "ep_next": 0.8,
       "chance_next": null,
       "v1gw": 50,
       "recent": [
@@ -43463,7 +43523,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.1,
-      "ep_next": 0.7,
+      "ep_next": 0.6,
       "chance_next": null,
       "v1gw": 55,
       "recent": [
@@ -43765,8 +43825,8 @@
       "cost": 5.3,
       "status": "a",
       "news": "",
-      "selected_pct": 7.5,
-      "ep_next": 5.7,
+      "selected_pct": 7.6,
+      "ep_next": 5.2,
       "chance_next": null,
       "v1gw": 50,
       "recent": [
@@ -43853,7 +43913,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 1.2,
-      "ep_next": 4,
+      "ep_next": 4.6,
       "chance_next": null,
       "v1gw": 50,
       "recent": [
@@ -43940,7 +44000,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.1,
-      "ep_next": 0.8,
+      "ep_next": 1,
       "chance_next": null,
       "v1gw": 55,
       "recent": [
@@ -43989,8 +44049,8 @@
         {
           "gw": 16,
           "pts": 0,
-          "mins": 0,
-          "xgi": 0
+          "mins": 10,
+          "xgi": 0.24
         }
       ],
       "fixgw": {
@@ -44156,7 +44216,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.1,
-      "ep_next": 3,
+      "ep_next": 3.4,
       "chance_next": 100,
       "v1gw": 50,
       "recent": [
@@ -44761,7 +44821,7 @@
       "cost": 5.5,
       "status": "s",
       "news": "Suspended until 30 Dec",
-      "selected_pct": 5.2,
+      "selected_pct": 5.1,
       "ep_next": 0,
       "chance_next": 0,
       "v1gw": 55,
@@ -44936,7 +44996,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.5,
-      "ep_next": 2.3,
+      "ep_next": 2.8,
       "chance_next": null,
       "v1gw": 55,
       "recent": [
@@ -45023,7 +45083,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.2,
-      "ep_next": 2.3,
+      "ep_next": 2.6,
       "chance_next": 100,
       "v1gw": 55,
       "recent": [
@@ -45095,7 +45155,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.2,
-      "ep_next": 1.7,
+      "ep_next": 2,
       "chance_next": 100,
       "v1gw": 50,
       "recent": [
@@ -45143,9 +45203,9 @@
         },
         {
           "gw": 16,
-          "pts": 0,
-          "mins": 0,
-          "xgi": 0
+          "pts": 1,
+          "mins": 79,
+          "xgi": 0.21
         }
       ],
       "fixgw": {
@@ -45158,20 +45218,20 @@
       },
       "rated": true,
       "f": {
-        "pts4": 2,
-        "pts2": 0,
-        "xgi4": 0.06,
-        "xgi2": 0,
-        "minshare4": 0.73
+        "pts4": 2.25,
+        "pts2": 0.5,
+        "xgi4": 0.11,
+        "xgi2": 0.1,
+        "minshare4": 0.95
       },
-      "xp": 1.96,
+      "xp": 2.48,
       "xpgw": {
-        "17": 1.96,
-        "18": 1.88,
-        "19": 1.92,
-        "20": 1.5,
-        "21": 2.17,
-        "22": 1.57
+        "17": 2.48,
+        "18": 2.41,
+        "19": 2.45,
+        "20": 2.02,
+        "21": 2.7,
+        "22": 2.1
       }
     },
     "584": {
@@ -45182,7 +45242,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.1,
-      "ep_next": 2,
+      "ep_next": 2.2,
       "chance_next": null,
       "v1gw": 55,
       "recent": [
@@ -45340,7 +45400,7 @@
       "cost": 4.1,
       "status": "a",
       "news": "",
-      "selected_pct": 4.3,
+      "selected_pct": 4.4,
       "ep_next": 5,
       "chance_next": 100,
       "v1gw": 40,
@@ -45500,7 +45560,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.2,
-      "ep_next": 0.5,
+      "ep_next": 0.4,
       "chance_next": 100,
       "v1gw": 50,
       "recent": [
@@ -45731,7 +45791,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.9,
-      "ep_next": 2.5,
+      "ep_next": 2.6,
       "chance_next": 100,
       "v1gw": 55,
       "recent": [
@@ -45818,7 +45878,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 1,
-      "ep_next": 1,
+      "ep_next": 1.2,
       "chance_next": null,
       "v1gw": 40,
       "recent": [
@@ -46193,7 +46253,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 3.7,
-      "ep_next": 2.8,
+      "ep_next": 3.6,
       "chance_next": null,
       "v1gw": 50,
       "recent": [
@@ -46241,8 +46301,8 @@
         },
         {
           "gw": 16,
-          "pts": 0,
-          "mins": 0,
+          "pts": 7,
+          "mins": 90,
           "xgi": 0
         }
       ],
@@ -46256,20 +46316,20 @@
       },
       "rated": true,
       "f": {
-        "pts4": 2.25,
-        "pts2": 3,
+        "pts4": 4,
+        "pts2": 6.5,
         "xgi4": 0,
         "xgi2": 0,
-        "minshare4": 0.75
+        "minshare4": 1
       },
-      "xp": 2.81,
+      "xp": 3.68,
       "xpgw": {
-        "17": 2.81,
-        "18": 3.02,
-        "19": 2.62,
-        "20": 2.47,
-        "21": 2.97,
-        "22": 2.54
+        "17": 3.68,
+        "18": 3.89,
+        "19": 3.49,
+        "20": 3.34,
+        "21": 3.84,
+        "22": 3.41
       }
     },
     "598": {
@@ -46280,7 +46340,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.7,
-      "ep_next": 5.3,
+      "ep_next": 5.6,
       "chance_next": 100,
       "v1gw": 45,
       "recent": [
@@ -46810,7 +46870,7 @@
       "name": "Yalcouyé",
       "team": "BHA",
       "pos": 3,
-      "cost": 4.3,
+      "cost": 4.2,
       "status": "i",
       "news": "Knee injury - Unknown return date",
       "selected_pct": 1.3,
@@ -47246,7 +47306,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.2,
-      "ep_next": 1.3,
+      "ep_next": 0.2,
       "chance_next": 100,
       "v1gw": null,
       "recent": [
@@ -47294,8 +47354,8 @@
         },
         {
           "gw": 16,
-          "pts": 0,
-          "mins": 0,
+          "pts": 1,
+          "mins": 2,
           "xgi": 0
         }
       ],
@@ -47390,7 +47450,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.3,
-      "ep_next": 3.8,
+      "ep_next": 3.6,
       "chance_next": null,
       "v1gw": null,
       "recent": [
@@ -47621,7 +47681,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.3,
-      "ep_next": 2.5,
+      "ep_next": 2.6,
       "chance_next": null,
       "v1gw": null,
       "recent": [
@@ -48356,7 +48416,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.3,
-      "ep_next": 0.3,
+      "ep_next": 0.4,
       "chance_next": null,
       "v1gw": null,
       "recent": [
@@ -48500,7 +48560,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0,
-      "ep_next": 0.3,
+      "ep_next": 0.2,
       "chance_next": null,
       "v1gw": null,
       "recent": [
@@ -48644,7 +48704,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0,
-      "ep_next": 2.7,
+      "ep_next": 3,
       "chance_next": null,
       "v1gw": null,
       "recent": [
@@ -48692,8 +48752,8 @@
         },
         {
           "gw": 16,
-          "pts": 0,
-          "mins": 0,
+          "pts": 6,
+          "mins": 90,
           "xgi": 0
         }
       ],
@@ -48707,20 +48767,20 @@
       },
       "rated": true,
       "f": {
-        "pts4": 2,
-        "pts2": 3,
+        "pts4": 3.5,
+        "pts2": 6,
         "xgi4": 0.07,
         "xgi2": 0.06,
-        "minshare4": 0.63
+        "minshare4": 0.88
       },
-      "xp": 2.13,
+      "xp": 2.93,
       "xpgw": {
-        "17": 2.13,
-        "18": 2.34,
-        "19": 1.94,
-        "20": 1.79,
-        "21": 2.29,
-        "22": 1.86
+        "17": 2.93,
+        "18": 3.14,
+        "19": 2.74,
+        "20": 2.59,
+        "21": 3.09,
+        "22": 2.66
       }
     },
     "631": {
@@ -48731,7 +48791,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.1,
-      "ep_next": 2.7,
+      "ep_next": 3.2,
       "chance_next": null,
       "v1gw": null,
       "recent": [
@@ -48779,8 +48839,8 @@
         },
         {
           "gw": 16,
-          "pts": 0,
-          "mins": 0,
+          "pts": 1,
+          "mins": 17,
           "xgi": 0
         }
       ],
@@ -48947,7 +49007,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.3,
-      "ep_next": 3.5,
+      "ep_next": 4.2,
       "chance_next": 100,
       "v1gw": null,
       "recent": [
@@ -49019,7 +49079,7 @@
       "status": "d",
       "news": "Muscular injury - 75% chance of playing",
       "selected_pct": 0,
-      "ep_next": 1.1,
+      "ep_next": 1.2,
       "chance_next": 75,
       "v1gw": null,
       "recent": [
@@ -49091,7 +49151,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0,
-      "ep_next": 0.3,
+      "ep_next": 0.4,
       "chance_next": null,
       "v1gw": null,
       "recent": [
@@ -49409,7 +49469,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.1,
-      "ep_next": 1.3,
+      "ep_next": 1.2,
       "chance_next": null,
       "v1gw": null,
       "recent": [
@@ -49640,7 +49700,7 @@
       "status": "d",
       "news": "Leg injury - 75% chance of playing",
       "selected_pct": 0.2,
-      "ep_next": 1,
+      "ep_next": 1.2,
       "chance_next": 75,
       "v1gw": null,
       "recent": [
@@ -49871,7 +49931,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0,
-      "ep_next": 0.3,
+      "ep_next": 0.4,
       "chance_next": null,
       "v1gw": null,
       "recent": [
@@ -49943,7 +50003,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.1,
-      "ep_next": 5.7,
+      "ep_next": 6.6,
       "chance_next": null,
       "v1gw": null,
       "recent": [
@@ -50174,7 +50234,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0.4,
-      "ep_next": 2,
+      "ep_next": 1.6,
       "chance_next": 100,
       "v1gw": null,
       "recent": [
@@ -50549,7 +50609,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0,
-      "ep_next": 1.5,
+      "ep_next": 1.4,
       "chance_next": null,
       "v1gw": null,
       "recent": [
@@ -51500,7 +51560,7 @@
       "status": "a",
       "news": "",
       "selected_pct": 0,
-      "ep_next": 0.5,
+      "ep_next": 0.6,
       "chance_next": null,
       "v1gw": null,
       "recent": [
