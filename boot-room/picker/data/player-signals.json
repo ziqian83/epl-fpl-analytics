@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T10:44:58.769Z",
+  "generated_at": "2026-12-22T10:23:17.946Z",
   "source": "https://fantasy.premierleague.com/api/element-summary/{element_id}/",
   "window": "last 6 gameweeks; consistency uses 60+ minute matches",
   "players": {
@@ -30,8 +30,8 @@
     },
     "50175": {
       "consistency": 0,
-      "xgi": 0.30000000000000004,
-      "starts": 1
+      "xgi": 0.5900000000000001,
+      "starts": 2
     },
     "54469": {
       "consistency": 0.5,
@@ -159,9 +159,9 @@
       "starts": 0
     },
     "98980": {
-      "consistency": 0.2,
+      "consistency": 0.16666666666666666,
       "xgi": 0.03,
-      "starts": 5
+      "starts": 6
     },
     "101188": {
       "consistency": 0,
@@ -289,9 +289,9 @@
       "starts": 4
     },
     "122806": {
-      "consistency": 0.25,
-      "xgi": 1.79,
-      "starts": 4
+      "consistency": 0.2,
+      "xgi": 1.8900000000000001,
+      "starts": 5
     },
     "128295": {
       "consistency": 0,
@@ -625,7 +625,7 @@
     },
     "195546": {
       "consistency": 1,
-      "xgi": 1.88,
+      "xgi": 1.89,
       "starts": 1
     },
     "196100": {
@@ -646,7 +646,7 @@
     "199796": {
       "consistency": 1,
       "xgi": 0.52,
-      "starts": 1
+      "starts": 2
     },
     "199798": {
       "consistency": 0,
@@ -1074,9 +1074,9 @@
       "starts": 6
     },
     "226944": {
-      "consistency": 0.3333333333333333,
+      "consistency": 0.25,
       "xgi": 0.44,
-      "starts": 3
+      "starts": 4
     },
     "226965": {
       "consistency": 0.6,
@@ -1289,13 +1289,13 @@
       "starts": 2
     },
     "244850": {
-      "consistency": 0.4,
-      "xgi": 1.5300000000000002,
-      "starts": 5
+      "consistency": 0.3333333333333333,
+      "xgi": 1.7000000000000002,
+      "starts": 6
     },
     "244851": {
       "consistency": 0.4,
-      "xgi": 1.57,
+      "xgi": 1.82,
       "starts": 5
     },
     "244858": {
@@ -1309,14 +1309,14 @@
       "starts": 4
     },
     "244954": {
-      "consistency": 0.5,
+      "consistency": 0.6,
       "xgi": 1.41,
-      "starts": 4
+      "starts": 5
     },
     "245719": {
-      "consistency": 0.5,
+      "consistency": 0.6,
       "xgi": 0.49,
-      "starts": 4
+      "starts": 5
     },
     "246301": {
       "consistency": 0,
@@ -1334,9 +1334,9 @@
       "starts": 2
     },
     "247632": {
-      "consistency": 1,
-      "xgi": 1.8,
-      "starts": 4
+      "consistency": 0.8,
+      "xgi": 2.3200000000000003,
+      "starts": 5
     },
     "248056": {
       "consistency": 0,
@@ -1439,9 +1439,9 @@
       "starts": 0
     },
     "433969": {
-      "consistency": 0.4,
+      "consistency": 0.5,
       "xgi": 0,
-      "starts": 5
+      "starts": 6
     },
     "434399": {
       "consistency": 0.3333333333333333,
@@ -1554,9 +1554,9 @@
       "starts": 0
     },
     "441302": {
-      "consistency": 0.4,
-      "xgi": 0.47,
-      "starts": 5
+      "consistency": 0.5,
+      "xgi": 0.82,
+      "starts": 6
     },
     "442299": {
       "consistency": 0.16666666666666666,
@@ -1739,9 +1739,9 @@
       "starts": 2
     },
     "460028": {
-      "consistency": 0.75,
-      "xgi": 1.6800000000000002,
-      "starts": 4
+      "consistency": 0.6,
+      "xgi": 1.7400000000000002,
+      "starts": 5
     },
     "460842": {
       "consistency": 0.4,
@@ -1955,7 +1955,7 @@
     },
     "475168": {
       "consistency": 0,
-      "xgi": 0,
+      "xgi": 0.03,
       "starts": 0
     },
     "476887": {
@@ -2015,8 +2015,8 @@
     },
     "482609": {
       "consistency": 0,
-      "xgi": 0.16,
-      "starts": 1
+      "xgi": 0.21000000000000002,
+      "starts": 2
     },
     "482616": {
       "consistency": 0.6666666666666666,
@@ -2074,9 +2074,9 @@
       "starts": 0
     },
     "486672": {
-      "consistency": 0.5,
-      "xgi": 0.71,
-      "starts": 4
+      "consistency": 0.6,
+      "xgi": 0.88,
+      "starts": 5
     },
     "487053": {
       "consistency": 0.5,
@@ -2249,9 +2249,9 @@
       "starts": 6
     },
     "498444": {
-      "consistency": 0.2,
-      "xgi": 0.25,
-      "starts": 5
+      "consistency": 0.16666666666666666,
+      "xgi": 0.45999999999999996,
+      "starts": 6
     },
     "499169": {
       "consistency": 0,
@@ -2439,9 +2439,9 @@
       "starts": 6
     },
     "514356": {
-      "consistency": 0.4,
-      "xgi": 0.30000000000000004,
-      "starts": 5
+      "consistency": 0.3333333333333333,
+      "xgi": 0.34,
+      "starts": 6
     },
     "514514": {
       "consistency": 0,
@@ -2469,9 +2469,9 @@
       "starts": 4
     },
     "517052": {
-      "consistency": 0.25,
-      "xgi": 3.3200000000000003,
-      "starts": 4
+      "consistency": 0.2,
+      "xgi": 3.6300000000000003,
+      "starts": 5
     },
     "519324": {
       "consistency": 0,
@@ -2600,7 +2600,7 @@
     },
     "543158": {
       "consistency": 0,
-      "xgi": 0.12,
+      "xgi": 0.48,
       "starts": 0
     },
     "543295": {
@@ -2909,9 +2909,9 @@
       "starts": 0
     },
     "577016": {
-      "consistency": 0.25,
-      "xgi": 0.2,
-      "starts": 4
+      "consistency": 0.2,
+      "xgi": 0.21000000000000002,
+      "starts": 5
     },
     "577285": {
       "consistency": 0,
@@ -3159,9 +3159,9 @@
       "starts": 0
     },
     "614071": {
-      "consistency": 0.5,
-      "xgi": 2.11,
-      "starts": 2
+      "consistency": 0.6666666666666666,
+      "xgi": 2.31,
+      "starts": 3
     },
     "614574": {
       "consistency": 0,
@@ -3215,8 +3215,8 @@
     },
     "624773": {
       "consistency": 0,
-      "xgi": 0.44999999999999996,
-      "starts": 1
+      "xgi": 0.71,
+      "starts": 2
     },
     "624777": {
       "consistency": 0,
@@ -3339,9 +3339,9 @@
       "starts": 3
     },
     "653481": {
-      "consistency": 0.5,
-      "xgi": 1.4,
-      "starts": 2
+      "consistency": 0.6666666666666666,
+      "xgi": 2.28,
+      "starts": 3
     },
     "655585": {
       "consistency": 0,
