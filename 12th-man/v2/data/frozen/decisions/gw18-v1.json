@@ -1,0 +1,419 @@
+{
+  "kind": "frozen pre-deadline policy decisions (docs/13/16)",
+  "panel_version": "v1",
+  "season": "2026-27",
+  "gw": 18,
+  "frozen_at": "2026-12-28T16:31:00Z",
+  "gw_deadline": "2026-12-29T18:00:00Z",
+  "inputs": {
+    "played_rows": "gw < 18 from 2026-27-merged_gw.csv",
+    "csv_sha256": "45e3bc345e0d35df9e84ce9c3e2b1892d9ccdde55371f359ed629ead803abbdb",
+    "csv_pulled_at": "2026-12-28T16:30:42Z",
+    "schedule": "2026-27-schedule.csv (epl_schedule, 20 rows at GW 18)",
+    "prices": "2026-27-prices.csv saved snapshot (consumed and hashed by freeze; no second fetch)",
+    "prices_pulled_at": "2026-12-28T16:30:42Z",
+    "prices_sha256": "54a9abc2822522579274b915636f57d80a3e3786ec9e4e772732a0079cf7550f",
+    "deadlines": "2026-27-events.csv (official); GW 18 deadline 2026-12-29T18:00:00Z"
+  },
+  "code": {
+    "repo": "ziqian83/epl-fpl-analytics",
+    "runner_blob_sha1": "71c0da91d416beca9ad3b07a6b2f81522ec5bc5f",
+    "backtest_blob_sha1": "9d9593950cb90879612169bca1d32075aec03cfa",
+    "fit_panel_source_blob_sha1": "35034548ded19e56d8b83460f409fd994e267b02"
+  },
+  "policies": {
+    "hold": {
+      "squad": [
+        {
+          "pid": 79,
+          "pos": "FWD",
+          "team": "Bournemouth",
+          "buy": 64
+        },
+        {
+          "pid": 166,
+          "pos": "FWD",
+          "team": "Aston Villa",
+          "buy": 70
+        },
+        {
+          "pid": 411,
+          "pos": "FWD",
+          "team": "Man City",
+          "buy": 158
+        },
+        {
+          "pid": 13,
+          "pos": "MID",
+          "team": "Arsenal",
+          "buy": 74
+        },
+        {
+          "pid": 68,
+          "pos": "MID",
+          "team": "Bournemouth",
+          "buy": 66
+        },
+        {
+          "pid": 261,
+          "pos": "MID",
+          "team": "Fulham",
+          "buy": 54
+        },
+        {
+          "pid": 31,
+          "pos": "DEF",
+          "team": "Arsenal",
+          "buy": 48
+        },
+        {
+          "pid": 4,
+          "pos": "DEF",
+          "team": "Arsenal",
+          "buy": 80
+        },
+        {
+          "pid": 156,
+          "pos": "MID",
+          "team": "Chelsea",
+          "buy": 66
+        },
+        {
+          "pid": 129,
+          "pos": "MID",
+          "team": "Brighton",
+          "buy": 54
+        },
+        {
+          "pid": 112,
+          "pos": "DEF",
+          "team": "Spurs",
+          "buy": 50
+        },
+        {
+          "pid": 109,
+          "pos": "GKP",
+          "team": "Brighton",
+          "buy": 46
+        },
+        {
+          "pid": 115,
+          "pos": "DEF",
+          "team": "Brighton",
+          "buy": 54
+        },
+        {
+          "pid": 60,
+          "pos": "DEF",
+          "team": "Bournemouth",
+          "buy": 55
+        },
+        {
+          "pid": 496,
+          "pos": "GKP",
+          "team": "Spurs",
+          "buy": 44
+        }
+      ],
+      "bank_after": 17,
+      "fts_before": 5,
+      "fts_after": 5,
+      "transfers": [],
+      "hits_this_gw": 0,
+      "transfers_total_after": 0,
+      "hits_total_after": 0,
+      "xi": [
+        109,
+        115,
+        60,
+        4,
+        156,
+        13,
+        68,
+        261,
+        411,
+        166,
+        79
+      ],
+      "bench": [
+        112,
+        31,
+        129,
+        496
+      ],
+      "captain": 411,
+      "vice": 166,
+      "signal_key": "pred"
+    },
+    "persistence_m0": {
+      "squad": [
+        {
+          "pid": 4,
+          "pos": "DEF",
+          "team": "Arsenal",
+          "buy": 80
+        },
+        {
+          "pid": 109,
+          "pos": "GKP",
+          "team": "Brighton",
+          "buy": 46
+        },
+        {
+          "pid": 60,
+          "pos": "DEF",
+          "team": "Bournemouth",
+          "buy": 55
+        },
+        {
+          "pid": 496,
+          "pos": "GKP",
+          "team": "Spurs",
+          "buy": 44
+        },
+        {
+          "pid": 504,
+          "pos": "DEF",
+          "team": "Brighton",
+          "buy": 53
+        },
+        {
+          "pid": 295,
+          "pos": "FWD",
+          "team": "Hull City",
+          "buy": 55
+        },
+        {
+          "pid": 52,
+          "pos": "MID",
+          "team": "Aston Villa",
+          "buy": 49
+        },
+        {
+          "pid": 453,
+          "pos": "MID",
+          "team": "Newcastle",
+          "buy": 62
+        },
+        {
+          "pid": 95,
+          "pos": "MID",
+          "team": "Brentford",
+          "buy": 62
+        },
+        {
+          "pid": 346,
+          "pos": "FWD",
+          "team": "Leeds",
+          "buy": 63
+        },
+        {
+          "pid": 223,
+          "pos": "FWD",
+          "team": "Crystal Palace",
+          "buy": 64
+        },
+        {
+          "pid": 534,
+          "pos": "DEF",
+          "team": "Sunderland",
+          "buy": 41
+        },
+        {
+          "pid": 115,
+          "pos": "DEF",
+          "team": "Brighton",
+          "buy": 58
+        },
+        {
+          "pid": 426,
+          "pos": "MID",
+          "team": "Man Utd",
+          "buy": 117
+        },
+        {
+          "pid": 53,
+          "pos": "MID",
+          "team": "Aston Villa",
+          "buy": 63
+        }
+      ],
+      "bank_after": 93,
+      "fts_before": 1,
+      "fts_after": 0,
+      "transfers": [
+        {
+          "out": 183,
+          "in": 426,
+          "sell": 49,
+          "cost": 117,
+          "kind": "ft"
+        },
+        {
+          "out": 366,
+          "in": 53,
+          "sell": 77,
+          "cost": 63,
+          "kind": "hit"
+        }
+      ],
+      "hits_this_gw": 1,
+      "transfers_total_after": 13,
+      "hits_total_after": 5,
+      "xi": [
+        109,
+        115,
+        534,
+        504,
+        60,
+        4,
+        426,
+        53,
+        453,
+        346,
+        223
+      ],
+      "bench": [
+        95,
+        295,
+        52,
+        496
+      ],
+      "captain": 426,
+      "vice": 115,
+      "signal_key": "f_pts4"
+    },
+    "model_m1": {
+      "squad": [
+        {
+          "pid": 4,
+          "pos": "DEF",
+          "team": "Arsenal",
+          "buy": 80
+        },
+        {
+          "pid": 129,
+          "pos": "MID",
+          "team": "Brighton",
+          "buy": 54
+        },
+        {
+          "pid": 112,
+          "pos": "DEF",
+          "team": "Spurs",
+          "buy": 50
+        },
+        {
+          "pid": 109,
+          "pos": "GKP",
+          "team": "Brighton",
+          "buy": 46
+        },
+        {
+          "pid": 115,
+          "pos": "DEF",
+          "team": "Brighton",
+          "buy": 54
+        },
+        {
+          "pid": 60,
+          "pos": "DEF",
+          "team": "Bournemouth",
+          "buy": 55
+        },
+        {
+          "pid": 496,
+          "pos": "GKP",
+          "team": "Spurs",
+          "buy": 44
+        },
+        {
+          "pid": 366,
+          "pos": "MID",
+          "team": "Liverpool",
+          "buy": 74
+        },
+        {
+          "pid": 295,
+          "pos": "FWD",
+          "team": "Hull City",
+          "buy": 55
+        },
+        {
+          "pid": 453,
+          "pos": "MID",
+          "team": "Newcastle",
+          "buy": 60
+        },
+        {
+          "pid": 480,
+          "pos": "MID",
+          "team": "Nott'm Forest",
+          "buy": 79
+        },
+        {
+          "pid": 346,
+          "pos": "FWD",
+          "team": "Leeds",
+          "buy": 63
+        },
+        {
+          "pid": 534,
+          "pos": "DEF",
+          "team": "Sunderland",
+          "buy": 41
+        },
+        {
+          "pid": 426,
+          "pos": "MID",
+          "team": "Man Utd",
+          "buy": 117
+        },
+        {
+          "pid": 166,
+          "pos": "FWD",
+          "team": "Aston Villa",
+          "buy": 70
+        }
+      ],
+      "bank_after": 58,
+      "fts_before": 1,
+      "fts_after": 0,
+      "transfers": [
+        {
+          "out": 79,
+          "in": 166,
+          "sell": 65,
+          "cost": 70,
+          "kind": "ft"
+        }
+      ],
+      "hits_this_gw": 0,
+      "transfers_total_after": 8,
+      "hits_total_after": 0,
+      "xi": [
+        109,
+        534,
+        115,
+        60,
+        4,
+        426,
+        453,
+        480,
+        366,
+        346,
+        166
+      ],
+      "bench": [
+        112,
+        129,
+        295,
+        496
+      ],
+      "captain": 426,
+      "vice": 346,
+      "signal_key": "pred"
+    }
+  },
+  "content_sha256": "55a275e13146ed1f3fc92b10bc80ff3f9bab8fa10056440620743550fa41c0dd"
+}
