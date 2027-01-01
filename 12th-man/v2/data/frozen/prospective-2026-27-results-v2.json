@@ -65,12 +65,17 @@
           "pts": 63.0,
           "transfers": 0,
           "hits": 0
+        },
+        "18": {
+          "pts": 31.0,
+          "transfers": 0,
+          "hits": 0
         }
       },
-      "total": 442.0,
+      "total": 473.0,
       "transfers": 0,
       "hits": 0,
-      "net": 442.0
+      "net": 473.0
     },
     "persistence_m0": {
       "weekly": {
@@ -113,12 +118,17 @@
           "pts": 44.0,
           "transfers": 2,
           "hits": 1
+        },
+        "18": {
+          "pts": 53.0,
+          "transfers": 2,
+          "hits": 1
         }
       },
-      "total": 426.0,
-      "transfers": 11,
-      "hits": 4,
-      "net": 410.0
+      "total": 479.0,
+      "transfers": 13,
+      "hits": 5,
+      "net": 459.0
     },
     "model_m1": {
       "weekly": {
@@ -161,13 +171,18 @@
           "pts": 62.0,
           "transfers": 1,
           "hits": 0
+        },
+        "18": {
+          "pts": 75.0,
+          "transfers": 1,
+          "hits": 0
         }
       },
-      "total": 439.0,
-      "transfers": 7,
+      "total": 514.0,
+      "transfers": 8,
       "hits": 0,
-      "net": 439.0
+      "net": 514.0
     }
   },
-  "scored_through_gw": 17
+  "scored_through_gw": 18
 }
